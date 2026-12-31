@@ -1,0 +1,83 @@
+{
+  "format_version": 1,
+  "archive": "PSP_GAME/USRDIR/DATA.DAT/START.KS4",
+  "archive_entries": 3808,
+  "start_entries": 20,
+  "start_decompressed_bytes": 6390272,
+  "start_sha256": "9e632d03bc0e20f84ba6b111519d1a1d04d214cb6f94628a84d762ca8876a53a",
+  "tables": {
+    "TALK.DAT": {
+      "bytes": 196316,
+      "sha256": "24ce7c05baf19ea03fb4c876f8063d50d4a780a3a425af41bbe4ede2b34aeb11",
+      "records_total": 1207,
+      "records_with_text": 179,
+      "records_without_text": 1028,
+      "segments": 4135,
+      "layout_segments": 88,
+      "unaccounted_long_pair_runs": 0,
+      "unaccounted_run_locations": []
+    },
+    "PEOPLETALK.DAT": {
+      "bytes": 29832,
+      "sha256": "09143cec6b9317406ff96946d40760033750cafc957d682d4fd309beb70a7d2f",
+      "records_total": 339,
+      "records_with_text": 339,
+      "records_without_text": 0,
+      "segments": 781,
+      "layout_segments": 0,
+      "unaccounted_long_pair_runs": 0,
+      "unaccounted_run_locations": []
+    },
+    "TOWNTALK.DAT": {
+      "bytes": 2882,
+      "sha256": "c2cf33b8ec18f4d159a59bf4acc920b8c041578e240cd065023ee90670d1d8f3",
+      "records_total": 57,
+      "records_with_text": 57,
+      "records_without_text": 0,
+      "segments": 104,
+      "layout_segments": 0,
+      "unaccounted_long_pair_runs": 0,
+      "unaccounted_run_locations": []
+    },
+    "SCRIPT.DAT": {
+      "bytes": 1021035,
+      "sha256": "b244f8dac5016f9b25de287fba13815f8463329b74eb9e59e2e0fd038dfa35af",
+      "records_total": 3405,
+      "records_with_text": 3,
+      "records_without_text": 3402,
+      "segments": 54,
+      "layout_segments": 0,
+      "unaccounted_long_pair_runs": 0,
+      "unaccounted_run_locations": []
+    }
+  },
+  "limitations": [
+    "Chapter/speaker human names not verified; source IDs are not chapter labels.",
+    "Page/line and speaker/voice values are candidates, not engine-confirmed.",
+    "SCRIPT text is identified by two validated opcodes; other unparsed commands remain.",
+    "Encrypted DATA2.DAT and text in executables are outside this extraction."
+  ],
+  "total_records": 5008,
+  "total_segments": 5074,
+  "total_layout_segments": 88,
+  "control_histogram": {
+    "PEOPLETALK.DAT:0001": 640,
+    "PEOPLETALK.DAT:00ff": 141,
+    "SCRIPT.DAT:0002": 24,
+    "SCRIPT.DAT:0032": 30,
+    "TALK.DAT:0001": 1765,
+    "TALK.DAT:0002": 395,
+    "TALK.DAT:0003": 1719,
+    "TALK.DAT:0009": 116,
+    "TALK.DAT:000b": 1,
+    "TALK.DAT:000c": 87,
+    "TALK.DAT:0014": 16,
+    "TALK.DAT:0065": 28,
+    "TALK.DAT:00fd": 8,
+    "TOWNTALK.DAT:0001": 26,
+    "TOWNTALK.DAT:0014": 15,
+    "TOWNTALK.DAT:001e": 6,
+    "TOWNTALK.DAT:00ff": 57
+  },
+  "event_records": 65
+}
