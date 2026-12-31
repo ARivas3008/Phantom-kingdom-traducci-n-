@@ -1,0 +1,8 @@
+local_game_script/
+*.iso
+*.ISO
+*.cso
+*.CSO
+*.zip
+*.ppst
+__pycache__/
