@@ -1,0 +1,46 @@
+# Phantom Kingdom Portable — proyecto de localización al español
+
+Máster de trabajo para la edición japonesa de PSP. La extracción se ejecuta sobre la ISO aportada por el usuario; el repositorio público contiene código y metadatos, no el texto original, ISO ni datos binarios del juego.
+
+## Generar GAME SCRIPT
+Requiere Python 3.10 o posterior (solo biblioteca estándar). Si la copia propia está dividida en archivos ZIP, unir las partes en orden y extraer la ISO previamente.
+
+```sh
+python tools/extract_game_script.py "/ruta/a/Phantom_Kingdom_Portable_JPN.iso" -o local_game_script
+```
+
+Se genera:
+- `GAME_SCRIPT_MASTER.tsv`: máster bilingüe, texto japonés, columna ES vacía, estado, escena, identificador, offset, paginación candidata, códigos y observaciones.
+- `TALK.tsv`, `PEOPLETALK.tsv`, `TOWNTALK.tsv`, `SCRIPT.tsv`: corpus dividido por tabla.
+- Los cuatro archivos .md: vista legible por escena, en el orden del índice original.
+- `RECORDS_RAW.jsonl`: respaldo local para conservar encabezados y códigos sin reinterpretar.
+- `EVENT_INDEX.tsv`: índice de eventos; `RECORD_INDEX.tsv`: todos los registros, incluso los que no tienen texto.
+- `AUDIT.json`: cobertura, huellas SHA-256 y limitaciones técnicas.
+
+El TSV es la fuente primaria para traducir. No alterar los campos ID, source, offset o byte_length; rellenar ES y marcar status. Los Markdown son vistas auxiliares, no archivos de reinserción. Conservar la fuente japonesa y bytes originales de forma local.
+
+## Inventario verificado
+| Tabla | Registros | Segmentos |
+|---|---:|---:|
+| TALK.DAT | 1.207 | 4.135 |
+| PEOPLETALK.DAT | 339 | 781 |
+| TOWNTALK.DAT | 57 | 104 |
+| SCRIPT.DAT | 3.405 | 54 |
+| Total | 5.008 | 5.074 |
+
+De los 5.074 segmentos, 88 son exclusivamente espacios de maquetación. El índice EVENT.DAT tiene 65 registros auxiliares. La búsqueda independiente de secuencias largas de pares CP932 no dejó coincidencias sin catalogar en las cuatro tablas. Eso no demuestra cobertura del 100% de todo el juego.
+
+## Estructura pública
+- `game_script/GAME_SCRIPT_INDEX.tsv`: índice editable de segmentos (sin JP); conserva ES, nombre de personaje, capítulo y notas para completar.
+- `game_script/RECORD_INDEX.tsv`: índice de registros y huellas.
+- `game_script/EVENT_INDEX.tsv`: índice de eventos numéricos.
+- `game_script/AUDIT.json`: inventario y comprobaciones.
+- `tools/extract_game_script.py`: extractor reproducible.
+
+Regenerar solo metadatos, sin texto ni bytes del juego:
+
+```sh
+python tools/extract_game_script.py "/ruta/a/ISO_JP.iso" -o game_script --metadata-only
+```
+
+**Limitaciones:** capítulos narrativos y nombres de hablantes requieren cotejo manual con eventos y runtime. El código de hablante, voz, página y línea es candidato, no semántica confirmada. SCRIPT.DAT usa dos formatos verificados de cadenas, pero su bytecode restante no ha sido desensamblado. DATA2.DAT (PGD) y textos residentes en ejecutables están fuera de esta extracción. No se ha implementado reinserción ni probado visualmente en PPSSPP.
