@@ -1,0 +1,71 @@
+{
+  "version": "A06",
+  "base": "A05",
+  "source_sha256": "c4bcdb7eb0c25a268b5cacc37e716d06d606a2db62bb00385af7d3bb01d23734",
+  "base_sha256": "42936d3a21ebcd506078753c955437bfac289206825d38e6d1d6dbf0905b20ae",
+  "target_sha256": "622058ddcc0a00c1fd2b7e541e942dc6e9eacdc83d37a0a37a6b82186af0e069",
+  "patch_sha256": "d066c1cd6847c480a6d4ac72b4eecba8e2acf9c3e9d0dad93d2659408bfcd7c4",
+  "patch_bytes": 13185458,
+  "assets": [
+    {
+      "name": "CGMODE1_01.IMY",
+      "old_size": 83748,
+      "new_size": 83308,
+      "old_offset": 101497344,
+      "new_offset": 101497344
+    },
+    {
+      "name": "CGMODE2_01.IMY",
+      "old_size": 11988,
+      "new_size": 11488,
+      "old_offset": 101581312,
+      "new_offset": 101581312
+    },
+    {
+      "name": "SYS.DAT2",
+      "old_size": 267776,
+      "new_size": 273408,
+      "old_offset": 71157248,
+      "new_offset": 122368
+    },
+    {
+      "name": "START.KS4",
+      "old_size": 6474668,
+      "new_size": 6474668,
+      "old_offset": 375521280,
+      "new_offset": 375521280
+    },
+    {
+      "name": "ANM0704.DAT",
+      "old_size": 585632,
+      "new_size": 585632,
+      "old_offset": 16081408,
+      "new_offset": 16081408
+    }
+  ],
+  "graphics_labels": 68,
+  "cache_filter": [
+    "START.KS4",
+    "CGMODE1_01.IMY",
+    "CGMODE2_01.IMY"
+  ],
+  "full_delta_verified": true,
+  "runtime": {
+    "PPSSPP": "2.0.2 Linux",
+    "clean_run_emulated_seconds": 265,
+    "installed_run_emulated_seconds": 273,
+    "clean_weapon_prefix": "Arma: Espada Zetta",
+    "installed_weapon_prefix": "Arma: Espada Zetta",
+    "installed_modal": "Spanish, newline rendered correctly",
+    "unresolved_runtime_labels": [
+      "ATTACK",
+      "CHECK!"
+    ],
+    "note": "The observed overlays are still English even after editing both identified animation atlas variants and the exact duplicate in ANM0704.DAT. Do not mark these runtime labels complete."
+  },
+  "animation_texture_inventory": {
+    "IMY_signatures": 329,
+    "decoded": 209,
+    "not_yet_validated": 120
+  }
+}
