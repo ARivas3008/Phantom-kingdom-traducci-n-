@@ -2,7 +2,15 @@
 
 Máster de trabajo para la edición japonesa de PSP. La extracción se ejecuta sobre la ISO aportada por el usuario; el repositorio público contiene código y metadatos, no el texto original, ISO ni datos binarios del juego.
 
-## Versión vigente: A04 acumulativa experimental (01/01/2027)
+## Versión vigente: A05 acumulativa experimental (01/01/2027)
+
+**[Notas A05](game_script/v8/README.md)** · [Informe QA](game_script/v8/QA_PATCH_A05.json) · [Herramientas](tools/a05/).
+
+- Primera fase gráfica: 132 rótulos en 9 atlas IMY, máster 10×, reducción a resolución y CLUT originales 4/8 bpp, sin IA. 24 de 33 recursos de START2 intactos; el contenedor y sus 12 segmentos conservan sus tamaños.
+- Prueba PPSSPP 2.0.2 Linux durante 265 segundos emulados: PV, PE, ATQ, Coste PE y DAÑO TOTAL. ATTACK, 武器, galería, guardado y otros atlas pendientes.
+- Xdelta acumulativo verificado sobre la ISO japonesa original; distribución privada junto a los másteres HQ y atlas nativos. Conserva íntegros el ejecutable, la tipografía y los textos de A04.
+
+## A04 acumulativa experimental (referencia histórica, 01/01/2027)
 
 **[Notas de A04](game_script/v7/README.md)** · [Informe QA](game_script/v7/QA_PATCH_A04.json) · [Auditoría residual](game_script/v7/AUDIT_RESIDUAL_A04.json) · [Herramientas A04](tools/a04/).
 
@@ -31,7 +39,7 @@ Máster de trabajo para la edición japonesa de PSP. La extracción se ejecuta s
 - Variante de prueba 60 FPS **retirada**: el número de fotogramas aumentó, pero se aceleró la ejecución completa del juego. A02 normal conserva la cadencia original.
 - Pruebas reales en PPSSPP 2.0.2 Linux: título, encuentro de Raiden y tutorial de combate. No representa QA de todas las rutas.
 
-Los archivos históricos están archivados; utilizar A04 para la prueba actual.
+Los archivos históricos están archivados; utilizar A05 para la prueba actual.
 
 ## GAME SCRIPT ES V4 / A01 (referencia histórica, 31/12/2026)
 
