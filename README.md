@@ -2,7 +2,14 @@
 
 Máster de trabajo para la edición japonesa de PSP. La extracción se ejecuta sobre la ISO aportada por el usuario; el repositorio público contiene código y metadatos, no el texto original, ISO ni datos binarios del juego.
 
-## Versión vigente: A06 acumulativa experimental (01/01/2027)
+## Versión vigente: A08 acumulativa experimental (01/01/2027)
+
+**[Notas A08](game_script/v10/README.md)** · [QA A08](game_script/v10/QA_PATCH_A08.json) · [QA A07](game_script/v10/QA_PATCH_A07.json) · [Herramientas](tools/a07/).
+
+- Se resolvieron los rótulos flotantes del tutorial y el formato de las 120 texturas pendientes; 77 copias de 38 composiciones gráficas narrativas y cuatro copias de los carteles de Inframundos.
+- Se mantiene la auditoría completa de DATA2.DAT y la velocidad original; xdelta acumulativo verificado. Prueba real de introducción, tutorial y avance al poblado. La validación avanzada de galería/guardado sigue pendiente.
+
+## A06 acumulativa experimental (referencia histórica, 01/01/2027)
 
 **[Notas A06](game_script/v9/README.md)** · [QA](game_script/v9/QA_PATCH_A06.json) · [Inspección DATA2.DAT](game_script/v9/DATA2_AUDIT_A06.json) · [Herramientas](tools/a06/).
 
@@ -48,7 +55,7 @@ Máster de trabajo para la edición japonesa de PSP. La extracción se ejecuta s
 - Variante de prueba 60 FPS **retirada**: el número de fotogramas aumentó, pero se aceleró la ejecución completa del juego. A02 normal conserva la cadencia original.
 - Pruebas reales en PPSSPP 2.0.2 Linux: título, encuentro de Raiden y tutorial de combate. No representa QA de todas las rutas.
 
-Los archivos históricos están archivados; utilizar A06 para la prueba actual.
+Los archivos históricos están archivados; utilizar A08 para la prueba actual.
 
 ## GAME SCRIPT ES V4 / A01 (referencia histórica, 31/12/2026)
 
