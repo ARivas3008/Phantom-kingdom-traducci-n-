@@ -1392,11 +1392,11 @@
     ],
     "after": [
       1,
-      2,
+      1,
       49,
-      12
+      11
     ],
-    "shift_y": 1.0,
+    "shift_y": 0.0,
     "status": "regenerated_uniform_optical_y"
   },
   {
@@ -1417,11 +1417,11 @@
     ],
     "after": [
       7,
-      2,
+      1,
       62,
-      12
+      11
     ],
-    "shift_y": 1.0,
+    "shift_y": 0.0,
     "status": "regenerated_uniform_optical_y"
   },
   {
@@ -1442,11 +1442,11 @@
     ],
     "after": [
       1,
-      2,
+      1,
       73,
-      12
+      11
     ],
-    "shift_y": 1.0,
+    "shift_y": 0.0,
     "status": "regenerated_uniform_optical_y"
   },
   {
@@ -1467,11 +1467,11 @@
     ],
     "after": [
       1,
-      2,
+      1,
       60,
-      12
+      11
     ],
-    "shift_y": 1.0,
+    "shift_y": 0.0,
     "status": "regenerated_uniform_optical_y"
   },
   {
@@ -1492,11 +1492,11 @@
     ],
     "after": [
       1,
-      2,
+      1,
       43,
-      12
+      11
     ],
-    "shift_y": 1.0,
+    "shift_y": 0.0,
     "status": "regenerated_uniform_optical_y"
   },
   {
@@ -1517,11 +1517,11 @@
     ],
     "after": [
       7,
-      2,
+      1,
       52,
-      12
+      11
     ],
-    "shift_y": 1.0,
+    "shift_y": 0.0,
     "status": "regenerated_uniform_optical_y"
   },
   {
@@ -1542,11 +1542,11 @@
     ],
     "after": [
       1,
-      2,
+      1,
       33,
-      12
+      11
     ],
-    "shift_y": 1.0,
+    "shift_y": 0.0,
     "status": "regenerated_uniform_optical_y"
   },
   {
@@ -1567,11 +1567,11 @@
     ],
     "after": [
       3,
-      3,
+      2,
       52,
-      13
+      12
     ],
-    "shift_y": 1.0,
+    "shift_y": 0.0,
     "status": "regenerated_uniform_optical_y"
   },
   {
@@ -1592,11 +1592,11 @@
     ],
     "after": [
       6,
-      3,
+      2,
       60,
-      13
+      12
     ],
-    "shift_y": 1.0,
+    "shift_y": 0.0,
     "status": "regenerated_uniform_optical_y"
   },
   {
@@ -1667,11 +1667,11 @@
     ],
     "after": [
       6,
-      3,
+      2,
       51,
-      12
+      11
     ],
-    "shift_y": 1.0,
+    "shift_y": 0.0,
     "status": "regenerated_uniform_optical_y"
   },
   {
@@ -1692,11 +1692,11 @@
     ],
     "after": [
       1,
-      2,
+      1,
       41,
-      12
+      11
     ],
-    "shift_y": 1.0,
+    "shift_y": 0.0,
     "status": "regenerated_uniform_optical_y"
   },
   {
@@ -1717,11 +1717,11 @@
     ],
     "after": [
       4,
-      2,
+      1,
       38,
-      12
+      11
     ],
-    "shift_y": 1.0,
+    "shift_y": 0.0,
     "status": "regenerated_uniform_optical_y"
   },
   {
@@ -1767,11 +1767,11 @@
     ],
     "after": [
       6,
-      3,
+      2,
       64,
-      13
+      12
     ],
-    "shift_y": 1.0,
+    "shift_y": 0.0,
     "status": "regenerated_uniform_optical_y"
   },
   {
@@ -1792,11 +1792,11 @@
     ],
     "after": [
       1,
-      2,
+      1,
       57,
-      12
+      11
     ],
-    "shift_y": 1.0,
+    "shift_y": 0.0,
     "status": "regenerated_uniform_optical_y"
   },
   {
