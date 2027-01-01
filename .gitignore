@@ -1,8 +1,13 @@
 local_game_script/
+local_game_script_v2/
+re-out/
 *.iso
 *.ISO
 *.cso
 *.CSO
 *.zip
 *.ppst
+*.elf
+EBOOT.BIN
+BOOT.BIN
 __pycache__/
