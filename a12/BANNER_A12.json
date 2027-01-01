@@ -1,0 +1,110 @@
+[
+  {
+    "label": "INICIO DE FASE",
+    "uv": [
+      0,
+      0,
+      256,
+      42
+    ],
+    "ink_bbox": [
+      17,
+      1,
+      238,
+      41
+    ],
+    "font": "Nimbus Roman Bold",
+    "cap_px": 30,
+    "shared_horizontal_scale": 0.6325105006626086
+  },
+  {
+    "label": "FASE SUPERADA",
+    "uv": [
+      0,
+      42,
+      256,
+      42
+    ],
+    "ink_bbox": [
+      12,
+      1,
+      244,
+      41
+    ],
+    "font": "Nimbus Roman Bold",
+    "cap_px": 30,
+    "shared_horizontal_scale": 0.6325105006626086
+  },
+  {
+    "label": "FIN DE PARTIDA",
+    "uv": [
+      0,
+      84,
+      228,
+      42
+    ],
+    "ink_bbox": [
+      0,
+      1,
+      228,
+      41
+    ],
+    "font": "Nimbus Roman Bold",
+    "cap_px": 30,
+    "shared_horizontal_scale": 0.6325105006626086
+  },
+  {
+    "label": "TURNO ALIADO",
+    "uv": [
+      0,
+      126,
+      256,
+      42
+    ],
+    "ink_bbox": [
+      16,
+      1,
+      240,
+      41
+    ],
+    "font": "Nimbus Roman Bold",
+    "cap_px": 30,
+    "shared_horizontal_scale": 0.6325105006626086
+  },
+  {
+    "label": "TURNO ENEMIGO",
+    "uv": [
+      0,
+      168,
+      256,
+      42
+    ],
+    "ink_bbox": [
+      3,
+      1,
+      253,
+      41
+    ],
+    "font": "Nimbus Roman Bold",
+    "cap_px": 30,
+    "shared_horizontal_scale": 0.6325105006626086
+  },
+  {
+    "label": "¡LUCHA!",
+    "uv": [
+      0,
+      210,
+      130,
+      42
+    ],
+    "ink_bbox": [
+      4,
+      0,
+      126,
+      42
+    ],
+    "font": "Nimbus Roman Bold",
+    "cap_px": 30,
+    "shared_horizontal_scale": 0.6325105006626086
+  }
+]
