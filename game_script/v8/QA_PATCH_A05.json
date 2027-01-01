@@ -1,0 +1,156 @@
+{
+  "version": "A05",
+  "base": "A04",
+  "source_sha256": "c4bcdb7eb0c25a268b5cacc37e716d06d606a2db62bb00385af7d3bb01d23734",
+  "a04_sha256": "53a828231c1e616d014cf7b0682053f628cfbce59cd3c7657c4296637ee96eb2",
+  "target_sha256": "42936d3a21ebcd506078753c955437bfac289206825d38e6d1d6dbf0905b20ae",
+  "patch_sha256": "784f927ab364c72645bf52452261a5b8f2a58b28edb61f0ec161666d1a85f9ed",
+  "patch_bytes": 12231485,
+  "archive_bytes": 2933248,
+  "archive_offset": 402779136,
+  "archive_entries": 33,
+  "atlas_count": 9,
+  "unchanged_entries": 24,
+  "graphic_labels": 132,
+  "full_delta_verified": true,
+  "assets": [
+    {
+      "asset": "ICON.IMY",
+      "old_bytes": 13876,
+      "new_bytes": 13828,
+      "dimensions": [
+        256,
+        256
+      ],
+      "bpp": 4,
+      "palette_identical": true,
+      "changed_pixels": 633
+    },
+    {
+      "asset": "MES_MJ.IMY",
+      "old_bytes": 21812,
+      "new_bytes": 22152,
+      "dimensions": [
+        256,
+        256
+      ],
+      "bpp": 4,
+      "palette_identical": true,
+      "changed_pixels": 48632
+    },
+    {
+      "asset": "NIS_LOGO.IMY",
+      "old_bytes": 8724,
+      "new_bytes": 9228,
+      "dimensions": [
+        480,
+        272
+      ],
+      "bpp": 8,
+      "palette_identical": true,
+      "changed_pixels": 4025
+    },
+    {
+      "asset": "NUMBER_2.IMY",
+      "old_bytes": 5204,
+      "new_bytes": 5624,
+      "dimensions": [
+        256,
+        256
+      ],
+      "bpp": 4,
+      "palette_identical": true,
+      "changed_pixels": 8978
+    },
+    {
+      "asset": "SYS1.IMY",
+      "old_bytes": 10336,
+      "new_bytes": 9984,
+      "dimensions": [
+        256,
+        256
+      ],
+      "bpp": 4,
+      "palette_identical": true,
+      "changed_pixels": 14538
+    },
+    {
+      "asset": "SYS3.IMY",
+      "old_bytes": 4480,
+      "new_bytes": 4472,
+      "dimensions": [
+        256,
+        128
+      ],
+      "bpp": 4,
+      "palette_identical": true,
+      "changed_pixels": 2215
+    },
+    {
+      "asset": "SYS4.IMY",
+      "old_bytes": 5468,
+      "new_bytes": 5684,
+      "dimensions": [
+        256,
+        128
+      ],
+      "bpp": 4,
+      "palette_identical": true,
+      "changed_pixels": 2386
+    },
+    {
+      "asset": "SYS5.IMY",
+      "old_bytes": 6940,
+      "new_bytes": 6212,
+      "dimensions": [
+        256,
+        256
+      ],
+      "bpp": 4,
+      "palette_identical": true,
+      "changed_pixels": 7963
+    },
+    {
+      "asset": "SYS_ICON.IMY",
+      "old_bytes": 7508,
+      "new_bytes": 7200,
+      "dimensions": [
+        256,
+        256
+      ],
+      "bpp": 4,
+      "palette_identical": true,
+      "changed_pixels": 9772
+    }
+  ],
+  "runtime": {
+    "emulator": "PPSSPP 2.0.2 Linux headless",
+    "emulated_seconds": 265,
+    "boot": true,
+    "tutorial": true,
+    "skills_menu": {
+      "capture": "final_tut_196.png",
+      "observed": [
+        "PV",
+        "PE",
+        "ATQ",
+        "Coste PE"
+      ]
+    },
+    "combat": {
+      "capture": "final_tut_220.png",
+      "observed": [
+        "DAÑO TOTAL",
+        "Zodiaco"
+      ]
+    },
+    "pending": [
+      "ATTACK",
+      "武器",
+      "gallery UI and save data graphics",
+      "other effect/object atlas labels",
+      "full route beta QA"
+    ],
+    "frame_limiter": "native A04 retained"
+  }
+}
