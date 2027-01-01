@@ -2,7 +2,16 @@
 
 Máster de trabajo para la edición japonesa de PSP. La extracción se ejecuta sobre la ISO aportada por el usuario; el repositorio público contiene código y metadatos, no el texto original, ISO ni datos binarios del juego.
 
-## Versión vigente: A03 acumulativa experimental (31/12/2026)
+## Versión vigente: A04 acumulativa experimental (01/01/2027)
+
+**[Notas de A04](game_script/v7/README.md)** · [Informe QA](game_script/v7/QA_PATCH_A04.json) · [Auditoría residual](game_script/v7/AUDIT_RESIDUAL_A04.json) · [Herramientas A04](tools/a04/).
+
+- 3.651 campos nuevos: 431 técnicas y sus descripciones, 748 objetos y sus descripciones, 294 ubicaciones, 65 eventos y 934 nombres. Todas las estructuras de catálogos reparseadas, 934 offsets validados y datos no textuales conservados.
+- 789 índices de cadenas del ejecutable y 85 ubicaciones mixtas auditadas; algunas se solapan con sufijos anteriores. Búsqueda CP932 residual: solo tablas kana y una coincidencia binaria (no demuestra cobertura absoluta).
+- Prueba PPSSPP 2.0.2 Linux con partida nueva: menú de técnicas, ejecución de Zodiaco y menú de turno. Etiquetas de HUD pendientes de QA gráfica. A03 y los FPS nativos conservados.
+- Parche y máster JP/ES privado; aplicar directamente sobre la ISO japonesa original. La caché cifrada DATA2.DAT y todas las rutas no visitadas quedan por verificar.
+
+## A03 acumulativa experimental (referencia histórica, 31/12/2026)
 
 **[Notas de A03](game_script/v6/README.md)** · [Informe QA](game_script/v6/QA_PATCH_A03.json) · [Herramientas A03](tools/a03/).
 
@@ -22,7 +31,7 @@ Máster de trabajo para la edición japonesa de PSP. La extracción se ejecuta s
 - Variante de prueba 60 FPS **retirada**: el número de fotogramas aumentó, pero se aceleró la ejecución completa del juego. A02 normal conserva la cadencia original.
 - Pruebas reales en PPSSPP 2.0.2 Linux: título, encuentro de Raiden y tutorial de combate. No representa QA de todas las rutas.
 
-Los archivos históricos están archivados; utilizar A03 para la prueba actual.
+Los archivos históricos están archivados; utilizar A04 para la prueba actual.
 
 ## GAME SCRIPT ES V4 / A01 (referencia histórica, 31/12/2026)
 
