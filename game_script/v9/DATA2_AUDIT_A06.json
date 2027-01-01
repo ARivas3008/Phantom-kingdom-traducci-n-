@@ -1,0 +1,28 @@
+{
+  "encrypted_bytes": 219652832,
+  "encrypted_sha256": "0bdd8ceb5ff45c1c439f0fc1329c72c8fb4c4df5f31562ce9e7b10a9081e7bf2",
+  "decoded_bytes": 216273408,
+  "decoded_sha256": "146251b9b5de696fe4ea9311180fbf0ac0185b0e6232887d133e7d09c0a5402d",
+  "format": "PSPFS_V1",
+  "count": 3630,
+  "source_count": 3808,
+  "byte_identical": 3309,
+  "decompressed_identical": 321,
+  "distinct_payloads": 0,
+  "cache_only_resources": 0,
+  "types": {
+    "MPB": 171,
+    "MPD": 699,
+    "DAT": 319,
+    "IMY": 4,
+    "SPS": 2436,
+    "KS4": 1
+  },
+  "cache_overrides": [
+    "START.KS4",
+    "CGMODE1_01.IMY",
+    "CGMODE2_01.IMY"
+  ],
+  "result": "No additional text or graphics unique to DATA2; all cached payloads proven identical to the matching original DATA.DAT resource after decompression.",
+  "method": "Native installed-data read in PPSSPP on disposable local ISO diagnostic; no key, plaintext dump or original game bytes included in distribution."
+}
