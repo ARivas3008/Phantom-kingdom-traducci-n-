@@ -1,0 +1,37 @@
+{
+  "punctuation": [
+    {
+      "offset": 1585424,
+      "capacity": 22,
+      "before": "81455261636861202532642121",
+      "after": "8145f65052616368612025326421"
+    },
+    {
+      "offset": 1604588,
+      "capacity": 16,
+      "before": "2573207265656e6361726ef64521",
+      "after": "f65025732072656e616369f64521"
+    }
+  ],
+  "cache_prefer_umd": [
+    "START.KS4",
+    "CGMODE1_01.IMY",
+    "CGMODE2_01.IMY",
+    "BG020.MPB",
+    "BG030.MPB",
+    "BG031.MPB",
+    "BG032.MPB",
+    "BG033.MPB",
+    "BG034.MPB",
+    "BG035.MPB",
+    "BG172.MPB",
+    "BG173.MPB",
+    "BG174.MPB",
+    "BG175.MPB",
+    "BG176.MPB"
+  ],
+  "fingerprint_collisions": 0,
+  "cache_entries_audited": 3630,
+  "hook_address": "0x8cb7944",
+  "hook_bytes": 332
+}
