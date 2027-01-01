@@ -1,0 +1,21 @@
+# Phantom Kingdom Portable — A02 acumulativa experimental
+Fecha 2026-12-31. Base japonesa original, SHA-256 c4bcdb7eb0c25a268b5cacc37e716d06d606a2db62bb00385af7d3bb01d23734.
+Aplicar UNA de las dos variantes sobre la ISO JP original; no sobre A01 ni sobre la otra variante.
+## Corrección tipográfica y narrativa
+- TALK, PEOPLETALK, TOWNTALK y SCRIPT: se preservan 5081 registros de entrada del máster V4, sus controles no textuales y sus traducciones.
+- El escritor antiguo 08899bc4 copiaba dos bytes en cada paso. La ruta A02 en 0889a1f4 consume y copia un carácter (1 o 2 bytes SJIS/alias F6), deja terminador NUL tras cada carácter, y cuenta bytes en 0x3848. Se corrigieron las operaciones de offset y la cuenta de la sustitución A original.
+- Auditoría estática: 4.056 líneas no vacías TALK, 140.185 prefijos de caracteres, 2.731 cortes potenciales de un carácter de 2 bytes de la lógica anterior en 1.808 líneas del banco A02. Se conservaron los controles; no se afirma que la totalidad de efectos de vídeo/postprocesado dependieran del escritor.
+- 56 bytes (448 bits) de capacidad física por línea, 54 bytes (432 bits) de carga conservadora, tres líneas, máximo 326 px. Reflujo: prioridad a llenar las primeras líneas, página de tres líneas, sin superar los límites. Conserva 15 continuaciones añadidas y 6 comandos adicionales SCRIPT.
+- Render general + render proporcional + medición proporcional: avance óptico coherente con tabla de pares A09AZ, 1399 pares válidos nativos y espacio 3 px. Mapeo de letras latinas de ancho completo a ASCII antes de buscar el glifo en esas rutas. No se modifica la cuadrícula de ancho fijo de entrada ni se ha portado un cursor de edición dedicado; no es un trasplante binario de Disgaea 2. Conserva 4bpp, atlas nativo y paleta, sin imágenes IA.
+## Menús
+- 564 cadenas del ejecutable integradas y verificadas dentro de sus límites y con sus formatos intactos.
+- 897 campos CHAR.DAT (299 nombres, títulos de rango y descripciones); 38 WISH.DAT; 40 PROTECTION.DAT. Total 975 campos. Mantener glosario V4; algunas etiquetas se abreviaron para los campos fijos.
+- Pendientes: HUD gráfico (CHECK, MOVE, ATTACK, HP/SP/LV), carteles de mapa e imágenes, subtítulos grabados de vídeo, catálogos completos de ítems, técnicas, nombres aleatorios, nombres de etapas y algunos menús indirectos/no identificados. 227 cadenas del inventario del ejecutable no integradas, entre ellas depuración, créditos y candidatos. No se presenta una interfaz 100% localizada.
+## FPS
+- A02 normal conserva temporización original. A02_60FPS modifica umbrales de VBlank en 08985df0 y 08985df8 y divisor de cadencia en 0881c034/0881c03c. El título pasa de 30 cambios de imagen a 59 en 60 muestras/segundo; el encuentro raiden dispone de 28 frente a 53 cambios (capturas de escena dinámica, no telemetría directa).
+- El título, encuentro de Raiden y tutorial funcionan en ambas variantes con PPSSPP 2.0.2 Linux headless. La variante desbloqueada puede acelerar algunos temporizadores/animaciones. No certificada como 60 FPS a velocidad original. Se recomienda A02 normal para probar localización.
+## Pruebas
+- VCDIFF reconstruido desde ISO JP y validado releyendo contenedores. Control de integridad de las cuatro tablas narrativas y campos de menús. SHA-256 en QA_PATCH_A02.json.
+- Escena de Raiden y tutorial: texto limpio en capturas nativas, menús de título, acciones de combate, movimiento y ataque. Los efectos de separación de canales/scanlines de la captura de Android afectan a toda la imagen; aislar filtro postprocesado antes de atribuir todo artefacto al motor. No se ha probado PSP real ni guardado completo, todos los finales ni ambas variantes en Android.
+## Reconstrucción
+Mantener las ubicaciones del proyecto A01; usar archivos base aportados por el usuario. Desde work/v5: python elf_hook.py; python menus.py; python build_a02.py; python fps60.py; python validate_a02.py. qa_a02.py añade resultados de auditoría; generar capturas con final_test.sh/test_fps.py/framebattle30.sh/framebattle60.sh. Se requiere máster V4 privado y el kit de referencia FontB ya extraído. Las tablas de menús de este paquete son los catálogos privados de integración. No incluye ISO, EBOOT original ni recursos originales.
