@@ -1,0 +1,17 @@
+source_id	class_id	class_ids_raw	char_names	voice_id	table_slot	branch	store	evidence
+1000	40	400–409	カスティル	castille	0x0898c1dc	0x088db538	0x088db53c	CHAR.DAT + EBOOT dispatch 0x088db398–0x088db414; instance offset 0xCBA
+1001	53	530–539	エトナ	etna	0x0898c210	0x088db564	0x088db568	CHAR.DAT + EBOOT dispatch 0x088db398–0x088db414; instance offset 0xCBA
+1002	54	540–549	フロン	flonne	0x0898c214	0x088db590	0x088db594	CHAR.DAT + EBOOT dispatch 0x088db398–0x088db414; instance offset 0xCBA
+1003	51	510–519	ラハール	laharl	0x0898c208	0x088db5bc	0x088db5c0	CHAR.DAT + EBOOT dispatch 0x088db398–0x088db414; instance offset 0xCBA
+1004	1	10–19	アサギ	asagi	0x0898c140	0x088db5e8	0x088db5ec	CHAR.DAT + EBOOT dispatch 0x088db398–0x088db414; instance offset 0xCBA
+1005	44	440–449	ヴァルヴォルガ	valvoga	0x0898c1ec	0x088db614	0x088db618	CHAR.DAT + EBOOT dispatch 0x088db398–0x088db414; instance offset 0xCBA
+1006	43	430–439	バビロン	babylon	0x0898c1e8	0x088db640	0x088db644	CHAR.DAT + EBOOT dispatch 0x088db398–0x088db414; instance offset 0xCBA
+1007	46	460–469	シードル	seedle	0x0898c1f4	0x088db66c	0x088db670	CHAR.DAT + EBOOT dispatch 0x088db398–0x088db414; instance offset 0xCBA
+1008	45	450–459	キングダーク	kingdark	0x0898c1f0	0x088db698	0x088db69c	CHAR.DAT + EBOOT dispatch 0x088db398–0x088db414; instance offset 0xCBA
+1009	56	560–569	ゼタ	zetta	0x0898c21c	0x088db6c4	0x088db6c8	CHAR.DAT + EBOOT dispatch 0x088db398–0x088db414; instance offset 0xCBA
+1010	52	520–529	プリニー	prinny	0x0898c20c	0x088db6f0	0x088db6f4	CHAR.DAT + EBOOT dispatch 0x088db398–0x088db414; instance offset 0xCBA
+1011	57	570–579	プリニーバール	prinny_baal	0x0898c220	0x088db71c	0x088db720	CHAR.DAT + EBOOT dispatch 0x088db398–0x088db414; instance offset 0xCBA
+1012	47	470–479	サロメ	salome	0x0898c1f8	0x088db748	0x088db74c	CHAR.DAT + EBOOT dispatch 0x088db398–0x088db414; instance offset 0xCBA
+1013	42	420–429	アレク	alex	0x0898c1e4	0x088db774	0x088db778	CHAR.DAT + EBOOT dispatch 0x088db398–0x088db414; instance offset 0xCBA
+1014	41	410–419	プラム	pram	0x0898c1e0	0x088db7a0	0x088db7a4	CHAR.DAT + EBOOT dispatch 0x088db398–0x088db414; instance offset 0xCBA
+1015	58	580–589	ペタ	petta	0x0898c224	0x088db7cc	0x088db7d0	CHAR.DAT + EBOOT dispatch 0x088db398–0x088db414; instance offset 0xCBA
