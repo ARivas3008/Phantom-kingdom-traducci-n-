@@ -1,0 +1,63 @@
+{
+  "AUX_MENU_A03.json": {
+    "entries": 975,
+    "before_mismatch": []
+  },
+  "CATALOG_MASTER_A04.tsv": {
+    "entries": 3651,
+    "before_mismatch": []
+  },
+  "MENUS_A03.json": {
+    "entries": 564,
+    "before_mismatch": [
+      {
+        "offset": 1585426,
+        "record": null,
+        "text": "Racha %2d!!"
+      },
+      {
+        "offset": 1600452,
+        "record": null,
+        "text": "¿Qué escenario"
+      },
+      {
+        "offset": 1600472,
+        "record": null,
+        "text": "quieres iniciar?"
+      }
+    ]
+  },
+  "EXE_A04.json": {
+    "entries": 225,
+    "before_mismatch": [
+      {
+        "offset": 1585424,
+        "record": null,
+        "text": "・Racha %2d!!"
+      }
+    ]
+  },
+  "EXE_MIXED_A04.json": {
+    "entries": 85,
+    "before_mismatch": [
+      {
+        "offset": 1604588,
+        "record": null,
+        "text": "%s reencarnó!"
+      }
+    ]
+  },
+  "captions": {
+    "groups": 38,
+    "mismatches": 0
+  },
+  "backgrounds": {
+    "groups": 12,
+    "mismatches": 0
+  },
+  "notes": [
+    "EBOOT: offset 1585424 y 1604588 corregidos; pregunta de escenarios repartida entre dos cadenas contiguas, no error.",
+    "Duplicado Racha offset 1585426 es el mismo texto compartido desde el índice anterior.",
+    "Marcador ??? conservado."
+  ]
+}
