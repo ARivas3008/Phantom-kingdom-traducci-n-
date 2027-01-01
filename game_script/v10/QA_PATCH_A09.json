@@ -1,0 +1,443 @@
+{
+  "version": "A09",
+  "base": "A08",
+  "locked_gallery_thumbnails": [
+    {
+      "name": "THUM_NP01.IMY",
+      "size_before": 2772,
+      "size_after": 2584,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP02.IMY",
+      "size_before": 2872,
+      "size_after": 2664,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP03.IMY",
+      "size_before": 2764,
+      "size_after": 2608,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP04.IMY",
+      "size_before": 2888,
+      "size_after": 2632,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP05.IMY",
+      "size_before": 2796,
+      "size_after": 2596,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP06.IMY",
+      "size_before": 2884,
+      "size_after": 2644,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP07.IMY",
+      "size_before": 2764,
+      "size_after": 2588,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP08.IMY",
+      "size_before": 2780,
+      "size_after": 2612,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP09.IMY",
+      "size_before": 2796,
+      "size_after": 2592,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP10.IMY",
+      "size_before": 2784,
+      "size_after": 2616,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP11.IMY",
+      "size_before": 2852,
+      "size_after": 2628,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP12.IMY",
+      "size_before": 2876,
+      "size_after": 2664,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP13.IMY",
+      "size_before": 2872,
+      "size_after": 2632,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP14.IMY",
+      "size_before": 2900,
+      "size_after": 2644,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP15.IMY",
+      "size_before": 2812,
+      "size_after": 2612,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP16.IMY",
+      "size_before": 2876,
+      "size_after": 2672,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP17.IMY",
+      "size_before": 2792,
+      "size_after": 2604,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP18.IMY",
+      "size_before": 2756,
+      "size_after": 2604,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP19.IMY",
+      "size_before": 2896,
+      "size_after": 2656,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP20.IMY",
+      "size_before": 2816,
+      "size_after": 2628,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP21.IMY",
+      "size_before": 2940,
+      "size_after": 2664,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP22.IMY",
+      "size_before": 2800,
+      "size_after": 2624,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP23.IMY",
+      "size_before": 2908,
+      "size_after": 2648,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP24.IMY",
+      "size_before": 2908,
+      "size_after": 2636,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP25.IMY",
+      "size_before": 2912,
+      "size_after": 2648,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP26.IMY",
+      "size_before": 2904,
+      "size_after": 2656,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP27.IMY",
+      "size_before": 2896,
+      "size_after": 2648,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP28.IMY",
+      "size_before": 2780,
+      "size_after": 2604,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP29.IMY",
+      "size_before": 2908,
+      "size_after": 2668,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP30.IMY",
+      "size_before": 2852,
+      "size_after": 2596,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP31.IMY",
+      "size_before": 2788,
+      "size_after": 2604,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP32.IMY",
+      "size_before": 2916,
+      "size_after": 2652,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP33.IMY",
+      "size_before": 2824,
+      "size_after": 2596,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP34.IMY",
+      "size_before": 2816,
+      "size_after": 2576,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP35.IMY",
+      "size_before": 2840,
+      "size_after": 2588,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP36.IMY",
+      "size_before": 2844,
+      "size_after": 2600,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP37.IMY",
+      "size_before": 2792,
+      "size_after": 2612,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP38.IMY",
+      "size_before": 2808,
+      "size_after": 2604,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP39.IMY",
+      "size_before": 2828,
+      "size_after": 2616,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP40.IMY",
+      "size_before": 2820,
+      "size_after": 2600,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP41.IMY",
+      "size_before": 2900,
+      "size_after": 2644,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP42.IMY",
+      "size_before": 2996,
+      "size_after": 2708,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP43.IMY",
+      "size_before": 2928,
+      "size_after": 2656,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP44.IMY",
+      "size_before": 2916,
+      "size_after": 2672,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP45.IMY",
+      "size_before": 2936,
+      "size_after": 2660,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP46.IMY",
+      "size_before": 2936,
+      "size_after": 2656,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP47.IMY",
+      "size_before": 2944,
+      "size_after": 2680,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP48.IMY",
+      "size_before": 2872,
+      "size_after": 2668,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP49.IMY",
+      "size_before": 2940,
+      "size_after": 2656,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP50.IMY",
+      "size_before": 2936,
+      "size_after": 2664,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP51.IMY",
+      "size_before": 2828,
+      "size_after": 2588,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP52.IMY",
+      "size_before": 2932,
+      "size_after": 2664,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP53.IMY",
+      "size_before": 3004,
+      "size_after": 2712,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP54.IMY",
+      "size_before": 2932,
+      "size_after": 2676,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP55.IMY",
+      "size_before": 2840,
+      "size_after": 2604,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP56.IMY",
+      "size_before": 2920,
+      "size_after": 2672,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP57.IMY",
+      "size_before": 2944,
+      "size_after": 2664,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP58.IMY",
+      "size_before": 2808,
+      "size_after": 2636,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP59.IMY",
+      "size_before": 2932,
+      "size_after": 2664,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP60.IMY",
+      "size_before": 2904,
+      "size_after": 2644,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP61.IMY",
+      "size_before": 2928,
+      "size_after": 2652,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP62.IMY",
+      "size_before": 2904,
+      "size_after": 2652,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP63.IMY",
+      "size_before": 2884,
+      "size_after": 2652,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP64.IMY",
+      "size_before": 2756,
+      "size_after": 2584,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP65.IMY",
+      "size_before": 2824,
+      "size_after": 2604,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP66.IMY",
+      "size_before": 2912,
+      "size_after": 2648,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP67.IMY",
+      "size_before": 2896,
+      "size_after": 2648,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP68.IMY",
+      "size_before": 2900,
+      "size_after": 2656,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP69.IMY",
+      "size_before": 2836,
+      "size_after": 2600,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP70.IMY",
+      "size_before": 2808,
+      "size_after": 2596,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP71.IMY",
+      "size_before": 2852,
+      "size_after": 2636,
+      "number_preserved": true
+    },
+    {
+      "name": "THUM_NP72.IMY",
+      "size_before": 2760,
+      "size_after": 2592,
+      "number_preserved": true
+    }
+  ],
+  "source_sha256": "c4bcdb7eb0c25a268b5cacc37e716d06d606a2db62bb00385af7d3bb01d23734",
+  "target_sha256": "3574fb589774a185158d53a9af089e7fa31754ac3b97e7374aaeafbf19bc5202",
+  "patch_sha256": "58f6ed09f256daea1a6f6272da06c09b931640715318320f950e1fae626a4437",
+  "patch_bytes": 15032322,
+  "full_delta_verified": true
+}

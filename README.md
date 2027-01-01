@@ -2,7 +2,15 @@
 
 Máster de trabajo para la edición japonesa de PSP. La extracción se ejecuta sobre la ISO aportada por el usuario; el repositorio público contiene código y metadatos, no el texto original, ISO ni datos binarios del juego.
 
-## Versión vigente: A08 acumulativa experimental (01/01/2027)
+## Versión vigente: A09 acumulativa experimental (01/01/2027)
+
+**[QA A09](game_script/v10/QA_PATCH_A09.json)** · [Prueba real](game_script/v10/QA_RUNTIME_A09.md) · [Generador](tools/a07/build_a09.py).
+
+- Galería: sustituidas las 72 miniaturas con el rótulo inglés por «Bloqueado», conservando número y CLUT. Se recorrieron las seis páginas con 2 de 72 ilustraciones desbloqueadas.
+- Guardado y carga real comprobados después del primer combate y de la creación de personajes. No es una partida de capítulos finales.
+- Xdelta acumulativo íntegro, velocidad original, entregado en privado.
+
+## A08 acumulativa experimental (referencia histórica, 01/01/2027)
 
 **[Notas A08](game_script/v10/README.md)** · [QA A08](game_script/v10/QA_PATCH_A08.json) · [QA A07](game_script/v10/QA_PATCH_A07.json) · [Herramientas](tools/a07/).
 
@@ -55,7 +63,7 @@ Máster de trabajo para la edición japonesa de PSP. La extracción se ejecuta s
 - Variante de prueba 60 FPS **retirada**: el número de fotogramas aumentó, pero se aceleró la ejecución completa del juego. A02 normal conserva la cadencia original.
 - Pruebas reales en PPSSPP 2.0.2 Linux: título, encuentro de Raiden y tutorial de combate. No representa QA de todas las rutas.
 
-Los archivos históricos están archivados; utilizar A08 para la prueba actual.
+Los archivos históricos están archivados; utilizar A09 para la prueba actual.
 
 ## GAME SCRIPT ES V4 / A01 (referencia histórica, 31/12/2026)
 
