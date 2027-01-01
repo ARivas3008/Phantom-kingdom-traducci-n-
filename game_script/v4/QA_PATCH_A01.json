@@ -1,0 +1,93 @@
+{
+  "source_rows": {
+    "TALK.DAT": 4137,
+    "PEOPLETALK.DAT": 781,
+    "TOWNTALK.DAT": 104,
+    "SCRIPT.DAT": 59
+  },
+  "expected_rows": {
+    "TALK.DAT": 4137,
+    "PEOPLETALK.DAT": 781,
+    "TOWNTALK.DAT": 104,
+    "SCRIPT.DAT": 59
+  },
+  "output_lines": {
+    "TALK.DAT": 3967,
+    "PEOPLETALK.DAT": 1017,
+    "TOWNTALK.DAT": 108,
+    "SCRIPT.DAT": 65
+  },
+  "max_bytes_pixels": {
+    "TALK.DAT": [
+      54,
+      323
+    ],
+    "PEOPLETALK.DAT": [
+      54,
+      317
+    ],
+    "TOWNTALK.DAT": [
+      50,
+      288
+    ],
+    "SCRIPT.DAT": [
+      54,
+      293
+    ]
+  },
+  "extra_pages_talk": 15,
+  "extra_instructions_script": 6,
+  "line_limit_bytes": 54,
+  "buffer_bytes": 56,
+  "width_budget_px": 326,
+  "padding": "even bytes; 0x41 substitution avoided",
+  "pair_table": 1399,
+  "issues": [],
+  "control_integrity": {
+    "TALK.DAT": {
+      "records": 1207,
+      "added_page_controls": 15,
+      "text_commands": 4056
+    },
+    "PEOPLETALK.DAT": {
+      "records": 339,
+      "text_commands": 1025
+    },
+    "TOWNTALK.DAT": {
+      "records": 57,
+      "text_commands": 108
+    },
+    "SCRIPT.DAT": {
+      "records": 3405,
+      "text_commands": 65
+    }
+  },
+  "sha256": {
+    "Phantom_Kingdom_Portable_JPN_PSP-Caravan.iso": "c4bcdb7eb0c25a268b5cacc37e716d06d606a2db62bb00385af7d3bb01d23734",
+    "Phantom_Kingdom_A01_JP_ES_Experimental.iso": "71da5eee0f501eaf741ec6306b7f86205db96c9ee05a3dfc10a9bc520ab1c88c",
+    "Phantom_Kingdom_A01_JP_ES_Experimental.xdelta": "bbc57cebf4fc3e8b099490ce410177c42a34bfefc8088c108a29a4363fd3c99e"
+  },
+  "font_runtime": "MIPS hook 0890dfdc: native proportional metrics + A09AZ optical pairs with collision clamp; 0890d590: word space 3px. Original JP codepoints except ASCII unaffected by hook.",
+  "untranslated_scope": "Non-TALK auxiliary structured menu/item/character/graphics resources, executable embedded text, and prerendered video subtitles not integrated.",
+  "runtime_validation": {
+    "emulator": "PPSSPP Headless 2.0.2 Linux (normal boot, no savestate)",
+    "duration_emulated_seconds": [
+      132,
+      200
+    ],
+    "observed": [
+      "intro original reaches opening scene",
+      "Spanish main scene including 3-line pages and accented glyphs",
+      "Spanish tutorial prompt and options",
+      "tutorial movements and attack executed",
+      "original combat menus remain Japanese"
+    ],
+    "not_tested": [
+      "physical PSP",
+      "Android PPSSPP",
+      "all branches/NPC/alternate endings",
+      "all other render paths"
+    ],
+    "status": "experimental smoke test passed"
+  }
+}
