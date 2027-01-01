@@ -1,0 +1,345 @@
+{
+  "source_rows": {
+    "TALK.DAT": 4137,
+    "PEOPLETALK.DAT": 781,
+    "TOWNTALK.DAT": 104,
+    "SCRIPT.DAT": 59
+  },
+  "expected_rows": {
+    "TALK.DAT": 4137,
+    "PEOPLETALK.DAT": 781,
+    "TOWNTALK.DAT": 104,
+    "SCRIPT.DAT": 59
+  },
+  "output_lines": {
+    "TALK.DAT": 3967,
+    "PEOPLETALK.DAT": 1017,
+    "TOWNTALK.DAT": 108,
+    "SCRIPT.DAT": 65
+  },
+  "max_bytes_pixels": {
+    "TALK.DAT": [
+      54,
+      326
+    ],
+    "PEOPLETALK.DAT": [
+      54,
+      326
+    ],
+    "TOWNTALK.DAT": [
+      54,
+      307
+    ],
+    "SCRIPT.DAT": [
+      54,
+      314
+    ]
+  },
+  "extra_pages_talk": 15,
+  "extra_instructions_script": 6,
+  "line_limit_bytes": 54,
+  "buffer_bytes": 56,
+  "width_budget_px": 326,
+  "padding": "even bytes; 0x41 substitution avoided",
+  "pair_table": 1411,
+  "issues": [],
+  "control_integrity": {
+    "TALK.DAT": {
+      "records": 1207,
+      "added_page_controls": 15,
+      "text_commands": 4056
+    },
+    "PEOPLETALK.DAT": {
+      "records": 339,
+      "text_commands": 1025
+    },
+    "TOWNTALK.DAT": {
+      "records": 57,
+      "text_commands": 108
+    },
+    "SCRIPT.DAT": {
+      "records": 3405,
+      "text_commands": 65
+    }
+  },
+  "sha256": {
+    "Phantom_Kingdom_Portable_JPN_PSP-Caravan.iso": "c4bcdb7eb0c25a268b5cacc37e716d06d606a2db62bb00385af7d3bb01d23734",
+    "Phantom_Kingdom_A03_JP_ES_Experimental.iso": "bdade9b45de359f662f91043b7ed10b06a498e794eaf355d8f4d3738df38f4d6",
+    "Phantom_Kingdom_A03_JP_ES_Experimental.xdelta": "b5f931e8e1b68d5134dc52bcadc8aaa405b58fb6d26a8a7979f185cac62396ce",
+    "Phantom_Kingdom_A04_JP_ES_Experimental.iso": "53a828231c1e616d014cf7b0682053f628cfbce59cd3c7657c4296637ee96eb2",
+    "Phantom_Kingdom_A04_JP_ES_Experimental.xdelta": "9cd28c4501466db31234114c8fa980ea1c14d0819be97e7389890e7acaddc363"
+  },
+  "font_runtime": "Native 4bpp atlas; A09AZ optical pairs adapted to native pixel extents; space 3px, uppercase accent offset in 3 renderers; code aliases unchanged; byte writer preserved.",
+  "untranslated_scope": "Graphical text and runtime paths not yet covered by end-to-end tests.",
+  "glyph_verification": {
+    "original_glyph_bitmap_count": 2469,
+    "original_glyph_bitmaps_changed": [],
+    "corrected_aliases": {
+      "Á": {
+        "body_preserved": true,
+        "separate_accent": true,
+        "draw_offset_native_px": -2,
+        "code": "f649"
+      },
+      "É": {
+        "body_preserved": true,
+        "separate_accent": true,
+        "draw_offset_native_px": -2,
+        "code": "f64a"
+      },
+      "Í": {
+        "body_preserved": true,
+        "separate_accent": true,
+        "draw_offset_native_px": -2,
+        "code": "f64b"
+      },
+      "Ó": {
+        "body_preserved": true,
+        "separate_accent": true,
+        "draw_offset_native_px": -2,
+        "code": "f64c"
+      },
+      "Ú": {
+        "body_preserved": true,
+        "separate_accent": true,
+        "draw_offset_native_px": -2,
+        "code": "f64d"
+      },
+      "Ñ": {
+        "body_preserved": true,
+        "separate_accent": true,
+        "draw_offset_native_px": -2,
+        "code": "f64e"
+      },
+      "Ü": {
+        "body_preserved": true,
+        "separate_accent": true,
+        "draw_offset_native_px": -2,
+        "code": "f64f"
+      },
+      "¡": {
+        "rotation_degrees": 180,
+        "code": "f650"
+      },
+      "¿": {
+        "rotation_degrees": 180,
+        "code": "f651"
+      }
+    },
+    "runtime_diagnostic": {
+      "version": "PPSSPP 2.0.2 Headless",
+      "same_text_both_versions": true,
+      "test_only_first_dialogue": true,
+      "captures": "diag_A02/62.png and diag_A03/62.png",
+      "visual_result": "Opening question point orientation and acute accents clearly visible; capital letter bodies retain native baseline."
+    }
+  },
+  "fps": {
+    "shipped": "Original native limiter (30 FPS gameplay), normal speed. A02 60fps removed.",
+    "unchanged_original_words": {
+      "0x8985df0": "03000000",
+      "0x8985df8": "01000000",
+      "0x881c034": "04000434",
+      "0x881c03c": "02000434"
+    },
+    "experimental_scheduler_gate": "Rejected: alternate scheduler gate interferes with title input; consecutive samples change only clock/copyright region, not evidence of 60 unique gameplay frames. No experimental 60fps delta distributed.",
+    "next_step": "Separate update timing from rendering, verify input edges and per-animation timing before claiming 60fps."
+  },
+  "menus": {
+    "executable": {
+      "applied": 564
+    },
+    "structured": {
+      "applied": 975
+    }
+  },
+  "catalog_a04": {
+    "new_fields": 3651,
+    "counts": {
+      "MAGIC.DAT.nombre": 431,
+      "MAGIC.DAT.descripcion": 431,
+      "MITEM.DAT.nombre": 748,
+      "MITEM.DAT.descripcion": 748,
+      "DUNGEON.DAT.nombre": 294,
+      "EVENT.DAT.titulo": 65,
+      "NAME.DAT.grupo_0": 208,
+      "NAME.DAT.grupo_1": 206,
+      "NAME.DAT.grupo_2": 206,
+      "NAME.DAT.grupo_3": 206,
+      "NAME.DAT.grupo_4": 108
+    },
+    "fixed_fields": 2717,
+    "name_pool": {
+      "groups": [
+        208,
+        206,
+        206,
+        206,
+        108
+      ],
+      "total": 934,
+      "previous_regex_candidates": 931,
+      "pointers_reparsed": 934,
+      "new_length": 9417,
+      "old_length": 11324
+    },
+    "max_bytes_including_terminator": {
+      "NAME.DAT.grupo_0": 13,
+      "DUNGEON.DAT.nombre": 32,
+      "NAME.DAT.grupo_1": 11,
+      "MAGIC.DAT.descripcion": 57,
+      "NAME.DAT.grupo_4": 19,
+      "MAGIC.DAT.nombre": 22,
+      "EVENT.DAT.titulo": 35,
+      "MITEM.DAT.nombre": 21,
+      "MITEM.DAT.descripcion": 57,
+      "NAME.DAT.grupo_2": 15,
+      "NAME.DAT.grupo_3": 13
+    },
+    "all_catalogs_reparsed": true,
+    "all_nontext_bytes_unchanged_in_fixed_records": true,
+    "all_A03_text_tables_unchanged": [
+      "CHAR.DAT",
+      "TOWNTALK.DAT",
+      "PEOPLETALK.DAT",
+      "TALK.DAT",
+      "WISH.DAT",
+      "SCRIPT.DAT",
+      "PROTECTION.DAT"
+    ],
+    "name_pool_romanization": "Names of established mythological, astronomical and real figures use recognizable Latin spellings when identifiable; uncertain foreign names use best-effort transliteration. 108 joke names localized.",
+    "special_magic_markers_preserved": true,
+    "issues": []
+  },
+  "exe_a04": {
+    "prior_index_count": 564,
+    "new_index_count": 225,
+    "total_index_count": 789,
+    "ignored": {
+      "139": "tabla orden kana, dato de entrada",
+      "756": "falso positivo binario"
+    },
+    "includes_debug_labels": true,
+    "credits_abbreviated_where_native_field_too_short": true,
+    "mixed_string_count": 85,
+    "new_mixed_count": 85,
+    "note": "789 indexed labels from the V2 inventory, plus 85 mixed-string locations; some overlap with earlier interior-suffix candidates, so 874 is a count of audited entries, not distinct UI strings.",
+    "mixed_overlap_handling": "Replaced full strings at 0x1830d8 and 0x18479c; disassembly comments for the earlier interior suffixes stem from stale symbolic register propagation after a load. ED Alex similarly was an interior false candidate."
+  },
+  "remaining_scope": {
+    "START2_entries": [
+      "LF_TEX0.IMY",
+      "LF_TEX1.IMY",
+      "LF_TEX2.IMY",
+      "LF_TEX3.IMY",
+      "BIG_ICON.IMY",
+      "CONFINE.IMY",
+      "EFFECT.DAT",
+      "ICON.IMY",
+      "ITA.IMY",
+      "MES_BACK.IMY",
+      "MES_MJ.IMY",
+      "NUMBER_2.IMY",
+      "NIS_LOGO.IMY",
+      "OBJECT.DAT",
+      "SYS_ICON.IMY",
+      "SIDE.IMY",
+      "SYS1.IMY",
+      "SYS2.IMY",
+      "SYS3.IMY",
+      "SYS4.IMY",
+      "SYS5.IMY",
+      "TILE.IMY",
+      "TITLE.IMY",
+      "UP.IMY",
+      "WF.DAT",
+      "WAKU.IMY",
+      "WAKU2.IMY",
+      "WAKU3.IMY",
+      "WAKU4.IMY",
+      "WBG.IMY",
+      "WBG02.IMY",
+      "WBG2.IMY",
+      "WBG3.IMY"
+    ],
+    "SYS.DAT2": "3 PNG assets",
+    "DATA2.DAT": "encrypted PGD install cache; not independently decrypted, may load old JP resources if installed",
+    "unverified": "Graphical labels, textures, subtitle/video graphics, encrypted install cache, all unvisited runtime paths. Kana input tables remain intentionally."
+  },
+  "residual_exe_scan": {
+    "sections": [
+      [
+        "0x180a00",
+        "0xe9c8"
+      ],
+      [
+        "0x18f400",
+        "0x4fbc7"
+      ]
+    ],
+    "matches": [
+      {
+        "offset": "0x184030",
+        "byte_length": 138,
+        "status": "kana_input_table"
+      },
+      {
+        "offset": "0x197da6",
+        "byte_length": 6,
+        "status": "nontext_binary"
+      },
+      {
+        "offset": "0x1be270",
+        "byte_length": 180,
+        "status": "kana_input_table"
+      },
+      {
+        "offset": "0x1be326",
+        "byte_length": 180,
+        "status": "kana_input_table"
+      },
+      {
+        "offset": "0x1c3580",
+        "byte_length": 180,
+        "status": "kana_input_table"
+      },
+      {
+        "offset": "0x1c3636",
+        "byte_length": 180,
+        "status": "kana_input_table"
+      }
+    ],
+    "unresolved": 0,
+    "limitations": "NUL-bounded printable CP932; excludes one-character candidates and other encodings, graphics and encrypted cache. No claim of total runtime coverage."
+  },
+  "runtime_a04": {
+    "emulator": "PPSSPP 2.0.2 Headless Linux",
+    "tested_release_sha256": "53a828231c1e616d014cf7b0682053f628cfbce59cd3c7657c4296637ee96eb2",
+    "from_new_game": true,
+    "duration_emulated_seconds": 265,
+    "result": "Title, introductory scene, battle tutorial, skill selector, executed Zodiac, returned to turn menu; no crash in observed interval.",
+    "evidence": [
+      "qa_combat_release/final_tut_196.png",
+      "qa_combat_release/final_tut_220.png",
+      "qa_combat_release/final_tut_252.png"
+    ],
+    "untranslated_labels_observed": [
+      "HP",
+      "SP",
+      "SKILL",
+      "ATK",
+      "武器",
+      "ATTACK",
+      "TOTAL DAMAGE",
+      "POP.",
+      "CHECK!"
+    ],
+    "executable_exact_strings_absent": [
+      "武器",
+      "SKILL",
+      "ATTACK",
+      "TOTAL DAMAGE"
+    ],
+    "note": "Labels are likely textured or assembled from assets; graphically audit before editing. No claim all skills or menus have been exercised."
+  }
+}
