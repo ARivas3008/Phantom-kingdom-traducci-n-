@@ -2,7 +2,19 @@
 
 Máster de trabajo para la edición japonesa de PSP. La extracción se ejecuta sobre la ISO aportada por el usuario; el repositorio público contiene código y metadatos, no el texto original, ISO ni datos binarios del juego.
 
-## Versión vigente: GAME SCRIPT ES V3 (31/12/2026)
+## Versión vigente: GAME SCRIPT ES V4 / A01 experimental (31/12/2026)
+
+**[V4 — Auditoría contextual y primer xdelta](game_script/v4/README.md)**. 5.081 filas originales cubiertas (4.991 traducidas y 90 de maquetación), revisión de 854 indicadores contextuales, 547 registros antes pendientes, 161 cambios lingüísticos y 15 condensaciones técnicas. Glosario de 62 términos y 39 perfiles de voz.
+
+- [Auditoría contextual V4](game_script/v4/AUDIT_CONTEXT_V4.json).
+- [QA del parche A01](game_script/v4/QA_PATCH_A01.json): reparseo de cuatro tablas, controles conservados, 54 bytes de texto por línea y ancho visible medido, 15 páginas de continuación y 6 instrucciones de texto SCRIPT adicionales.
+- [Glosario V4](game_script/v4/GLOSSARY_V4.tsv) y [perfiles de voz](game_script/v4/SPEAKER_VOICES_V4.tsv).
+- [Herramientas de reinserción A01](tools/a01/): fuente nativa 4 bpp, métrica proporcional, kerning de 1.399 pares adaptado de FontB A09AZ, espacio de 3 px.
+- Prueba PPSSPP 2.0.2 Linux: escena inicial, selección del tutorial y primer ataque en combate. Pendientes otras rutas y dispositivos, menús, gráficos y subtítulos de vídeo.
+
+El xdelta y el máster bilingüe se entregan en privado. La ISO original y los recursos binarios no se incluyen en el repositorio público.
+
+## GAME SCRIPT ES V3 (referencia histórica, 31/12/2026)
 
 **[V3 — Traducción contextual, voces y auditoría](game_script/v3/README.md)**: 4.991 segmentos textuales traducidos del japonés, 90 de maquetación conservados, 5.081 IDs y 582 escenas. 39 perfiles de voz, 16 invitados identificados por clase del ejecutable y 176 casos de contextualización documentados. Consulte el [informe V3](game_script/v3/AUDIT_V3.json), [perfiles de voz](game_script/v3/SPEAKER_VOICES.tsv), [glosario](game_script/v3/GLOSSARY.tsv) y [casos contextuales](game_script/v3/CONTEXT_RANGES.tsv). El máster bilingüe completo se conserva en el paquete privado V3; este repositorio contiene código y metadatos. Traducción en borrador, pendiente de QA visual y reinserción.
 
