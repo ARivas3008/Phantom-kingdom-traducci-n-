@@ -1,0 +1,231 @@
+{
+  "version": "A12",
+  "base": "A11",
+  "assets": [
+    {
+      "name": "BG020.MPB",
+      "old_size": 72320,
+      "new_size": 86820,
+      "old_offset": 74692096,
+      "new_offset": 393728
+    },
+    {
+      "name": "BG030.MPB",
+      "old_size": 187424,
+      "new_size": 183024,
+      "old_offset": 75272192,
+      "new_offset": 75272192
+    },
+    {
+      "name": "BG031.MPB",
+      "old_size": 200508,
+      "new_size": 192988,
+      "old_offset": 75460096,
+      "new_offset": 75460096
+    },
+    {
+      "name": "BG032.MPB",
+      "old_size": 159532,
+      "new_size": 158060,
+      "old_offset": 75660800,
+      "new_offset": 75660800
+    },
+    {
+      "name": "BG033.MPB",
+      "old_size": 165928,
+      "new_size": 161500,
+      "old_offset": 75820544,
+      "new_offset": 75820544
+    },
+    {
+      "name": "BG034.MPB",
+      "old_size": 196992,
+      "new_size": 195384,
+      "old_offset": 75986944,
+      "new_offset": 75986944
+    },
+    {
+      "name": "BG035.MPB",
+      "old_size": 185828,
+      "new_size": 184524,
+      "old_offset": 76184064,
+      "new_offset": 76184064
+    },
+    {
+      "name": "BG172.MPB",
+      "old_size": 130396,
+      "new_size": 122496,
+      "old_offset": 88494592,
+      "new_offset": 88494592
+    },
+    {
+      "name": "BG173.MPB",
+      "old_size": 100340,
+      "new_size": 102848,
+      "old_offset": 88625152,
+      "new_offset": 480768
+    },
+    {
+      "name": "BG174.MPB",
+      "old_size": 98936,
+      "new_size": 100764,
+      "old_offset": 88725504,
+      "new_offset": 583680
+    },
+    {
+      "name": "BG175.MPB",
+      "old_size": 100088,
+      "new_size": 103248,
+      "old_offset": 88824832,
+      "new_offset": 684544
+    },
+    {
+      "name": "BG176.MPB",
+      "old_size": 100324,
+      "new_size": 101972,
+      "old_offset": 88925184,
+      "new_offset": 787968
+    }
+  ],
+  "backgrounds_audited": 96,
+  "backgrounds_translated": 12,
+  "banner_slots": 6,
+  "keyboard": {
+    "keyboard_rows": [
+      "ABCDEFGHIJKLMNÑ",
+      "OPQRSTUVWXYZÁÉÍ",
+      "abcdefghijklmnñ",
+      "opqrstuvwxyzáéí",
+      "0123456789+-!?%",
+      "ÓÚÜóúü¿¡&.,/()~"
+    ],
+    "tables": [
+      "0x1be3dc",
+      "0x1c36ec"
+    ],
+    "wrapper": "0x8cb77ac",
+    "preview_wrapper": "0x8cb7880",
+    "hook_bytes": 408,
+    "instructions": {
+      "0x88c81c8": {
+        "before": "0a25040c",
+        "after": "ebdd320e"
+      },
+      "0x88c8034": {
+        "before": "0a25040c",
+        "after": "20de320e"
+      },
+      "0x88c837c": {
+        "before": "05008528",
+        "after": "00000000"
+      },
+      "0x88c8380": {
+        "before": "40310400",
+        "after": "40310400"
+      },
+      "0x88c8384": {
+        "before": "80380400",
+        "after": "40380400"
+      },
+      "0x88c8388": {
+        "before": "0100a538",
+        "after": "2320c700"
+      },
+      "0x88c838c": {
+        "before": "2330c700",
+        "after": "00000000"
+      },
+      "0x88c8390": {
+        "before": "00390500",
+        "after": "00000000"
+      },
+      "0x88c8394": {
+        "before": "2338e500",
+        "after": "00000000"
+      },
+      "0x88c8398": {
+        "before": "0a008428",
+        "after": "00000000"
+      },
+      "0x88c839c": {
+        "before": "2328e500",
+        "after": "00000000"
+      },
+      "0x88c83a0": {
+        "before": "01008438",
+        "after": "00000000"
+      },
+      "0x88c83a4": {
+        "before": "2128c500",
+        "after": "00000000"
+      },
+      "0x88c83a8": {
+        "before": "00310400",
+        "after": "00000000"
+      },
+      "0x88c83ac": {
+        "before": "2330c400",
+        "after": "00000000"
+      },
+      "0x88c83b0": {
+        "before": "2320c400",
+        "after": "00000000"
+      },
+      "0x88c83b4": {
+        "before": "2120a400",
+        "after": "00000000"
+      },
+      "0x88c91a4": {
+        "before": "0300043c",
+        "after": "02000524"
+      },
+      "0x88c91a8": {
+        "before": "3c6d80ac",
+        "after": "449d85ac"
+      },
+      "0x88caf4c": {
+        "before": "0300043c",
+        "after": "02000524"
+      },
+      "0x88caf50": {
+        "before": "3c6d80ac",
+        "after": "449d85ac"
+      },
+      "0x88569dc": {
+        "before": "80010934",
+        "after": "27000724"
+      },
+      "0x8856a50": {
+        "before": "25000534",
+        "after": "48000524"
+      },
+      "0x8847f74": {
+        "before": "04000734",
+        "after": "27000724"
+      },
+      "0x8847ff8": {
+        "before": "25000534",
+        "after": "48000524"
+      },
+      "0x8848628": {
+        "before": "04000734",
+        "after": "1f000724"
+      },
+      "0x88486d0": {
+        "before": "25000634",
+        "after": "40000624"
+      }
+    },
+    "default_page": 2,
+    "stage_clear_shift_native_pixels": [
+      70,
+      70,
+      54
+    ]
+  },
+  "source_sha256": "c4bcdb7eb0c25a268b5cacc37e716d06d606a2db62bb00385af7d3bb01d23734",
+  "target_sha256": "771bdec072e51c0a511daf71cee09b2ff3d9cc0e9e9c1ebd9e2e27b5f8b2dbe1",
+  "patch_sha256": "57cc15e99c17b08f7bd59355a85b4346bc4ecfc038577a17877cabf44a693782",
+  "patch_bytes": 26576342,
+  "full_delta_verified": true
+}
