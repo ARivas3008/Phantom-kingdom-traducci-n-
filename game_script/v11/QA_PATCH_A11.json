@@ -1,0 +1,31 @@
+{
+  "version": "A11",
+  "base": "A10",
+  "source_sha256": "c4bcdb7eb0c25a268b5cacc37e716d06d606a2db62bb00385af7d3bb01d23734",
+  "target_sha256": "4578a78d4a840b0e7b66f12eabf655b482b316693f9f340d0f769f8567d810fc",
+  "patch_sha256": "ae5a031b99e9fe29953788496e4cdd406685ba29bd51ca114f72a41381a782eb",
+  "patch_bytes": 24884433,
+  "full_delta_verified": true,
+  "save_metadata_offsets": [
+    {
+      "offset": "0x18d9f4",
+      "capacity": 12,
+      "translation": " %s  NV%4d"
+    },
+    {
+      "offset": "0x18da04",
+      "capacity": 24,
+      "translation": "Historia superada: %3d\n"
+    },
+    {
+      "offset": "0x18da1c",
+      "capacity": 24,
+      "translation": "Extras superados: %3d\n"
+    },
+    {
+      "offset": "0x18da34",
+      "capacity": 44,
+      "translation": "Phantom Kingdom PORTABLE - Datos guardados"
+    }
+  ]
+}
