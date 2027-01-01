@@ -1,0 +1,9 @@
+route	source_id	required	excluded	next_id	meaning	evidence
+seleccion_normal	950	906	907,910,3797	907	ruta final buena	TALK-1074 0c
+seleccion_alternativa	950	906,3797	907,910	910	ruta final alternativa	TALK-1075 0c
+buena	907	906	907,999	908	desenlace principal	TALK-1076 09/0c
+buena	908	907	908,999	909	transición al epílogo	TALK-1077 09/0c
+buena	909	908	909,999		epílogo; flag 999	TALK-1078 09
+alternativa	910	906	910,999	911/912	combate final alternativo	TALK-1079 y cabeceras
+alternativa_victoria	911	910	911,999		victoria; final no bueno	TALK-1080 contexto y flag 999
+alternativa_derrota	912	910	912,999		derrota; final no bueno	TALK-1081 contexto
