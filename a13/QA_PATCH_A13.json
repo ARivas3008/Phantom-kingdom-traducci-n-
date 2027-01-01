@@ -1,0 +1,54 @@
+{
+  "version": "A13",
+  "base": "A12",
+  "assets": [
+    {
+      "name": "START.KS4/ANM0000.DAT",
+      "before": 4493760,
+      "after": 4493760
+    },
+    {
+      "name": "START.KS4/TALK.DAT",
+      "before": 225465,
+      "after": 225455
+    },
+    {
+      "name": "START2/SYS_ICON.IMY",
+      "before": 7200,
+      "after": 7200
+    },
+    {
+      "name": "START2/SYS1.IMY",
+      "before": 9984,
+      "after": 9928
+    },
+    {
+      "name": "START2/SYS4.IMY",
+      "before": 5684,
+      "after": 5700
+    },
+    {
+      "name": "START2/SYS5.IMY",
+      "before": 6212,
+      "after": 6208
+    },
+    {
+      "name": "EBOOT.BIN",
+      "before": 2538996,
+      "after": 2539328
+    }
+  ],
+  "center_audited": 196,
+  "center_shifted": 71,
+  "center_regenerated": 17,
+  "text_rows": 5081,
+  "text_pages": 2634,
+  "text_changes": 15,
+  "unmatched_punctuation": 0,
+  "literal_unknown_placeholder": "???",
+  "source_sha256": "c4bcdb7eb0c25a268b5cacc37e716d06d606a2db62bb00385af7d3bb01d23734",
+  "target_sha256": "9cd80c51f66b20f7c61cf7d57b644c7d96f44e4793400c723b85dd2912b43506",
+  "patch_sha256": "6f3540cb979e2e151602aa007d6cc40c58919b7fddc7567c56c19cf02c2213fa",
+  "patch_bytes": 26576345,
+  "full_delta_verified": true
+}
