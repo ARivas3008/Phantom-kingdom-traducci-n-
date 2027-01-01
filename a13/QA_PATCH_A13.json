@@ -39,7 +39,7 @@
     }
   ],
   "center_audited": 196,
-  "center_shifted": 71,
+  "center_shifted": 57,
   "center_regenerated": 17,
   "text_rows": 5081,
   "text_pages": 2634,
@@ -47,8 +47,8 @@
   "unmatched_punctuation": 0,
   "literal_unknown_placeholder": "???",
   "source_sha256": "c4bcdb7eb0c25a268b5cacc37e716d06d606a2db62bb00385af7d3bb01d23734",
-  "target_sha256": "9cd80c51f66b20f7c61cf7d57b644c7d96f44e4793400c723b85dd2912b43506",
-  "patch_sha256": "6f3540cb979e2e151602aa007d6cc40c58919b7fddc7567c56c19cf02c2213fa",
+  "target_sha256": "65821b1638da83ecefe09b9b7975fdcf82781febda1eed2605d1f80745aa7347",
+  "patch_sha256": "965d7bfd4c7cb694ef2a170f3e3176475eb88517ecb839ba86a31b98b4622878",
   "patch_bytes": 26576345,
   "full_delta_verified": true
 }
