@@ -1,0 +1,41 @@
+voice_id	nombre_es	nombre_jp	registro	marcas_japonesas	pauta_es	evidencia
+zetta	Zetta	ゼタ	grandilocuente, autoritario, cómico cuando se frustra	我・我が・貴様・なり・ぬ・ふはははっ	Majestad y teatralidad; «mi», «este Rey Demonio», «insolente»; imperativos; arcaísmo moderado sin castellano artificial.	TALK-1030/1031/1032
+pram	Pram	プラム	segura, elegante, mordaz, juguetona	私・あなた・わ・ね・ふふっ	Tuteo; preguntas retóricas; ironía fina e insinuaciones de superioridad, no insultos añadidos.	TALK-1032/1035
+alex	Alexander (Alex)	アレク	bravucón, informal, provocador	オレ様・てめぇ・じゃねぇ・ぜ	Tuteo callejero sin regionalismo; «yo», «imbécil», «venga», frases cortas y agresivas.	TALK-1038/1056/1071
+salome	Salomé	サロメ	afectuosa, reservada, solemne y resuelta	私・あなた・ね・わ	Serena y contenida, expresiones de amor sin sobreactuar; firmeza cuando confronta.	TALK-1048/1070/1072
+petta	Petta	ペタ	joven de educación aristocrática; formal, perspicaz, firme y afectiva	私・お父様・ですわ・まいりました・ませ	Trata a Zetta de usted y «padre mío»; conserva refinamiento incluso al desafiar y despedida afectiva; no infantilizar.	TALK-1120–1134
+kingdark	King Dark	キングダーク	fofo, ceremonioso, petulante	我輩・ぞ・である	Voz pomposa, un tanto anticuada, apelativos honoríficos con efecto cómico.	TALK-1052
+seedle	Seedle	シードル	gélido, intimidante, áspero cuando pierde el control	貴様・オレ・ねぇ・くっくっ	Formal y cortante al inicio; descender a insulto vulgar y rabia al revelarse el agravio.	TALK-1041/1071
+mickey	Mickey	ミッキー	fingidamente inocente, nervioso, evasivo	ボク・だよ・ね・キミ	Tuteo juvenil y titubeos; amabilidad manipuladora; no convertirlo en niño literal.	TALK-1032–1035
+orferia	Orfelia	オルフェリア	refinada, zalamera, sádica con dulzura	ワタクシ・ちゃん・かしら・ふふっ	Cortesía teatral; diminutivos solo si reproducen condescendencia; malicia indirecta.	TALK-1033–1035
+dryzen	Dryzen	ドライゼン	burdo, hedonista, violento	ガハハハハッ・命令形	Carcajadas graves, frase breve y exclamativa.	TALK-1032–1035
+valvoga	Valvoga	ヴァルヴォルガ	entidad fusionada; Mickey toma el control tras el despertar	邪神・formas colectivas	Respetar primera persona según hablante; en 1095 la voz de Mickey se confirma por el tratamiento de Orfelia.	TALK-1094/1095
+babylon	Babilón	バビロン	anciano campechano, sabio, despistado	ワシ・じゃ・のぅ・坊や	Registro anciano afectuoso, «muchacho», giros tradicionales sin dialecto caricaturizado.	TALK-1037/1060
+babylon_young	Babilón (joven)	バビロン	sereno, cortés, caballeroso	私・キミ・かね	Trato de tú educado; voz limpia, contenida, sin arcaísmos del anciano.	TALK-1096
+trenia	Trenia	トレニア	despreocupada, lacónica, aparentemente ingenua, perspicaz	私・うん・もん・よ	Frases sencillas, naturalidad casi despreocupada en escenas graves; revelación final mantiene calidez.	TALK-1032/1052/1076
+marona	Marona	マローネ	amable, juvenil, empática	かな・ね・丁寧語	Tuteo amistoso y preguntas sinceras; cautela con desconocidos.	TALK-1082
+castille	Castille	カスティル	tímida, cariñosa, preocupada por su hermano	お兄ちゃん・かな	Delicadeza, dudas y pausas; «hermano» o «hermanito» según destinatario, sin exagerar.	TALK-1082
+laharl	Laharl	ラハール	arrogante, explosivo, orgulloso	オレ様・お前・なっ	Conservar fanfarronería juvenil, distinguir grandilocuencia de Zetta.	TALK-1090/1105
+etna	Etna	エトナ	burlona, cínica, coloquial, estratégicamente respetuosa	です・フリ・皮肉	Cortesía fingida ante Laharl; ironía mordaz sin añadir groserías.	TALK-1090
+flonne	Flonne	フロン	cortés, idealista, optimista, amor	です・ます・愛	Registro amable y enfático; cortesía, idealismo y entusiasmo.	TALK-1090/PEOPLETALK-0245
+asagi	Asagi	アサギ	protagonista aspirante, frustrada, metanarrativa	新作・主人公・interjecciones	Coloquial juvenil; conservar ruptura de cuarta pared sin sobreexplicarla.	TALK-1092/1093
+raiden	Raiden	ライデン	lacónico, marcial, leal	主君・命・貴様	Declaraciones cortas y solemnes, vocabulario militar.	TALK-1030/1045
+corn	Mazorquita	もろこしくん	rural, campechano, franco y socarrón	オラ・おめぇ・じゃろ・ねぇ・ぞい	Nombre semántico provisional: Mazorquita; registro rural natural, sin imitar dialecto regional español de forma caricaturesca.	TALK-1060/1061
+mediator	Mediador	調停者	temible en su papel, airado y cómico	許さん・食べ物の恨み	Amenaza solemne y resentimiento desproporcionado por comida.	TALK-1060
+prinny	Prinny	プリニー	coletilla distintiva	っす	Coletilla «tío» cuando aparece っす; no añadirla a voces ajenas.	TALK-1108/PEOPLETALK-0253
+baal	Baal	バール	silencio amenazante	無言	Conservar silencios; no atribuir voz inventada.	TALK-1105
+deathsaber	Death Saber	デスサーベル	silencio	una aparición	Conservar el silencio; no inventar personalidad a partir de una sola aparición.	TALK corpus retrato 630
+system	Sistema / narrador		neutral, descriptivo, didáctico	説明・ヘルプ・獲得	Terminología de interfaz uniforme; imperativos claros; nada de voz individual salvo texto explícito.	TALK etc.
+book	Libro Omnisciente y Omnipotente	全知全能の書	oracular, insulto deliberadamente coloquial	アホ・バカさ加減	Contraste entre profecía solemne y burla infantil; inscripciones como actos declarativos.	TALK-1031/1043/1044/1120
+choice	Jugador (opción)		decisión breve, dependiente de situación	opciones	Conservar sentido y contraste, binarios claros; diferenciar voz del actor cuando la opción lo exige.	TALK/TOWNTALK
+npc	NPC genérico		variable por intervención; puede ser cortés, coloquial, quejoso, didáctico o irónico	です・ます・だよ・ね	Ajustar registro por escena; no inventar identidad fija ni género. El tratamiento 様 se refleja como Lord/Lady provisional.	PEOPLETALK.DAT; grupo por progreso y variante
+merchant	Comerciante		amable, dialecto comercial de Kansai	まいど・おおきに・やさかい・んか	Cordial, dúctil; «¡Buenas!», «¡Gracias por venir!», sin trasplantar dialecto regional.	TOWNTALK 4
+mechanic	Mecánico		informal, práctico	だぜ・かい・ありがとよ	Tuteo directo, taller coloquial.	TOWNTALK 5
+scientist	Científica		curiosa, informal, experimental	たいの・よ・ね	Tuteo, humor seco de experimentos.	TOWNTALK 6
+healer	Sanadora		cortés, profesional	わたくし・ください	Registro de atención; «permítame», instrucciones claras.	TOWNTALK 7
+skill	Especialista en técnicas		juguetona	ネ・イイこと	Tuteo dinámico, sugerencia pícara solo cuando original.	TOWNTALK 8
+painter	Pintor/a		infantil, onomatopéyico	ぬりぬり・ちゃった	Reproducir juego de pintar («¿Pintamos?») y expresiones sencillas.	TOWNTALK 9
+machine	Máquina/edificio automático		automático, formal, telegráfico	稼動・故障中・システム	Estado nominal y formalidad comercial; no humanizar indiscriminadamente.	TOWNTALK 14–20
+prinny_baal	Prinny Baal	プリニーバール	silencio amenazante	無言	No incorporar la coletilla de un Prinny normal: es Baal, reconocido por Zetta pese a su apariencia.	TALK-1108-007/012; TALK-1110-004/005
+guest_unknown	Invitado reclutable (identidad sin confirmar)		silencio o respuesta mínima; no identificable solo por texto	……	No asignar nombre ni personalidad sin evidencia visual o enlace de código.	PEOPLETALK-0248–0257
+crowd	Multitud / voces no individualizadas		gritos de alarma; voces plurales	叫び・逃げろ	Gritos y avisos de alarma sin inventar identidad individual.	SCRIPT-2620
