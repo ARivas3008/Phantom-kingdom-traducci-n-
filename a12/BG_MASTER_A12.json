@@ -1,0 +1,131 @@
+[
+  {
+    "resource": "BG020.MPB",
+    "lines": [
+      "Próximo episodio"
+    ],
+    "original_bytes": 72320,
+    "new_bytes": 86820,
+    "modified_pixels": 35753
+  },
+  {
+    "resource": "BG030.MPB",
+    "lines": [
+      "No has cambiado nada.",
+      "Sigues siendo el mismo de aquellos tiempos..."
+    ],
+    "original_bytes": 187424,
+    "new_bytes": 183024,
+    "modified_pixels": 30632
+  },
+  {
+    "resource": "BG031.MPB",
+    "lines": [
+      "...Zetta.",
+      "¿No me amas?"
+    ],
+    "original_bytes": 200508,
+    "new_bytes": 192988,
+    "modified_pixels": 30337
+  },
+  {
+    "resource": "BG032.MPB",
+    "lines": [
+      "Entonces, a cambio...",
+      "¿Me concederías una cosa...?"
+    ],
+    "original_bytes": 159532,
+    "new_bytes": 158060,
+    "modified_pixels": 30440
+  },
+  {
+    "resource": "BG033.MPB",
+    "lines": [
+      "Oye, mi querido Zetta...",
+      "¿Morirías conmigo?"
+    ],
+    "original_bytes": 165928,
+    "new_bytes": 161500,
+    "modified_pixels": 28489
+  },
+  {
+    "resource": "BG034.MPB",
+    "lines": [
+      "A ti tampoco te queda mucho tiempo,",
+      "por la maldición del Mediador.",
+      "Muramos juntos y permanezcamos unidos para siempre..."
+    ],
+    "original_bytes": 196992,
+    "new_bytes": 195384,
+    "modified_pixels": 26345
+  },
+  {
+    "resource": "BG035.MPB",
+    "lines": [
+      "Je, je...",
+      "Hasta el final te niegas a contestarme..."
+    ],
+    "original_bytes": 185828,
+    "new_bytes": 184524,
+    "modified_pixels": 23886
+  },
+  {
+    "resource": "BG172.MPB",
+    "lines": [
+      "«Papá, rey supremo» está pensado",
+      "para quienes ya han superado",
+      "la historia principal.",
+      "No incluye tutorial y la trama da por hecho",
+      "que ya la has completado.",
+      "Si aún no la has jugado, te recomendamos",
+      "terminarla antes de empezar este episodio."
+    ],
+    "original_bytes": 130396,
+    "new_bytes": 122496,
+    "modified_pixels": 93930
+  },
+  {
+    "resource": "BG173.MPB",
+    "lines": [
+      "Capítulo 1",
+      "El Rey Demonio del Libro",
+      "y el Gran Rey Demonio"
+    ],
+    "original_bytes": 100340,
+    "new_bytes": 102848,
+    "modified_pixels": 16026
+  },
+  {
+    "resource": "BG174.MPB",
+    "lines": [
+      "Capítulo 2",
+      "El Rey Demonio receloso",
+      "y la hija sospechosa"
+    ],
+    "original_bytes": 98936,
+    "new_bytes": 100764,
+    "modified_pixels": 16929
+  },
+  {
+    "resource": "BG175.MPB",
+    "lines": [
+      "Capítulo 3",
+      "El Rey Demonio que se acerca",
+      "y las intrigas de la hija"
+    ],
+    "original_bytes": 100088,
+    "new_bytes": 103248,
+    "modified_pixels": 17308
+  },
+  {
+    "resource": "BG176.MPB",
+    "lines": [
+      "Capítulo final",
+      "El Rey Demonio en combate",
+      "y el desenlace de todo"
+    ],
+    "original_bytes": 100324,
+    "new_bytes": 101972,
+    "modified_pixels": 20061
+  }
+]
