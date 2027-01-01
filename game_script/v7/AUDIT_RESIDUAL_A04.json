@@ -1,0 +1,46 @@
+{
+  "sections": [
+    [
+      "0x180a00",
+      "0xe9c8"
+    ],
+    [
+      "0x18f400",
+      "0x4fbc7"
+    ]
+  ],
+  "matches": [
+    {
+      "offset": "0x184030",
+      "byte_length": 138,
+      "status": "kana_input_table"
+    },
+    {
+      "offset": "0x197da6",
+      "byte_length": 6,
+      "status": "nontext_binary"
+    },
+    {
+      "offset": "0x1be270",
+      "byte_length": 180,
+      "status": "kana_input_table"
+    },
+    {
+      "offset": "0x1be326",
+      "byte_length": 180,
+      "status": "kana_input_table"
+    },
+    {
+      "offset": "0x1c3580",
+      "byte_length": 180,
+      "status": "kana_input_table"
+    },
+    {
+      "offset": "0x1c3636",
+      "byte_length": 180,
+      "status": "kana_input_table"
+    }
+  ],
+  "unresolved": 0,
+  "limitations": "NUL-bounded printable CP932; excludes one-character candidates and other encodings, graphics and encrypted cache. No claim of total runtime coverage."
+}
