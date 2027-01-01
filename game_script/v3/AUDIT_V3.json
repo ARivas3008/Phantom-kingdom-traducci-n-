@@ -1,0 +1,91 @@
+{
+  "rows": 5081,
+  "unique_ids": 5081,
+  "attributions": {
+    "identificado_por_retrato": 3709,
+    "identificado_por_autopresentacion": 6,
+    "texto_escrito": 10,
+    "inscripcion": 10,
+    "atribucion_contextual": 19,
+    "maquetacion": 90,
+    "notificacion_del_libro": 1,
+    "rol_narrativo": 5,
+    "rol_o_voz_multiple": 5,
+    "sistema_narracion_o_efecto": 151,
+    "opcion_del_jugador": 136,
+    "narrador_tutorial_probable": 34,
+    "NPC_dinamico": 758,
+    "identificado_por_clase_y_ejecutable": 18,
+    "dummy": 5,
+    "rol_ciudad": 65,
+    "texto_motor": 5,
+    "identificado_por_etiqueta_script": 49,
+    "voz_colectiva": 5
+  },
+  "translation_status": {
+    "traducido_borrador_contextual": 4991,
+    "layout_preservado": 90
+  },
+  "group_status": {
+    "NPC": {
+      "traducido_borrador_contextual": 781
+    },
+    "ayuda": {
+      "traducido_borrador_contextual": 552,
+      "layout_preservado": 64
+    },
+    "ciudad": {
+      "traducido_borrador_contextual": 104
+    },
+    "eventos_opcionales": {
+      "traducido_borrador_contextual": 844,
+      "layout_preservado": 5
+    },
+    "finales_alternativos": {
+      "traducido_borrador_contextual": 291,
+      "layout_preservado": 2
+    },
+    "historia_Petta": {
+      "traducido_borrador_contextual": 670
+    },
+    "historia_principal": {
+      "traducido_borrador_contextual": 1402,
+      "layout_preservado": 8
+    },
+    "script_motor": {
+      "traducido_borrador_contextual": 59
+    },
+    "tutorial": {
+      "traducido_borrador_contextual": 288,
+      "layout_preservado": 11
+    }
+  },
+  "source_rows": 5080,
+  "source_ids_retained": 5080,
+  "added_layout_id": "TALK-1052-NEW-067b",
+  "scenes": 582,
+  "translated_non_layout_percent": 100.0,
+  "missing_source_ids": 0,
+  "empty_translations": 0,
+  "japanese_residual_ids": [],
+  "missing_native_glyphs_per_scene": [],
+  "used_voice_profiles": 39,
+  "context_cases": 176,
+  "context_note_ids": 546,
+  "context_note_text_ids": 545,
+  "context_candidate_flags": 854,
+  "lexical_candidate_ids": 756,
+  "context_review_status": {
+    "traducido_en_contexto_sin_nota_especifica": 3899,
+    "candidato_lexico_revision": 547,
+    "nota_contextual_especifica": 545,
+    "maquetacion": 90
+  },
+  "dynamic_npc_scene_profiles": 339,
+  "guest_class_mappings": 16,
+  "encoding_or_length_diagnostics": 4445,
+  "source_sha256": "ae387a389dfd9f55cc19a17d2de4c8c85877dd296549d3199b4dd0fe271b6b79",
+  "master_sha256": "28eb93429ba859addc06a3d24211fdc605e3f7e5bb81070a21f644cd1dbb775f",
+  "runtime_playtest": false,
+  "scope": "TALK.DAT, PEOPLETALK.DAT, TOWNTALK.DAT y texto inline identificado en SCRIPT.DAT; no incluye traducción de recursos auxiliares/gráficos"
+}
