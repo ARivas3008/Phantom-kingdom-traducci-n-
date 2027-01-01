@@ -1,0 +1,101 @@
+portrait	characters	speaker	evidence
+100	2	ソードマスター / 男主人公	CHAR.DAT offset 132
+110	1	ソードマスター	CHAR.DAT offset 132
+120	1	衛生兵	CHAR.DAT offset 132
+130	1	ヒーラー	CHAR.DAT offset 132
+140	1	魔法使い	CHAR.DAT offset 132
+150	1	魔法使い	CHAR.DAT offset 132
+160	1	陸軍歩兵	CHAR.DAT offset 132
+170	1	陸軍歩兵	CHAR.DAT offset 132
+180	1	盗賊	CHAR.DAT offset 132
+190	1	魔界厨師	CHAR.DAT offset 132
+200	1	商人	CHAR.DAT offset 132
+210	1	戦士	CHAR.DAT offset 132
+220	1	戦士	CHAR.DAT offset 132
+230	1	アーチャー	CHAR.DAT offset 132
+240	1	整備兵	CHAR.DAT offset 132
+250	1	博士	CHAR.DAT offset 132
+260	2	ライデン / 雷神	CHAR.DAT offset 132
+270	1	バーサーカー	CHAR.DAT offset 132
+280	1	ムチ使い	CHAR.DAT offset 132
+400	1	カスティル	CHAR.DAT offset 132
+410	1	プラム	CHAR.DAT offset 132
+420	1	アレク	CHAR.DAT offset 132
+430	1	バビロン	CHAR.DAT offset 132
+440	1	ヴァルヴォルガ	CHAR.DAT offset 132
+450	1	キングダーク	CHAR.DAT offset 132
+460	1	シードル	CHAR.DAT offset 132
+470	1	サロメ	CHAR.DAT offset 132
+500	1	アサギ	CHAR.DAT offset 132
+510	1	ラハール	CHAR.DAT offset 132
+520	2	プリニー / プリニーバール	CHAR.DAT offset 132
+530	1	エトナ	CHAR.DAT offset 132
+540	1	フロン	CHAR.DAT offset 132
+560	1	ゼタ	CHAR.DAT offset 132
+580	1	ペタ	CHAR.DAT offset 132
+600	1	にんじんくん	CHAR.DAT offset 132
+610	1	カボチャくん	CHAR.DAT offset 132
+620	1	もろこしくん	CHAR.DAT offset 132
+630	1	デスサーベル	CHAR.DAT offset 132
+640	1	りんごくん	CHAR.DAT offset 132
+650	1	プレゼンター	CHAR.DAT offset 132
+660	1	金属ゴーレム	CHAR.DAT offset 132
+670	1	ヴァンパイア	CHAR.DAT offset 132
+680	1	ダークオーラ	CHAR.DAT offset 132
+690	1	魔神１	CHAR.DAT offset 132
+700	1	魔神２	CHAR.DAT offset 132
+710	1	大食い	CHAR.DAT offset 132
+720	1	死神	CHAR.DAT offset 132
+730	1	マルタンボー	CHAR.DAT offset 132
+740	1	ペインター	CHAR.DAT offset 132
+750	1	エナジーくん	CHAR.DAT offset 132
+760	1	ベースガード	CHAR.DAT offset 132
+770	1	ハッピーさん	CHAR.DAT offset 132
+780	1	ペドロマン	CHAR.DAT offset 132
+790	1	ボンバーヘッド	CHAR.DAT offset 132
+4000	1	ローゼンガルテン	CHAR.DAT offset 132
+4100	1	カイザーベルグ	CHAR.DAT offset 132
+4200	1	ゾンマーフェルト	CHAR.DAT offset 132
+4300	1	ゴルトズィンゲン	CHAR.DAT offset 132
+4400	1	シルヴァーナー	CHAR.DAT offset 132
+4500	1	ドライトロンベ	CHAR.DAT offset 132
+4600	1	アイゼンクロイツ	CHAR.DAT offset 132
+4700	1	ゲシュペンスト	CHAR.DAT offset 132
+4800	1	トロッケン	CHAR.DAT offset 132
+4900	1	ヒンメルブルーメ	CHAR.DAT offset 132
+5000	1	シュバルツシルト	CHAR.DAT offset 132
+5100	1	フロッシュ	CHAR.DAT offset 132
+5200	1	ネーベルヴィント	CHAR.DAT offset 132
+5300	1	超合金ロボスーツ	CHAR.DAT offset 132
+5400	1	戦艦良綱	CHAR.DAT offset 132
+9980	1	全知全能の書	CHAR.DAT offset 132
+20030	1	研究所	CHAR.DAT offset 132
+20031	1	工場	CHAR.DAT offset 132
+20032	1	病院	CHAR.DAT offset 132
+20033	1	倉庫	CHAR.DAT offset 132
+20034	1	学校	CHAR.DAT offset 132
+20035	1	墓地	CHAR.DAT offset 132
+20036	1	食料プラント	CHAR.DAT offset 132
+20037	1	図書館	CHAR.DAT offset 132
+20038	1	灯台	CHAR.DAT offset 132
+20039	1	時計台	CHAR.DAT offset 132
+20040	1	売店	CHAR.DAT offset 132
+20041	1	小屋	CHAR.DAT offset 132
+20042	1	魔界ゲート	CHAR.DAT offset 132
+20043	1	詰所	CHAR.DAT offset 132
+20044	1	砦	CHAR.DAT offset 132
+20045	1	城	CHAR.DAT offset 132
+20046	1	見張りテント	CHAR.DAT offset 132
+20047	1	司令塔	CHAR.DAT offset 132
+20048	1	要塞	CHAR.DAT offset 132
+20049	1	犬小屋	CHAR.DAT offset 132
+9830	1	ミッキー	TALK-103/201: nombre en intervenciones vecinas
+9831	1	オルフェリア	TALK-203: nombre de ambas cabezas, TALK-909: habla de Mickey y Draizen
+9832	1	ドライゼン	TALK-105: se identifica por su nombre
+9850	1	バビロン	TALK-201: identificación directa
+9851	1	バビロン（若年）	TALK-1017: identificación directa, versión joven
+9870	1	サロメ	TALK-905: identificación directa
+9880	1	トレニア	TALK-907: identidad del libro y diálogo continuo
+9881	1	トレニア	TALK-907: identificación directa
+9890	1	調停者	TALK-801: rol explícito, nombre propio no establecido
+9892	1	マローネ	TALK-1001: identificación directa
