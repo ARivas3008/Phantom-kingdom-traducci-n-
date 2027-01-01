@@ -1,0 +1,4902 @@
+[
+  {
+    "asset": "ANM0000@13750",
+    "source": "賛成!",
+    "es": "¡SÍ!",
+    "slot": [
+      210,
+      0,
+      245,
+      16
+    ],
+    "before": [
+      7,
+      0,
+      27,
+      16
+    ],
+    "after": [
+      7,
+      0,
+      27,
+      16
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "ANM0000@13750",
+    "source": "反対!",
+    "es": "¡NO!",
+    "slot": [
+      210,
+      16,
+      245,
+      32
+    ],
+    "before": [
+      1,
+      0,
+      34,
+      16
+    ],
+    "after": [
+      1,
+      0,
+      34,
+      16
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "ANM0000@13750",
+    "source": "MANA UP",
+    "es": "MANÁ +",
+    "slot": [
+      194,
+      33,
+      249,
+      47
+    ],
+    "before": [
+      9,
+      1,
+      46,
+      12
+    ],
+    "after": [
+      9,
+      2,
+      46,
+      13
+    ],
+    "shift_y": 1,
+    "status": "centered"
+  },
+  {
+    "asset": "ANM0000@13750",
+    "source": "STEAL MISS!",
+    "es": "FALLO AL ROBAR",
+    "slot": [
+      121,
+      48,
+      226,
+      57
+    ],
+    "before": [
+      18,
+      1,
+      86,
+      7
+    ],
+    "after": [
+      18,
+      2,
+      86,
+      8
+    ],
+    "shift_y": 1,
+    "status": "centered"
+  },
+  {
+    "asset": "ANM0000@13750",
+    "source": "GET IN!",
+    "es": "¡DENTRO!",
+    "slot": [
+      185,
+      59,
+      231,
+      69
+    ],
+    "before": [
+      7,
+      2,
+      38,
+      8
+    ],
+    "after": [
+      7,
+      2,
+      38,
+      8
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "ANM0000@13750",
+    "source": "CHECK!",
+    "es": "¡REVISAR!",
+    "slot": [
+      65,
+      72,
+      104,
+      81
+    ],
+    "before": [
+      0,
+      0,
+      39,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      39,
+      9
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "ANM0000@13750",
+    "source": "Level Up",
+    "es": "Nivel +",
+    "slot": [
+      0,
+      96,
+      109,
+      127
+    ],
+    "before": [
+      15,
+      4,
+      93,
+      26
+    ],
+    "after": [
+      15,
+      5,
+      93,
+      27
+    ],
+    "shift_y": 1,
+    "status": "centered"
+  },
+  {
+    "asset": "ANM0000@13750",
+    "source": "場外!",
+    "es": "¡FUERA!",
+    "slot": [
+      15,
+      132,
+      100,
+      168
+    ],
+    "before": [
+      0,
+      2,
+      85,
+      33
+    ],
+    "after": [
+      0,
+      3,
+      85,
+      34
+    ],
+    "shift_y": 1,
+    "status": "centered"
+  },
+  {
+    "asset": "ANM0000@13750",
+    "source": "NO",
+    "es": "SIN",
+    "slot": [
+      49,
+      4,
+      76,
+      13
+    ],
+    "before": [
+      7,
+      1,
+      19,
+      7
+    ],
+    "after": [
+      7,
+      2,
+      19,
+      8
+    ],
+    "shift_y": 1,
+    "status": "centered"
+  },
+  {
+    "asset": "ANM0000@13750",
+    "source": "DATA",
+    "es": "DATOS",
+    "slot": [
+      49,
+      13,
+      76,
+      22
+    ],
+    "before": [
+      1,
+      1,
+      26,
+      7
+    ],
+    "after": [
+      1,
+      2,
+      26,
+      8
+    ],
+    "shift_y": 1,
+    "status": "centered"
+  },
+  {
+    "asset": "ANM0000@13750",
+    "source": "IN",
+    "es": "ENTRA",
+    "slot": [
+      174,
+      161,
+      192,
+      170
+    ],
+    "before": [
+      0,
+      0,
+      18,
+      8
+    ],
+    "after": [
+      0,
+      1,
+      18,
+      9
+    ],
+    "shift_y": 1,
+    "status": "centered"
+  },
+  {
+    "asset": "ANM0000@13750",
+    "source": "CONFINE",
+    "es": "CONFINAR",
+    "slot": [
+      194,
+      194,
+      241,
+      202
+    ],
+    "before": [
+      1,
+      0,
+      46,
+      7
+    ],
+    "after": [
+      1,
+      1,
+      46,
+      8
+    ],
+    "shift_y": 1,
+    "status": "centered"
+  },
+  {
+    "asset": "ANM0000@13750",
+    "source": "ATTACK",
+    "es": "ATACAR",
+    "slot": [
+      194,
+      210,
+      241,
+      218
+    ],
+    "before": [
+      1,
+      0,
+      46,
+      7
+    ],
+    "after": [
+      1,
+      1,
+      46,
+      8
+    ],
+    "shift_y": 1,
+    "status": "centered"
+  },
+  {
+    "asset": "ANM0000@13750",
+    "source": "MOVE",
+    "es": "MOVER",
+    "slot": [
+      146,
+      210,
+      177,
+      218
+    ],
+    "before": [
+      0,
+      0,
+      30,
+      7
+    ],
+    "after": [
+      0,
+      1,
+      30,
+      8
+    ],
+    "shift_y": 1,
+    "status": "centered"
+  },
+  {
+    "asset": "ANM0000@13750",
+    "source": "MAGIC",
+    "es": "MAGIA",
+    "slot": [
+      146,
+      226,
+      181,
+      234
+    ],
+    "before": [
+      0,
+      0,
+      34,
+      7
+    ],
+    "after": [
+      0,
+      1,
+      34,
+      8
+    ],
+    "shift_y": 1,
+    "status": "centered"
+  },
+  {
+    "asset": "ANM0000@13750",
+    "source": "THROW",
+    "es": "LANZAR",
+    "slot": [
+      194,
+      226,
+      233,
+      234
+    ],
+    "before": [
+      0,
+      0,
+      38,
+      7
+    ],
+    "after": [
+      0,
+      1,
+      38,
+      8
+    ],
+    "shift_y": 1,
+    "status": "centered"
+  },
+  {
+    "asset": "ANM0000@13750",
+    "source": "INVITE",
+    "es": "INVOCAR",
+    "slot": [
+      61,
+      243,
+      101,
+      250
+    ],
+    "before": [
+      0,
+      0,
+      39,
+      7
+    ],
+    "after": [
+      0,
+      0,
+      39,
+      7
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "ANM0000@13750",
+    "source": "POST",
+    "es": "PONER",
+    "slot": [
+      112,
+      243,
+      145,
+      250
+    ],
+    "before": [
+      0,
+      0,
+      32,
+      7
+    ],
+    "after": [
+      0,
+      0,
+      32,
+      7
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "ANM0000@13750",
+    "source": "LIFT",
+    "es": "ALZAR",
+    "slot": [
+      146,
+      243,
+      175,
+      250
+    ],
+    "before": [
+      1,
+      0,
+      28,
+      7
+    ],
+    "after": [
+      1,
+      0,
+      28,
+      7
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "ANM0000@13750",
+    "source": "UP",
+    "es": "SUBE",
+    "slot": [
+      179,
+      243,
+      198,
+      250
+    ],
+    "before": [
+      1,
+      0,
+      19,
+      7
+    ],
+    "after": [
+      1,
+      0,
+      19,
+      7
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "ANM0000@13750",
+    "source": "DOWN",
+    "es": "BAJA",
+    "slot": [
+      209,
+      243,
+      249,
+      250
+    ],
+    "before": [
+      0,
+      0,
+      39,
+      7
+    ],
+    "after": [
+      0,
+      0,
+      39,
+      7
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "ANM0000@16a50",
+    "source": "Presents",
+    "es": "Presenta",
+    "slot": [
+      52,
+      19,
+      157,
+      39
+    ],
+    "before": [
+      19,
+      3,
+      85,
+      17
+    ],
+    "after": [
+      19,
+      3,
+      85,
+      17
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "ANM0000@16a50",
+    "source": "Level",
+    "es": "Nivel",
+    "slot": [
+      199,
+      0,
+      256,
+      30
+    ],
+    "before": [
+      2,
+      5,
+      55,
+      24
+    ],
+    "after": [
+      2,
+      6,
+      55,
+      25
+    ],
+    "shift_y": 1,
+    "status": "centered"
+  },
+  {
+    "asset": "ANM0000@16a50",
+    "source": "Down",
+    "es": "Baja",
+    "slot": [
+      199,
+      32,
+      256,
+      64
+    ],
+    "before": [
+      8,
+      6,
+      49,
+      26
+    ],
+    "after": [
+      8,
+      6,
+      49,
+      26
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "ANM0000@19f00",
+    "source": "CHECK",
+    "es": "VER",
+    "slot": [
+      1,
+      0,
+      36,
+      6
+    ],
+    "before": [
+      12,
+      0,
+      23,
+      6
+    ],
+    "after": [
+      12,
+      0,
+      23,
+      6
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "ANM0000@19f00",
+    "source": "KEY",
+    "es": "LLAVE",
+    "slot": [
+      3,
+      7,
+      35,
+      16
+    ],
+    "before": [
+      3,
+      1,
+      28,
+      7
+    ],
+    "after": [
+      3,
+      2,
+      28,
+      8
+    ],
+    "shift_y": 1,
+    "status": "centered"
+  },
+  {
+    "asset": "ANM0000@19f00",
+    "source": "CHECK",
+    "es": "VER",
+    "slot": [
+      41,
+      0,
+      76,
+      6
+    ],
+    "before": [
+      12,
+      0,
+      23,
+      6
+    ],
+    "after": [
+      12,
+      0,
+      23,
+      6
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "ANM0000@19f00",
+    "source": "BOSS",
+    "es": "JEFE",
+    "slot": [
+      43,
+      7,
+      75,
+      16
+    ],
+    "before": [
+      6,
+      1,
+      25,
+      7
+    ],
+    "after": [
+      6,
+      2,
+      25,
+      8
+    ],
+    "shift_y": 1,
+    "status": "centered"
+  },
+  {
+    "asset": "ANM0000@19f00",
+    "source": "CHECK",
+    "es": "VER",
+    "slot": [
+      81,
+      0,
+      116,
+      6
+    ],
+    "before": [
+      12,
+      0,
+      23,
+      6
+    ],
+    "after": [
+      12,
+      0,
+      23,
+      6
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "ANM0000@19f00",
+    "source": "1TURN",
+    "es": "1 TURNO",
+    "slot": [
+      121,
+      1,
+      157,
+      9
+    ],
+    "before": [
+      4,
+      0,
+      33,
+      7
+    ],
+    "after": [
+      4,
+      1,
+      33,
+      8
+    ],
+    "shift_y": 1,
+    "status": "centered"
+  },
+  {
+    "asset": "ANM0000@19f00",
+    "source": "INVITE",
+    "es": "INVOCAR",
+    "slot": [
+      122,
+      10,
+      156,
+      17
+    ],
+    "before": [
+      1,
+      0,
+      33,
+      7
+    ],
+    "after": [
+      1,
+      0,
+      33,
+      7
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "ANM0000@19f00",
+    "source": "2TURN",
+    "es": "2 TURNO",
+    "slot": [
+      161,
+      1,
+      197,
+      9
+    ],
+    "before": [
+      4,
+      0,
+      33,
+      7
+    ],
+    "after": [
+      4,
+      1,
+      33,
+      8
+    ],
+    "shift_y": 1,
+    "status": "centered"
+  },
+  {
+    "asset": "ANM0000@19f00",
+    "source": "INVITE",
+    "es": "INVOCAR",
+    "slot": [
+      162,
+      10,
+      196,
+      17
+    ],
+    "before": [
+      1,
+      0,
+      33,
+      7
+    ],
+    "after": [
+      1,
+      0,
+      33,
+      7
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "ANM0000@19f00",
+    "source": "3TURN",
+    "es": "3 TURNO",
+    "slot": [
+      201,
+      1,
+      237,
+      9
+    ],
+    "before": [
+      4,
+      0,
+      32,
+      7
+    ],
+    "after": [
+      4,
+      1,
+      32,
+      8
+    ],
+    "shift_y": 1,
+    "status": "centered"
+  },
+  {
+    "asset": "ANM0000@19f00",
+    "source": "INVITE",
+    "es": "INVOCAR",
+    "slot": [
+      202,
+      10,
+      236,
+      17
+    ],
+    "before": [
+      1,
+      1,
+      33,
+      6
+    ],
+    "after": [
+      1,
+      1,
+      33,
+      6
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "ANM0000@19f00",
+    "source": "4TURN",
+    "es": "4 TURNO",
+    "slot": [
+      121,
+      105,
+      157,
+      113
+    ],
+    "before": [
+      4,
+      0,
+      32,
+      7
+    ],
+    "after": [
+      4,
+      1,
+      32,
+      8
+    ],
+    "shift_y": 1,
+    "status": "centered"
+  },
+  {
+    "asset": "ANM0000@19f00",
+    "source": "INVITE",
+    "es": "INVOCAR",
+    "slot": [
+      122,
+      114,
+      156,
+      121
+    ],
+    "before": [
+      1,
+      1,
+      33,
+      6
+    ],
+    "after": [
+      1,
+      1,
+      33,
+      6
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "ANM0000@19f00",
+    "source": "5TURN",
+    "es": "5 TURNO",
+    "slot": [
+      161,
+      105,
+      197,
+      113
+    ],
+    "before": [
+      4,
+      0,
+      32,
+      7
+    ],
+    "after": [
+      4,
+      1,
+      32,
+      8
+    ],
+    "shift_y": 1,
+    "status": "centered"
+  },
+  {
+    "asset": "ANM0000@19f00",
+    "source": "INVITE",
+    "es": "INVOCAR",
+    "slot": [
+      162,
+      114,
+      196,
+      121
+    ],
+    "before": [
+      1,
+      1,
+      33,
+      6
+    ],
+    "after": [
+      1,
+      1,
+      33,
+      6
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "ANM0000@19f00",
+    "source": "ATTACK",
+    "es": "ATACAR",
+    "slot": [
+      131,
+      74,
+      177,
+      81
+    ],
+    "before": [
+      1,
+      0,
+      45,
+      7
+    ],
+    "after": [
+      1,
+      0,
+      45,
+      7
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "ANM0000@19f00",
+    "source": "DEFENSE",
+    "es": "DEFENSA",
+    "slot": [
+      131,
+      86,
+      185,
+      93
+    ],
+    "before": [
+      0,
+      0,
+      53,
+      7
+    ],
+    "after": [
+      0,
+      0,
+      53,
+      7
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "ANM0000@19f00",
+    "source": "うわぁ～",
+    "es": "¡Uaaa!",
+    "slot": [
+      0,
+      98,
+      48,
+      118
+    ],
+    "before": [
+      2,
+      2,
+      45,
+      17
+    ],
+    "after": [
+      2,
+      3,
+      45,
+      18
+    ],
+    "shift_y": 1,
+    "status": "centered"
+  },
+  {
+    "asset": "ANM0000@19f00",
+    "source": "キャッ",
+    "es": "¡Ay!",
+    "slot": [
+      49,
+      98,
+      94,
+      118
+    ],
+    "before": [
+      9,
+      2,
+      35,
+      17
+    ],
+    "after": [
+      9,
+      3,
+      35,
+      18
+    ],
+    "shift_y": 1,
+    "status": "centered"
+  },
+  {
+    "asset": "ANM0000@19f00",
+    "source": "ばかな",
+    "es": "¡Imposible!",
+    "slot": [
+      0,
+      122,
+      48,
+      142
+    ],
+    "before": [
+      0,
+      2,
+      48,
+      17
+    ],
+    "after": [
+      0,
+      3,
+      48,
+      18
+    ],
+    "shift_y": 1,
+    "status": "centered"
+  },
+  {
+    "asset": "ANM0000@19f00",
+    "source": "え～ん",
+    "es": "¡Buaaa!",
+    "slot": [
+      49,
+      122,
+      94,
+      142
+    ],
+    "before": [
+      0,
+      2,
+      45,
+      17
+    ],
+    "after": [
+      0,
+      3,
+      45,
+      18
+    ],
+    "shift_y": 1,
+    "status": "centered"
+  },
+  {
+    "asset": "ANM0000@19f00",
+    "source": "無念･･･",
+    "es": "¡Qué rabia!",
+    "slot": [
+      0,
+      145,
+      48,
+      167
+    ],
+    "before": [
+      0,
+      3,
+      48,
+      18
+    ],
+    "after": [
+      0,
+      4,
+      48,
+      19
+    ],
+    "shift_y": 1,
+    "status": "centered"
+  },
+  {
+    "asset": "ANM0000@19f00",
+    "source": "キャー！",
+    "es": "¡Aaaah!",
+    "slot": [
+      49,
+      145,
+      96,
+      167
+    ],
+    "before": [
+      0,
+      3,
+      47,
+      18
+    ],
+    "after": [
+      0,
+      4,
+      47,
+      19
+    ],
+    "shift_y": 1,
+    "status": "centered"
+  },
+  {
+    "asset": "ANM0000@19f00",
+    "source": "ぎゃああ",
+    "es": "¡Aaah!",
+    "slot": [
+      0,
+      170,
+      48,
+      190
+    ],
+    "before": [
+      2,
+      2,
+      46,
+      17
+    ],
+    "after": [
+      2,
+      3,
+      46,
+      18
+    ],
+    "shift_y": 1,
+    "status": "centered"
+  },
+  {
+    "asset": "ANM0000@19f00",
+    "source": "きゃああ",
+    "es": "¡Aaaah!",
+    "slot": [
+      49,
+      170,
+      96,
+      190
+    ],
+    "before": [
+      0,
+      2,
+      47,
+      17
+    ],
+    "after": [
+      0,
+      3,
+      47,
+      18
+    ],
+    "shift_y": 1,
+    "status": "centered"
+  },
+  {
+    "asset": "ANM0000@19f00",
+    "source": "ぐふっ",
+    "es": "¡Uf!",
+    "slot": [
+      0,
+      194,
+      48,
+      214
+    ],
+    "before": [
+      12,
+      2,
+      36,
+      17
+    ],
+    "after": [
+      12,
+      3,
+      36,
+      18
+    ],
+    "shift_y": 1,
+    "status": "centered"
+  },
+  {
+    "asset": "ANM0000@19f00",
+    "source": "うそっ",
+    "es": "¡No puede!",
+    "slot": [
+      49,
+      194,
+      96,
+      214
+    ],
+    "before": [
+      0,
+      2,
+      47,
+      17
+    ],
+    "after": [
+      0,
+      3,
+      47,
+      18
+    ],
+    "shift_y": 1,
+    "status": "centered"
+  },
+  {
+    "asset": "ANM0000@19f00",
+    "source": "つよい",
+    "es": "Fuerte",
+    "slot": [
+      0,
+      218,
+      46,
+      239
+    ],
+    "before": [
+      0,
+      3,
+      46,
+      18
+    ],
+    "after": [
+      0,
+      3,
+      46,
+      18
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "ANM0000@19f00",
+    "source": "ふつう",
+    "es": "Normal",
+    "slot": [
+      49,
+      218,
+      94,
+      239
+    ],
+    "before": [
+      0,
+      3,
+      45,
+      18
+    ],
+    "after": [
+      0,
+      3,
+      45,
+      18
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "ANM0000@19f00",
+    "source": "ザコ",
+    "es": "Débil",
+    "slot": [
+      96,
+      218,
+      126,
+      239
+    ],
+    "before": [
+      0,
+      3,
+      30,
+      18
+    ],
+    "after": [
+      0,
+      3,
+      30,
+      18
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "ANM0000@19f00",
+    "source": "お宝",
+    "es": "Tesoro",
+    "slot": [
+      128,
+      218,
+      159,
+      239
+    ],
+    "before": [
+      0,
+      3,
+      31,
+      18
+    ],
+    "after": [
+      0,
+      3,
+      31,
+      18
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "ANM0000@1ff60",
+    "source": "MOVE",
+    "es": "MOVER",
+    "slot": [
+      8,
+      2,
+      58,
+      14
+    ],
+    "before": [
+      1,
+      1,
+      49,
+      11
+    ],
+    "after": [
+      1,
+      2,
+      49,
+      12
+    ],
+    "shift_y": 1.0,
+    "status": "regenerated_uniform_optical_y"
+  },
+  {
+    "asset": "ANM0000@1ff60",
+    "source": "ATTACK",
+    "es": "ATACAR",
+    "slot": [
+      70,
+      2,
+      139,
+      14
+    ],
+    "before": [
+      3,
+      1,
+      66,
+      11
+    ],
+    "after": [
+      7,
+      2,
+      62,
+      12
+    ],
+    "shift_y": 1.0,
+    "status": "regenerated_uniform_optical_y"
+  },
+  {
+    "asset": "ANM0000@1ff60",
+    "source": "CONFINE",
+    "es": "CONFINAR",
+    "slot": [
+      151,
+      2,
+      225,
+      14
+    ],
+    "before": [
+      1,
+      1,
+      73,
+      11
+    ],
+    "after": [
+      1,
+      2,
+      73,
+      12
+    ],
+    "shift_y": 1.0,
+    "status": "regenerated_uniform_optical_y"
+  },
+  {
+    "asset": "ANM0000@1ff60",
+    "source": "THROW",
+    "es": "LANZAR",
+    "slot": [
+      7,
+      18,
+      68,
+      30
+    ],
+    "before": [
+      1,
+      1,
+      60,
+      11
+    ],
+    "after": [
+      1,
+      2,
+      60,
+      12
+    ],
+    "shift_y": 1.0,
+    "status": "regenerated_uniform_optical_y"
+  },
+  {
+    "asset": "ANM0000@1ff60",
+    "source": "LIFT",
+    "es": "ALZAR",
+    "slot": [
+      78,
+      18,
+      122,
+      30
+    ],
+    "before": [
+      1,
+      1,
+      43,
+      11
+    ],
+    "after": [
+      1,
+      2,
+      43,
+      12
+    ],
+    "shift_y": 1.0,
+    "status": "regenerated_uniform_optical_y"
+  },
+  {
+    "asset": "ANM0000@1ff60",
+    "source": "MAGIC",
+    "es": "MAGIA",
+    "slot": [
+      136,
+      18,
+      195,
+      30
+    ],
+    "before": [
+      5,
+      1,
+      54,
+      11
+    ],
+    "after": [
+      7,
+      2,
+      52,
+      12
+    ],
+    "shift_y": 1.0,
+    "status": "regenerated_uniform_optical_y"
+  },
+  {
+    "asset": "ANM0000@1ff60",
+    "source": "IN",
+    "es": "ENTRA",
+    "slot": [
+      207,
+      18,
+      241,
+      30
+    ],
+    "before": [
+      1,
+      1,
+      33,
+      11
+    ],
+    "after": [
+      1,
+      2,
+      33,
+      12
+    ],
+    "shift_y": 1.0,
+    "status": "regenerated_uniform_optical_y"
+  },
+  {
+    "asset": "ANM0000@1ff60",
+    "source": "STEAL",
+    "es": "ROBAR",
+    "slot": [
+      0,
+      33,
+      55,
+      47
+    ],
+    "before": [
+      1,
+      1,
+      54,
+      13
+    ],
+    "after": [
+      3,
+      3,
+      52,
+      13
+    ],
+    "shift_y": 1.0,
+    "status": "regenerated_uniform_optical_y"
+  },
+  {
+    "asset": "ANM0000@1ff60",
+    "source": "GET IN!",
+    "es": "¡DENTRO!",
+    "slot": [
+      59,
+      33,
+      125,
+      47
+    ],
+    "before": [
+      2,
+      0,
+      64,
+      14
+    ],
+    "after": [
+      6,
+      3,
+      60,
+      13
+    ],
+    "shift_y": 1.0,
+    "status": "regenerated_uniform_optical_y"
+  },
+  {
+    "asset": "ANM0000@1ff60",
+    "source": "CHECK",
+    "es": "VER",
+    "slot": [
+      130,
+      33,
+      164,
+      42
+    ],
+    "before": [
+      8,
+      1,
+      26,
+      8
+    ],
+    "after": [
+      7,
+      2,
+      27,
+      8
+    ],
+    "shift_y": 0.5,
+    "status": "regenerated_uniform_optical_y"
+  },
+  {
+    "asset": "ANM0000@1ff60",
+    "source": "TURN",
+    "es": "TURNO",
+    "slot": [
+      171,
+      34,
+      207,
+      45
+    ],
+    "before": [
+      1,
+      1,
+      35,
+      10
+    ],
+    "after": [
+      1,
+      2,
+      35,
+      10
+    ],
+    "shift_y": 0.5,
+    "status": "regenerated_uniform_optical_y"
+  },
+  {
+    "asset": "ANM0000@1ff60",
+    "source": "MISS!",
+    "es": "¡FALLO!",
+    "slot": [
+      0,
+      49,
+      57,
+      62
+    ],
+    "before": [
+      3,
+      1,
+      54,
+      12
+    ],
+    "after": [
+      6,
+      3,
+      51,
+      12
+    ],
+    "shift_y": 1.0,
+    "status": "regenerated_uniform_optical_y"
+  },
+  {
+    "asset": "ANM0000@1ff60",
+    "source": "KEY",
+    "es": "LLAVE",
+    "slot": [
+      3,
+      73,
+      45,
+      85
+    ],
+    "before": [
+      1,
+      1,
+      41,
+      11
+    ],
+    "after": [
+      1,
+      2,
+      41,
+      12
+    ],
+    "shift_y": 1.0,
+    "status": "regenerated_uniform_optical_y"
+  },
+  {
+    "asset": "ANM0000@1ff60",
+    "source": "BOSS",
+    "es": "JEFE",
+    "slot": [
+      51,
+      73,
+      93,
+      85
+    ],
+    "before": [
+      3,
+      1,
+      39,
+      11
+    ],
+    "after": [
+      4,
+      2,
+      38,
+      12
+    ],
+    "shift_y": 1.0,
+    "status": "regenerated_uniform_optical_y"
+  },
+  {
+    "asset": "ANM0000@1ff60",
+    "source": "INVITE",
+    "es": "INVOCAR",
+    "slot": [
+      147,
+      77,
+      189,
+      85
+    ],
+    "before": [
+      3,
+      1,
+      39,
+      7
+    ],
+    "after": [
+      4,
+      2,
+      38,
+      7
+    ],
+    "shift_y": 0.5,
+    "status": "regenerated_uniform_optical_y"
+  },
+  {
+    "asset": "ANM0000@1ff60",
+    "source": "CHECK!",
+    "es": "¡REVISAR!",
+    "slot": [
+      0,
+      89,
+      70,
+      103
+    ],
+    "before": [
+      3,
+      1,
+      67,
+      13
+    ],
+    "after": [
+      6,
+      3,
+      64,
+      13
+    ],
+    "shift_y": 1.0,
+    "status": "regenerated_uniform_optical_y"
+  },
+  {
+    "asset": "ANM0000@1ff60",
+    "source": "INVITE",
+    "es": "INVOCAR",
+    "slot": [
+      7,
+      114,
+      65,
+      126
+    ],
+    "before": [
+      1,
+      1,
+      57,
+      11
+    ],
+    "after": [
+      1,
+      2,
+      57,
+      12
+    ],
+    "shift_y": 1.0,
+    "status": "regenerated_uniform_optical_y"
+  },
+  {
+    "asset": "ANM0000@2e800",
+    "source": "INVITE",
+    "es": "INVOCAR",
+    "slot": [
+      8,
+      10,
+      248,
+      110
+    ],
+    "before": [
+      0,
+      18,
+      240,
+      81
+    ],
+    "after": [
+      0,
+      19,
+      240,
+      82
+    ],
+    "shift_y": 1,
+    "status": "centered"
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "LV",
+    "es": "NV",
+    "slot": [
+      0,
+      10,
+      34,
+      19
+    ],
+    "before": [
+      1,
+      1,
+      15,
+      8
+    ],
+    "after": [
+      1,
+      1,
+      15,
+      8
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "HP",
+    "es": "PV",
+    "slot": [
+      0,
+      20,
+      34,
+      29
+    ],
+    "before": [
+      1,
+      1,
+      14,
+      8
+    ],
+    "after": [
+      1,
+      1,
+      14,
+      8
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "SP",
+    "es": "PE",
+    "slot": [
+      0,
+      30,
+      34,
+      39
+    ],
+    "before": [
+      1,
+      1,
+      14,
+      8
+    ],
+    "after": [
+      1,
+      1,
+      14,
+      8
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "ATK",
+    "es": "ATQ",
+    "slot": [
+      0,
+      40,
+      34,
+      49
+    ],
+    "before": [
+      1,
+      1,
+      24,
+      8
+    ],
+    "after": [
+      1,
+      1,
+      24,
+      8
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "HIT",
+    "es": "PRE",
+    "slot": [
+      0,
+      60,
+      34,
+      69
+    ],
+    "before": [
+      1,
+      1,
+      20,
+      8
+    ],
+    "after": [
+      1,
+      1,
+      20,
+      8
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "NEXT",
+    "es": "SIG.",
+    "slot": [
+      0,
+      80,
+      34,
+      89
+    ],
+    "before": [
+      1,
+      1,
+      32,
+      8
+    ],
+    "after": [
+      1,
+      1,
+      32,
+      8
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "Mv",
+    "es": "Mov",
+    "slot": [
+      34,
+      10,
+      88,
+      19
+    ],
+    "before": [
+      2,
+      1,
+      17,
+      8
+    ],
+    "after": [
+      2,
+      1,
+      17,
+      8
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "Jm",
+    "es": "Sal",
+    "slot": [
+      34,
+      20,
+      88,
+      29
+    ],
+    "before": [
+      2,
+      1,
+      17,
+      8
+    ],
+    "after": [
+      2,
+      1,
+      17,
+      8
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "SPD",
+    "es": "VEL",
+    "slot": [
+      34,
+      50,
+      88,
+      59
+    ],
+    "before": [
+      2,
+      1,
+      23,
+      8
+    ],
+    "after": [
+      2,
+      1,
+      23,
+      8
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "TURN ORDER",
+    "es": "ORDEN TURNO",
+    "slot": [
+      34,
+      70,
+      112,
+      79
+    ],
+    "before": [
+      2,
+      1,
+      73,
+      8
+    ],
+    "after": [
+      2,
+      1,
+      73,
+      8
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "SPEED LIST",
+    "es": "ORDEN VEL.",
+    "slot": [
+      34,
+      80,
+      112,
+      89
+    ],
+    "before": [
+      2,
+      1,
+      66,
+      8
+    ],
+    "after": [
+      2,
+      1,
+      66,
+      8
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "Pow",
+    "es": "Pot",
+    "slot": [
+      88,
+      10,
+      124,
+      19
+    ],
+    "before": [
+      1,
+      1,
+      23,
+      8
+    ],
+    "after": [
+      1,
+      1,
+      23,
+      8
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "Len",
+    "es": "Alc",
+    "slot": [
+      88,
+      20,
+      124,
+      29
+    ],
+    "before": [
+      1,
+      1,
+      23,
+      8
+    ],
+    "after": [
+      1,
+      1,
+      23,
+      8
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "Siz",
+    "es": "Tam",
+    "slot": [
+      88,
+      30,
+      124,
+      39
+    ],
+    "before": [
+      1,
+      1,
+      18,
+      8
+    ],
+    "after": [
+      1,
+      1,
+      18,
+      8
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "Point",
+    "es": "Ptos.",
+    "slot": [
+      88,
+      40,
+      124,
+      49
+    ],
+    "before": [
+      1,
+      1,
+      33,
+      8
+    ],
+    "after": [
+      1,
+      1,
+      33,
+      8
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "turn",
+    "es": "turno",
+    "slot": [
+      88,
+      60,
+      124,
+      69
+    ],
+    "before": [
+      1,
+      2,
+      30,
+      8
+    ],
+    "after": [
+      1,
+      2,
+      30,
+      8
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "STEAL",
+    "es": "ROBAR",
+    "slot": [
+      158,
+      10,
+      220,
+      19
+    ],
+    "before": [
+      2,
+      1,
+      41,
+      8
+    ],
+    "after": [
+      2,
+      1,
+      41,
+      8
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "REMOVE",
+    "es": "QUITAR",
+    "slot": [
+      124,
+      30,
+      178,
+      39
+    ],
+    "before": [
+      1,
+      1,
+      49,
+      8
+    ],
+    "after": [
+      1,
+      1,
+      49,
+      8
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "MOVE",
+    "es": "MOVER",
+    "slot": [
+      178,
+      30,
+      214,
+      39
+    ],
+    "before": [
+      3,
+      1,
+      32,
+      8
+    ],
+    "after": [
+      3,
+      1,
+      32,
+      8
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "STEAL",
+    "es": "ROBAR",
+    "slot": [
+      214,
+      30,
+      256,
+      39
+    ],
+    "before": [
+      3,
+      1,
+      38,
+      8
+    ],
+    "after": [
+      3,
+      1,
+      38,
+      8
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "MANA",
+    "es": "MANÁ",
+    "slot": [
+      124,
+      40,
+      176,
+      49
+    ],
+    "before": [
+      1,
+      1,
+      32,
+      8
+    ],
+    "after": [
+      1,
+      1,
+      32,
+      8
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "JUMP",
+    "es": "SALTAR",
+    "slot": [
+      178,
+      40,
+      214,
+      49
+    ],
+    "before": [
+      3,
+      1,
+      32,
+      8
+    ],
+    "after": [
+      3,
+      1,
+      32,
+      8
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "GUARD",
+    "es": "DEF.",
+    "slot": [
+      214,
+      40,
+      256,
+      49
+    ],
+    "before": [
+      3,
+      1,
+      38,
+      8
+    ],
+    "after": [
+      3,
+      1,
+      38,
+      8
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "OVER",
+    "es": "EXCESO",
+    "slot": [
+      124,
+      50,
+      166,
+      59
+    ],
+    "before": [
+      1,
+      1,
+      41,
+      8
+    ],
+    "after": [
+      1,
+      1,
+      41,
+      8
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "DAMAGE",
+    "es": "DAÑO",
+    "slot": [
+      166,
+      50,
+      256,
+      59
+    ],
+    "before": [
+      1,
+      1,
+      30,
+      8
+    ],
+    "after": [
+      1,
+      1,
+      30,
+      8
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "TEC",
+    "es": "TÉC",
+    "slot": [
+      112,
+      70,
+      140,
+      79
+    ],
+    "before": [
+      2,
+      1,
+      27,
+      8
+    ],
+    "after": [
+      2,
+      1,
+      27,
+      8
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "THROW",
+    "es": "LANZAR",
+    "slot": [
+      140,
+      70,
+      178,
+      79
+    ],
+    "before": [
+      1,
+      1,
+      36,
+      8
+    ],
+    "after": [
+      1,
+      1,
+      36,
+      8
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "EQUIP",
+    "es": "EQUIPO",
+    "slot": [
+      178,
+      70,
+      216,
+      79
+    ],
+    "before": [
+      3,
+      1,
+      36,
+      8
+    ],
+    "after": [
+      3,
+      1,
+      36,
+      8
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "BONUS",
+    "es": "BONO",
+    "slot": [
+      216,
+      70,
+      256,
+      79
+    ],
+    "before": [
+      3,
+      1,
+      35,
+      8
+    ],
+    "after": [
+      3,
+      1,
+      35,
+      8
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "CONFINE",
+    "es": "INVOCAR",
+    "slot": [
+      112,
+      80,
+      164,
+      89
+    ],
+    "before": [
+      2,
+      1,
+      49,
+      8
+    ],
+    "after": [
+      2,
+      1,
+      49,
+      8
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "ENTRY",
+    "es": "ENTRADA",
+    "slot": [
+      164,
+      80,
+      216,
+      89
+    ],
+    "before": [
+      2,
+      1,
+      37,
+      8
+    ],
+    "after": [
+      2,
+      1,
+      37,
+      8
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "PROTECTION",
+    "es": "PROTECC.",
+    "slot": [
+      112,
+      90,
+      186,
+      99
+    ],
+    "before": [
+      2,
+      1,
+      66,
+      8
+    ],
+    "after": [
+      2,
+      1,
+      66,
+      8
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "SKILL",
+    "es": "TÉCN.",
+    "slot": [
+      186,
+      90,
+      224,
+      99
+    ],
+    "before": [
+      3,
+      1,
+      34,
+      8
+    ],
+    "after": [
+      3,
+      1,
+      34,
+      8
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "FIRE",
+    "es": "FUEGO",
+    "slot": [
+      112,
+      100,
+      143,
+      109
+    ],
+    "before": [
+      2,
+      1,
+      27,
+      8
+    ],
+    "after": [
+      2,
+      1,
+      27,
+      8
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "WIND",
+    "es": "VIENTO",
+    "slot": [
+      143,
+      100,
+      174,
+      109
+    ],
+    "before": [
+      1,
+      1,
+      28,
+      8
+    ],
+    "after": [
+      1,
+      1,
+      28,
+      8
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "ICE",
+    "es": "HIELO",
+    "slot": [
+      174,
+      100,
+      209,
+      109
+    ],
+    "before": [
+      1,
+      1,
+      19,
+      8
+    ],
+    "after": [
+      1,
+      1,
+      19,
+      8
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "BEFORE",
+    "es": "ANTES",
+    "slot": [
+      112,
+      110,
+      160,
+      119
+    ],
+    "before": [
+      2,
+      1,
+      42,
+      8
+    ],
+    "after": [
+      2,
+      1,
+      42,
+      8
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "AFTER",
+    "es": "DESPUÉS",
+    "slot": [
+      160,
+      110,
+      210,
+      119
+    ],
+    "before": [
+      1,
+      1,
+      37,
+      8
+    ],
+    "after": [
+      1,
+      1,
+      37,
+      8
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "SYS1",
+    "source": "Lv",
+    "es": "Nv",
+    "slot": [
+      0,
+      130,
+      48,
+      139
+    ],
+    "before": [
+      0,
+      0,
+      22,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      22,
+      9
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "SYS1",
+    "source": "HP",
+    "es": "PV",
+    "slot": [
+      0,
+      140,
+      48,
+      149
+    ],
+    "before": [
+      0,
+      0,
+      24,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      24,
+      9
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "SYS1",
+    "source": "SP",
+    "es": "PE",
+    "slot": [
+      0,
+      150,
+      48,
+      159
+    ],
+    "before": [
+      0,
+      0,
+      24,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      24,
+      9
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "SYS1",
+    "source": "ATK",
+    "es": "ATQ",
+    "slot": [
+      0,
+      160,
+      48,
+      169
+    ],
+    "before": [
+      0,
+      0,
+      30,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      30,
+      9
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "SYS1",
+    "source": "HIT",
+    "es": "PRE",
+    "slot": [
+      0,
+      180,
+      48,
+      189
+    ],
+    "before": [
+      0,
+      0,
+      27,
+      8
+    ],
+    "after": [
+      0,
+      1,
+      27,
+      9
+    ],
+    "shift_y": 1,
+    "status": "centered"
+  },
+  {
+    "asset": "SYS1",
+    "source": "NEXT",
+    "es": "SIG.",
+    "slot": [
+      0,
+      200,
+      48,
+      209
+    ],
+    "before": [
+      0,
+      0,
+      41,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      41,
+      9
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "SYS1",
+    "source": "Mv",
+    "es": "Mov",
+    "slot": [
+      48,
+      130,
+      88,
+      139
+    ],
+    "before": [
+      0,
+      0,
+      26,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      26,
+      9
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "SYS1",
+    "source": "Jm",
+    "es": "Sal",
+    "slot": [
+      48,
+      140,
+      88,
+      149
+    ],
+    "before": [
+      0,
+      0,
+      21,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      21,
+      9
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "SYS1",
+    "source": "Tec",
+    "es": "Téc",
+    "slot": [
+      48,
+      170,
+      88,
+      179
+    ],
+    "before": [
+      0,
+      0,
+      29,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      29,
+      9
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "SYS1",
+    "source": "ENTRY",
+    "es": "ENTRADA",
+    "slot": [
+      48,
+      190,
+      140,
+      199
+    ],
+    "before": [
+      0,
+      1,
+      54,
+      9
+    ],
+    "after": [
+      0,
+      1,
+      54,
+      9
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "SYS1",
+    "source": "SPEED LIST",
+    "es": "ORDEN VEL.",
+    "slot": [
+      48,
+      200,
+      140,
+      209
+    ],
+    "before": [
+      0,
+      0,
+      88,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      88,
+      9
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "SYS1",
+    "source": "STEAL",
+    "es": "ROBAR",
+    "slot": [
+      48,
+      214,
+      140,
+      227
+    ],
+    "before": [
+      0,
+      1,
+      51,
+      10
+    ],
+    "after": [
+      0,
+      2,
+      51,
+      11
+    ],
+    "shift_y": 1,
+    "status": "centered"
+  },
+  {
+    "asset": "SYS1",
+    "source": "Pow",
+    "es": "Pot",
+    "slot": [
+      88,
+      130,
+      140,
+      139
+    ],
+    "before": [
+      0,
+      0,
+      37,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      37,
+      9
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "SYS1",
+    "source": "Len",
+    "es": "Alc",
+    "slot": [
+      88,
+      140,
+      140,
+      149
+    ],
+    "before": [
+      0,
+      0,
+      35,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      35,
+      9
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "SYS1",
+    "source": "Siz",
+    "es": "Tam",
+    "slot": [
+      88,
+      150,
+      140,
+      159
+    ],
+    "before": [
+      0,
+      0,
+      25,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      25,
+      9
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "SYS1",
+    "source": "Point",
+    "es": "Ptos.",
+    "slot": [
+      88,
+      160,
+      140,
+      169
+    ],
+    "before": [
+      0,
+      0,
+      43,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      43,
+      9
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "SYS1",
+    "source": "turn",
+    "es": "turno",
+    "slot": [
+      88,
+      180,
+      140,
+      189
+    ],
+    "before": [
+      0,
+      1,
+      37,
+      9
+    ],
+    "after": [
+      0,
+      1,
+      37,
+      9
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "SYS1",
+    "source": "Lv up!",
+    "es": "Nv +",
+    "slot": [
+      140,
+      130,
+      224,
+      139
+    ],
+    "before": [
+      0,
+      0,
+      47,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      47,
+      9
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "SYS1",
+    "source": "HP up!",
+    "es": "PV +",
+    "slot": [
+      140,
+      140,
+      224,
+      149
+    ],
+    "before": [
+      0,
+      0,
+      47,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      47,
+      9
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "SYS1",
+    "source": "SP up!",
+    "es": "PE +",
+    "slot": [
+      140,
+      150,
+      224,
+      159
+    ],
+    "before": [
+      0,
+      0,
+      47,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      47,
+      9
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "SYS1",
+    "source": "ATK up!",
+    "es": "ATQ +",
+    "slot": [
+      140,
+      160,
+      224,
+      169
+    ],
+    "before": [
+      0,
+      0,
+      55,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      55,
+      9
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "SYS1",
+    "source": "DEF up!",
+    "es": "DEF +",
+    "slot": [
+      140,
+      170,
+      224,
+      179
+    ],
+    "before": [
+      0,
+      0,
+      55,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      55,
+      9
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "SYS1",
+    "source": "INT up!",
+    "es": "INT +",
+    "slot": [
+      140,
+      180,
+      224,
+      189
+    ],
+    "before": [
+      0,
+      0,
+      55,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      55,
+      9
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "SYS1",
+    "source": "TEC up!",
+    "es": "TÉC +",
+    "slot": [
+      140,
+      190,
+      224,
+      199
+    ],
+    "before": [
+      0,
+      0,
+      56,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      56,
+      9
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "SYS1",
+    "source": "HIT up!",
+    "es": "PRE +",
+    "slot": [
+      140,
+      200,
+      224,
+      209
+    ],
+    "before": [
+      0,
+      0,
+      52,
+      8
+    ],
+    "after": [
+      0,
+      1,
+      52,
+      9
+    ],
+    "shift_y": 1,
+    "status": "centered"
+  },
+  {
+    "asset": "SYS1",
+    "source": "RES up!",
+    "es": "RES +",
+    "slot": [
+      140,
+      210,
+      224,
+      219
+    ],
+    "before": [
+      0,
+      0,
+      54,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      54,
+      9
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "SYS1",
+    "source": "TEC up!",
+    "es": "TÉC +",
+    "slot": [
+      140,
+      220,
+      224,
+      229
+    ],
+    "before": [
+      0,
+      0,
+      54,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      54,
+      9
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "SYS1",
+    "source": "Now Loading",
+    "es": "Cargando...",
+    "slot": [
+      0,
+      238,
+      148,
+      256
+    ],
+    "before": [
+      0,
+      2,
+      138,
+      18
+    ],
+    "after": [
+      0,
+      1,
+      138,
+      17
+    ],
+    "shift_y": -1,
+    "status": "centered"
+  },
+  {
+    "asset": "SYS1",
+    "source": "Level",
+    "es": "Nivel",
+    "slot": [
+      0,
+      43,
+      62,
+      52
+    ],
+    "before": [
+      0,
+      1,
+      56,
+      9
+    ],
+    "after": [
+      0,
+      1,
+      56,
+      9
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "SYS1",
+    "source": "ATK",
+    "es": "ATQ",
+    "slot": [
+      63,
+      43,
+      111,
+      52
+    ],
+    "before": [
+      0,
+      2,
+      43,
+      9
+    ],
+    "after": [
+      0,
+      1,
+      43,
+      8
+    ],
+    "shift_y": -1,
+    "status": "centered"
+  },
+  {
+    "asset": "SYS1",
+    "source": "UP!",
+    "es": "¡SUBE!",
+    "slot": [
+      0,
+      53,
+      48,
+      63
+    ],
+    "before": [
+      0,
+      0,
+      36,
+      7
+    ],
+    "after": [
+      11,
+      2,
+      37,
+      9
+    ],
+    "shift_y": 1,
+    "status": "punctuation_and_center"
+  },
+  {
+    "asset": "SYS1",
+    "source": "DOWN!",
+    "es": "¡BAJA!",
+    "slot": [
+      48,
+      53,
+      124,
+      63
+    ],
+    "before": [
+      0,
+      0,
+      66,
+      7
+    ],
+    "after": [
+      26,
+      1,
+      50,
+      9
+    ],
+    "shift_y": 0,
+    "status": "punctuation_and_center"
+  },
+  {
+    "asset": "SYS1",
+    "source": "Level UP",
+    "es": "Nivel +",
+    "slot": [
+      80,
+      66,
+      238,
+      94
+    ],
+    "before": [
+      2,
+      0,
+      157,
+      28
+    ],
+    "after": [
+      2,
+      0,
+      157,
+      28
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "SYS1",
+    "source": "Guard Skill",
+    "es": "Téc. defensa",
+    "slot": [
+      128,
+      96,
+      210,
+      112
+    ],
+    "before": [
+      1,
+      1,
+      78,
+      10
+    ],
+    "after": [
+      1,
+      4,
+      78,
+      13
+    ],
+    "shift_y": 3,
+    "status": "centered"
+  },
+  {
+    "asset": "SYS1",
+    "source": "Turn Order",
+    "es": "Orden turnos",
+    "slot": [
+      128,
+      112,
+      242,
+      127
+    ],
+    "before": [
+      1,
+      1,
+      109,
+      11
+    ],
+    "after": [
+      1,
+      3,
+      109,
+      13
+    ],
+    "shift_y": 2,
+    "status": "centered"
+  },
+  {
+    "asset": "SYS1",
+    "source": "Miss",
+    "es": "Fallo",
+    "slot": [
+      134,
+      16,
+      208,
+      30
+    ],
+    "before": [
+      1,
+      1,
+      52,
+      13
+    ],
+    "after": [
+      1,
+      1,
+      52,
+      13
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "SYS3",
+    "source": "TOTAL DAMAGE",
+    "es": "DAÑO TOTAL",
+    "slot": [
+      0,
+      18,
+      102,
+      30
+    ],
+    "before": [
+      2,
+      1,
+      100,
+      12
+    ],
+    "after": [
+      2,
+      1,
+      100,
+      12
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "SYS3",
+    "source": "MOVE",
+    "es": "MOVER",
+    "slot": [
+      104,
+      18,
+      146,
+      30
+    ],
+    "before": [
+      1,
+      1,
+      41,
+      12
+    ],
+    "after": [
+      1,
+      1,
+      41,
+      12
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "SYS3",
+    "source": "SPECIAL HIT!",
+    "es": "¡GOLPE ESP.!",
+    "slot": [
+      0,
+      33,
+      86,
+      46
+    ],
+    "before": [
+      2,
+      1,
+      83,
+      13
+    ],
+    "after": [
+      2,
+      1,
+      83,
+      13
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "SYS4",
+    "source": "SCORE",
+    "es": "PUNTOS",
+    "slot": [
+      136,
+      48,
+      200,
+      80
+    ],
+    "before": [
+      1,
+      3,
+      63,
+      31
+    ],
+    "after": [
+      1,
+      2,
+      63,
+      30
+    ],
+    "shift_y": -1,
+    "status": "centered"
+  },
+  {
+    "asset": "SYS4",
+    "source": "POP.",
+    "es": "POB.",
+    "slot": [
+      0,
+      82,
+      46,
+      112
+    ],
+    "before": [
+      2,
+      1,
+      46,
+      29
+    ],
+    "after": [
+      2,
+      1,
+      46,
+      29
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "SYS5",
+    "source": "ゼタ",
+    "es": "Zetta",
+    "slot": [
+      0,
+      0,
+      256,
+      24
+    ],
+    "before": [
+      17,
+      9,
+      69,
+      23
+    ],
+    "after": [
+      17,
+      5,
+      69,
+      19
+    ],
+    "shift_y": -4,
+    "status": "centered"
+  },
+  {
+    "asset": "SYS5",
+    "source": "ロザリンド",
+    "es": "Rozalin",
+    "slot": [
+      0,
+      24,
+      256,
+      48
+    ],
+    "before": [
+      17,
+      8,
+      115,
+      23
+    ],
+    "after": [
+      17,
+      5,
+      115,
+      20
+    ],
+    "shift_y": -3,
+    "status": "centered"
+  },
+  {
+    "asset": "SYS5",
+    "source": "エリス",
+    "es": "Eris",
+    "slot": [
+      0,
+      48,
+      256,
+      72
+    ],
+    "before": [
+      17,
+      9,
+      70,
+      24
+    ],
+    "after": [
+      17,
+      5,
+      70,
+      20
+    ],
+    "shift_y": -4,
+    "status": "centered"
+  },
+  {
+    "asset": "SYS5",
+    "source": "アレクサンダー",
+    "es": "Alexander",
+    "slot": [
+      0,
+      72,
+      256,
+      96
+    ],
+    "before": [
+      17,
+      8,
+      158,
+      24
+    ],
+    "after": [
+      17,
+      4,
+      158,
+      20
+    ],
+    "shift_y": -4,
+    "status": "centered"
+  },
+  {
+    "asset": "SYS5",
+    "source": "ミハエル",
+    "es": "Michael",
+    "slot": [
+      0,
+      96,
+      256,
+      120
+    ],
+    "before": [
+      17,
+      8,
+      116,
+      23
+    ],
+    "after": [
+      17,
+      5,
+      116,
+      20
+    ],
+    "shift_y": -3,
+    "status": "centered"
+  },
+  {
+    "asset": "SYS5",
+    "source": "バビロン",
+    "es": "Babylon",
+    "slot": [
+      0,
+      120,
+      256,
+      144
+    ],
+    "before": [
+      17,
+      8,
+      103,
+      23
+    ],
+    "after": [
+      17,
+      5,
+      103,
+      20
+    ],
+    "shift_y": -3,
+    "status": "centered"
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "Lv",
+    "es": "Nv",
+    "slot": [
+      0,
+      130,
+      48,
+      139
+    ],
+    "before": [
+      0,
+      0,
+      22,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      22,
+      9
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "HP",
+    "es": "PV",
+    "slot": [
+      0,
+      140,
+      48,
+      149
+    ],
+    "before": [
+      0,
+      0,
+      24,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      24,
+      9
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "SP",
+    "es": "PE",
+    "slot": [
+      0,
+      150,
+      48,
+      159
+    ],
+    "before": [
+      0,
+      0,
+      24,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      24,
+      9
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "ATK",
+    "es": "ATQ",
+    "slot": [
+      0,
+      160,
+      48,
+      169
+    ],
+    "before": [
+      0,
+      0,
+      30,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      30,
+      9
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "HIT",
+    "es": "PRE",
+    "slot": [
+      0,
+      180,
+      48,
+      189
+    ],
+    "before": [
+      0,
+      0,
+      27,
+      8
+    ],
+    "after": [
+      0,
+      1,
+      27,
+      9
+    ],
+    "shift_y": 1,
+    "status": "centered"
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "NEXT",
+    "es": "SIG.",
+    "slot": [
+      0,
+      200,
+      48,
+      209
+    ],
+    "before": [
+      0,
+      0,
+      41,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      41,
+      9
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "Mv",
+    "es": "Mov",
+    "slot": [
+      48,
+      130,
+      88,
+      139
+    ],
+    "before": [
+      0,
+      0,
+      26,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      26,
+      9
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "Jm",
+    "es": "Sal",
+    "slot": [
+      48,
+      140,
+      88,
+      149
+    ],
+    "before": [
+      0,
+      0,
+      21,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      21,
+      9
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "Tec",
+    "es": "Téc",
+    "slot": [
+      48,
+      170,
+      88,
+      179
+    ],
+    "before": [
+      0,
+      0,
+      29,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      29,
+      9
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "ENTRY",
+    "es": "ENTRADA",
+    "slot": [
+      48,
+      190,
+      140,
+      199
+    ],
+    "before": [
+      0,
+      1,
+      54,
+      9
+    ],
+    "after": [
+      0,
+      1,
+      54,
+      9
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "SPEED LIST",
+    "es": "ORDEN VEL.",
+    "slot": [
+      48,
+      200,
+      140,
+      209
+    ],
+    "before": [
+      0,
+      0,
+      88,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      88,
+      9
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "STEAL",
+    "es": "ROBAR",
+    "slot": [
+      48,
+      214,
+      140,
+      227
+    ],
+    "before": [
+      0,
+      1,
+      51,
+      10
+    ],
+    "after": [
+      0,
+      2,
+      51,
+      11
+    ],
+    "shift_y": 1,
+    "status": "centered"
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "Pow",
+    "es": "Pot",
+    "slot": [
+      88,
+      130,
+      140,
+      139
+    ],
+    "before": [
+      0,
+      0,
+      37,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      37,
+      9
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "Len",
+    "es": "Alc",
+    "slot": [
+      88,
+      140,
+      140,
+      149
+    ],
+    "before": [
+      0,
+      0,
+      35,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      35,
+      9
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "Siz",
+    "es": "Tam",
+    "slot": [
+      88,
+      150,
+      140,
+      159
+    ],
+    "before": [
+      0,
+      0,
+      25,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      25,
+      9
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "Point",
+    "es": "Ptos.",
+    "slot": [
+      88,
+      160,
+      140,
+      169
+    ],
+    "before": [
+      0,
+      0,
+      43,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      43,
+      9
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "turn",
+    "es": "turno",
+    "slot": [
+      88,
+      180,
+      140,
+      189
+    ],
+    "before": [
+      0,
+      1,
+      37,
+      9
+    ],
+    "after": [
+      0,
+      1,
+      37,
+      9
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "Lv up!",
+    "es": "Nv +",
+    "slot": [
+      140,
+      130,
+      224,
+      139
+    ],
+    "before": [
+      0,
+      0,
+      47,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      47,
+      9
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "HP up!",
+    "es": "PV +",
+    "slot": [
+      140,
+      140,
+      224,
+      149
+    ],
+    "before": [
+      0,
+      0,
+      47,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      47,
+      9
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "SP up!",
+    "es": "PE +",
+    "slot": [
+      140,
+      150,
+      224,
+      159
+    ],
+    "before": [
+      0,
+      0,
+      47,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      47,
+      9
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "ATK up!",
+    "es": "ATQ +",
+    "slot": [
+      140,
+      160,
+      224,
+      169
+    ],
+    "before": [
+      0,
+      0,
+      55,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      55,
+      9
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "DEF up!",
+    "es": "DEF +",
+    "slot": [
+      140,
+      170,
+      224,
+      179
+    ],
+    "before": [
+      0,
+      0,
+      55,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      55,
+      9
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "INT up!",
+    "es": "INT +",
+    "slot": [
+      140,
+      180,
+      224,
+      189
+    ],
+    "before": [
+      0,
+      0,
+      55,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      55,
+      9
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "TEC up!",
+    "es": "TÉC +",
+    "slot": [
+      140,
+      190,
+      224,
+      199
+    ],
+    "before": [
+      0,
+      0,
+      56,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      56,
+      9
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "HIT up!",
+    "es": "PRE +",
+    "slot": [
+      140,
+      200,
+      224,
+      209
+    ],
+    "before": [
+      0,
+      0,
+      52,
+      8
+    ],
+    "after": [
+      0,
+      1,
+      52,
+      9
+    ],
+    "shift_y": 1,
+    "status": "centered"
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "RES up!",
+    "es": "RES +",
+    "slot": [
+      140,
+      210,
+      224,
+      219
+    ],
+    "before": [
+      0,
+      0,
+      54,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      54,
+      9
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "TEC up!",
+    "es": "TÉC +",
+    "slot": [
+      140,
+      220,
+      224,
+      229
+    ],
+    "before": [
+      0,
+      0,
+      54,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      54,
+      9
+    ],
+    "shift_y": 0,
+    "status": "already_centered_or_full_slot"
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "Now Loading",
+    "es": "Cargando...",
+    "slot": [
+      0,
+      238,
+      148,
+      256
+    ],
+    "before": [
+      0,
+      2,
+      138,
+      18
+    ],
+    "after": [
+      0,
+      1,
+      138,
+      17
+    ],
+    "shift_y": -1,
+    "status": "centered"
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "Skill",
+    "es": "Técn.",
+    "slot": [
+      0,
+      40,
+      66,
+      56
+    ],
+    "before": [
+      4,
+      4,
+      44,
+      15
+    ],
+    "after": [
+      4,
+      3,
+      44,
+      14
+    ],
+    "shift_y": -1,
+    "status": "centered"
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "Status",
+    "es": "Estado",
+    "slot": [
+      0,
+      56,
+      84,
+      72
+    ],
+    "before": [
+      4,
+      4,
+      64,
+      15
+    ],
+    "after": [
+      4,
+      3,
+      64,
+      14
+    ],
+    "shift_y": -1,
+    "status": "centered"
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "Get",
+    "es": "Tomar",
+    "slot": [
+      88,
+      24,
+      140,
+      40
+    ],
+    "before": [
+      1,
+      4,
+      34,
+      15
+    ],
+    "after": [
+      1,
+      3,
+      34,
+      14
+    ],
+    "shift_y": -1,
+    "status": "centered"
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "Item",
+    "es": "Objeto",
+    "slot": [
+      88,
+      40,
+      148,
+      56
+    ],
+    "before": [
+      1,
+      4,
+      42,
+      15
+    ],
+    "after": [
+      1,
+      3,
+      42,
+      14
+    ],
+    "shift_y": -1,
+    "status": "centered"
+  },
+  {
+    "asset": "MES_MJ",
+    "source": "INICIO DE FASE",
+    "es": "INICIO DE FASE",
+    "slot": [
+      0,
+      0,
+      256,
+      42
+    ],
+    "before": [
+      20,
+      3,
+      236,
+      39
+    ],
+    "after": [
+      20,
+      3,
+      236,
+      39
+    ],
+    "shift_y": 0,
+    "status": "A12_retained_exact_UV"
+  },
+  {
+    "asset": "MES_MJ",
+    "source": "FASE SUPERADA",
+    "es": "FASE SUPERADA",
+    "slot": [
+      0,
+      42,
+      256,
+      84
+    ],
+    "before": [
+      14,
+      3,
+      241,
+      39
+    ],
+    "after": [
+      14,
+      3,
+      241,
+      39
+    ],
+    "shift_y": 0,
+    "status": "A12_retained_exact_UV"
+  },
+  {
+    "asset": "MES_MJ",
+    "source": "FIN DE PARTIDA",
+    "es": "FIN DE PARTIDA",
+    "slot": [
+      0,
+      84,
+      228,
+      126
+    ],
+    "before": [
+      2,
+      3,
+      226,
+      39
+    ],
+    "after": [
+      2,
+      3,
+      226,
+      39
+    ],
+    "shift_y": 0,
+    "status": "A12_retained_exact_UV"
+  },
+  {
+    "asset": "MES_MJ",
+    "source": "TURNO ALIADO",
+    "es": "TURNO ALIADO",
+    "slot": [
+      0,
+      126,
+      256,
+      168
+    ],
+    "before": [
+      18,
+      3,
+      238,
+      39
+    ],
+    "after": [
+      18,
+      3,
+      238,
+      39
+    ],
+    "shift_y": 0,
+    "status": "A12_retained_exact_UV"
+  },
+  {
+    "asset": "MES_MJ",
+    "source": "TURNO ENEMIGO",
+    "es": "TURNO ENEMIGO",
+    "slot": [
+      0,
+      168,
+      256,
+      210
+    ],
+    "before": [
+      5,
+      3,
+      251,
+      39
+    ],
+    "after": [
+      5,
+      3,
+      251,
+      39
+    ],
+    "shift_y": 0,
+    "status": "A12_retained_exact_UV"
+  },
+  {
+    "asset": "MES_MJ",
+    "source": "¡LUCHA!",
+    "es": "¡LUCHA!",
+    "slot": [
+      0,
+      210,
+      130,
+      252
+    ],
+    "before": [
+      6,
+      0,
+      124,
+      42
+    ],
+    "after": [
+      6,
+      0,
+      124,
+      42
+    ],
+    "shift_y": 0,
+    "status": "A12_retained_exact_UV"
+  }
+]
