@@ -2,7 +2,19 @@
 
 Máster de trabajo para la edición japonesa de PSP. La extracción se ejecuta sobre la ISO aportada por el usuario; el repositorio público contiene código y metadatos, no el texto original, ISO ni datos binarios del juego.
 
-## Versión vigente: GAME SCRIPT ES V4 / A01 experimental (31/12/2026)
+## Versión vigente: A02 acumulativa experimental (31/12/2026)
+
+**[Notas A02](game_script/v5/README.md)** · [QA verificable](game_script/v5/QA_PATCH_A02.json) · [Herramientas A02](tools/a02/).
+
+- Escritura progresiva por caracteres completos, no por parejas de bytes. 2.731 fronteras de riesgo detectadas en 1.808 líneas del banco A02; se conservan las cuatro tablas narrativas de V4.
+- Dibujo general y proporcional con medición proporcional coherente, espacio de 3 px, mapeo de latín de ancho completo y kerning adaptado de FontB A09AZ. Paginación de tres líneas con presupuesto de 54 bytes y 326 px.
+- 564 cadenas de ejecutable y 975 campos estructurados traducidos (CHAR, WISH y PROTECTION). Pendientes HUD gráfico, catálogos adicionales y vídeos.
+- Prueba de 60 FPS separada: 59 cambios de imagen en 60 muestras frente a 30 con el limitador original; temporización de animaciones aún experimental. A02 normal conserva la cadencia original.
+- Pruebas reales en PPSSPP 2.0.2 Linux: título, encuentro de Raiden y tutorial de combate. No representa QA de todas las rutas.
+
+Los dos xdelta acumulativos y el paquete privado de QA/generadores están disponibles en el espacio del proyecto. Aplicar solo una variante sobre la ISO JP original.
+
+## GAME SCRIPT ES V4 / A01 (referencia histórica, 31/12/2026)
 
 **[V4 — Auditoría contextual y primer xdelta](game_script/v4/README.md)**. 5.081 filas originales cubiertas (4.991 traducidas y 90 de maquetación), revisión de 854 indicadores contextuales, 547 registros antes pendientes, 161 cambios lingüísticos y 15 condensaciones técnicas. Glosario de 62 términos y 39 perfiles de voz.
 
