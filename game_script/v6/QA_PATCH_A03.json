@@ -1,0 +1,154 @@
+{
+  "source_rows": {
+    "TALK.DAT": 4137,
+    "PEOPLETALK.DAT": 781,
+    "TOWNTALK.DAT": 104,
+    "SCRIPT.DAT": 59
+  },
+  "expected_rows": {
+    "TALK.DAT": 4137,
+    "PEOPLETALK.DAT": 781,
+    "TOWNTALK.DAT": 104,
+    "SCRIPT.DAT": 59
+  },
+  "output_lines": {
+    "TALK.DAT": 3967,
+    "PEOPLETALK.DAT": 1017,
+    "TOWNTALK.DAT": 108,
+    "SCRIPT.DAT": 65
+  },
+  "max_bytes_pixels": {
+    "TALK.DAT": [
+      54,
+      326
+    ],
+    "PEOPLETALK.DAT": [
+      54,
+      326
+    ],
+    "TOWNTALK.DAT": [
+      54,
+      307
+    ],
+    "SCRIPT.DAT": [
+      54,
+      314
+    ]
+  },
+  "extra_pages_talk": 15,
+  "extra_instructions_script": 6,
+  "line_limit_bytes": 54,
+  "buffer_bytes": 56,
+  "width_budget_px": 326,
+  "padding": "even bytes; 0x41 substitution avoided",
+  "pair_table": 1411,
+  "issues": [],
+  "control_integrity": {
+    "TALK.DAT": {
+      "records": 1207,
+      "added_page_controls": 15,
+      "text_commands": 4056
+    },
+    "PEOPLETALK.DAT": {
+      "records": 339,
+      "text_commands": 1025
+    },
+    "TOWNTALK.DAT": {
+      "records": 57,
+      "text_commands": 108
+    },
+    "SCRIPT.DAT": {
+      "records": 3405,
+      "text_commands": 65
+    }
+  },
+  "sha256": {
+    "Phantom_Kingdom_Portable_JPN_PSP-Caravan.iso": "c4bcdb7eb0c25a268b5cacc37e716d06d606a2db62bb00385af7d3bb01d23734",
+    "Phantom_Kingdom_A03_JP_ES_Experimental.iso": "bdade9b45de359f662f91043b7ed10b06a498e794eaf355d8f4d3738df38f4d6",
+    "Phantom_Kingdom_A03_JP_ES_Experimental.xdelta": "b5f931e8e1b68d5134dc52bcadc8aaa405b58fb6d26a8a7979f185cac62396ce"
+  },
+  "font_runtime": "Native 4bpp atlas; A09AZ optical pairs adapted to native pixel extents; space 3px, uppercase accent offset in 3 renderers; code aliases unchanged; byte writer preserved.",
+  "untranslated_scope": "Unintegrated auxiliary resources and graphical text, and some embedded strings not in the menu audit; full UI coverage is not certified.",
+  "glyph_verification": {
+    "original_glyph_bitmap_count": 2469,
+    "original_glyph_bitmaps_changed": [],
+    "corrected_aliases": {
+      "Á": {
+        "body_preserved": true,
+        "separate_accent": true,
+        "draw_offset_native_px": -2,
+        "code": "f649"
+      },
+      "É": {
+        "body_preserved": true,
+        "separate_accent": true,
+        "draw_offset_native_px": -2,
+        "code": "f64a"
+      },
+      "Í": {
+        "body_preserved": true,
+        "separate_accent": true,
+        "draw_offset_native_px": -2,
+        "code": "f64b"
+      },
+      "Ó": {
+        "body_preserved": true,
+        "separate_accent": true,
+        "draw_offset_native_px": -2,
+        "code": "f64c"
+      },
+      "Ú": {
+        "body_preserved": true,
+        "separate_accent": true,
+        "draw_offset_native_px": -2,
+        "code": "f64d"
+      },
+      "Ñ": {
+        "body_preserved": true,
+        "separate_accent": true,
+        "draw_offset_native_px": -2,
+        "code": "f64e"
+      },
+      "Ü": {
+        "body_preserved": true,
+        "separate_accent": true,
+        "draw_offset_native_px": -2,
+        "code": "f64f"
+      },
+      "¡": {
+        "rotation_degrees": 180,
+        "code": "f650"
+      },
+      "¿": {
+        "rotation_degrees": 180,
+        "code": "f651"
+      }
+    },
+    "runtime_diagnostic": {
+      "version": "PPSSPP 2.0.2 Headless",
+      "same_text_both_versions": true,
+      "test_only_first_dialogue": true,
+      "captures": "diag_A02/62.png and diag_A03/62.png",
+      "visual_result": "Opening question point orientation and acute accents clearly visible; capital letter bodies retain native baseline."
+    }
+  },
+  "fps": {
+    "shipped": "Original native limiter (30 FPS gameplay), normal speed. A02 60fps removed.",
+    "unchanged_original_words": {
+      "0x8985df0": "03000000",
+      "0x8985df8": "01000000",
+      "0x881c034": "04000434",
+      "0x881c03c": "02000434"
+    },
+    "experimental_scheduler_gate": "Rejected: alternate scheduler gate interferes with title input; consecutive samples change only clock/copyright region, not evidence of 60 unique gameplay frames. No experimental 60fps delta distributed.",
+    "next_step": "Separate update timing from rendering, verify input edges and per-animation timing before claiming 60fps."
+  },
+  "menus": {
+    "executable": {
+      "applied": 564
+    },
+    "structured": {
+      "applied": 975
+    }
+  }
+}
