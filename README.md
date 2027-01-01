@@ -2,7 +2,16 @@
 
 Máster de trabajo para la edición japonesa de PSP. La extracción se ejecuta sobre la ISO aportada por el usuario; el repositorio público contiene código y metadatos, no el texto original, ISO ni datos binarios del juego.
 
-## Versión vigente: A12 acumulativa experimental (01/01/2027)
+## Versión vigente: A13 acumulativa experimental (01/01/2027)
+
+**[QA A13](a13/QA_RUNTIME_A13.md)** · [Manifiesto](a13/QA_PATCH_A13.json) · [Generadores y auditoría](a13/).
+
+- Puntuación comprobada en 5081 líneas y 2634 cuadros del máster; 15 correcciones contextuales, 2 cadenas del ejecutable y 2 rótulos de exclamación. Marcador ??? conservado.
+- 196 rótulos auditados, 57 desplazamientos finales y 17 regeneraciones. En PPSSPP: ¡REVISAR! 2/2 px de margen y ATACAR 3/2 px; prueba real.
+- Prioridad del disco para las 15 entradas traducibles presentes en DATA2; aviso de Petta en español con instalación activada. PV hasta 99 999 999 comprobados en diagnóstico.
+- Pendientes: finales con condiciones originales, guardado/recarga de nombres acentuados, otros usos de 万 y comprobación en ejecución de todos los rótulos. Parche privado acumulativo sobre ISO JP NPJH50451, velocidad original.
+
+## A12 acumulativa experimental (referencia histórica, 01/01/2027)
 
 **[QA A12](a12/QA_RUNTIME_A12.md)** · [Manifiesto](a12/QA_PATCH_A12.json) · [Generadores](a12/).
 
