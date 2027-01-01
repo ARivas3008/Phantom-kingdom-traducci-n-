@@ -2,7 +2,15 @@
 
 Máster de trabajo para la edición japonesa de PSP. La extracción se ejecuta sobre la ISO aportada por el usuario; el repositorio público contiene código y metadatos, no el texto original, ISO ni datos binarios del juego.
 
-## Versión vigente: A09 acumulativa experimental (01/01/2027)
+## Versión vigente: A11 acumulativa experimental (01/01/2027)
+
+**[QA A10](game_script/v11/QA_PATCH_A10.json)** · **[QA A11](game_script/v11/QA_PATCH_A11.json)** · [Pruebas en PPSSPP](game_script/v11/QA_RUNTIME_A11.md) · [Generadores](tools/a10/).
+
+- A10: 77 ranuras gráficas de 38 imágenes de narración regeneradas con altura, línea base y escala fijas por familia; revisión contextual de introducciones y composición sin parches rectangulares en galería. Conserva CLUT, capacidad y tiempos de animación.
+- A11: cuatro cadenas in situ de metadatos de guardado, verificado guardado normal y carga en arranque limpio. La ficha de guardados antiguos se actualiza al volver a guardar.
+- Parche acumulativo desde ISO JP NPJH50451, entregado en privado. Velocidad original; sin afirmar cobertura visual de todos los finales ni de todas las ilustraciones desbloqueadas.
+
+## A09 acumulativa experimental (referencia histórica, 01/01/2027)
 
 **[QA A09](game_script/v10/QA_PATCH_A09.json)** · [Prueba real](game_script/v10/QA_RUNTIME_A09.md) · [Generador](tools/a07/build_a09.py).
 
@@ -63,7 +71,7 @@ Máster de trabajo para la edición japonesa de PSP. La extracción se ejecuta s
 - Variante de prueba 60 FPS **retirada**: el número de fotogramas aumentó, pero se aceleró la ejecución completa del juego. A02 normal conserva la cadencia original.
 - Pruebas reales en PPSSPP 2.0.2 Linux: título, encuentro de Raiden y tutorial de combate. No representa QA de todas las rutas.
 
-Los archivos históricos están archivados; utilizar A09 para la prueba actual.
+Los archivos históricos están archivados; utilizar A11 para la prueba actual.
 
 ## GAME SCRIPT ES V4 / A01 (referencia histórica, 31/12/2026)
 
