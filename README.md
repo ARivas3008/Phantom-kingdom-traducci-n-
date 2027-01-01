@@ -2,6 +2,22 @@
 
 Máster de trabajo para la edición japonesa de PSP. La extracción se ejecuta sobre la ISO aportada por el usuario; el repositorio público contiene código y metadatos, no el texto original, ISO ni datos binarios del juego.
 
+## Versión vigente: auditoría V2 (31/12/2026)
+
+**[Auditoría y GAME SCRIPT V2](game_script/v2/README.md)** — 5.080 segmentos, 5.008 registros; 125.993 instrucciones SCRIPT delimitadas, incluidas 9.342 condiciones. Se conservaron todos los IDs V1 y se añadieron seis segmentos. El índice de V2 separa la historia principal, Petta, eventos opcionales, finales, NPC, ciudad y ayuda/tutoría, con variantes, retratos, flags y referencias.
+
+- [Informe de cobertura](game_script/v2/AUDIT_V2.json)
+- [Bifurcación de finales](game_script/v2/ENDING_ROUTES.tsv)
+- [Hablantes y evidencia](game_script/v2/SPEAKER_INDEX.tsv)
+- [Inventario de recursos](game_script/v2/RESOURCE_INVENTORY.tsv)
+- [Extractor/auditor de V2](tools/audit_game_script.py)
+
+El máster original JP/ES se genera **en privado** desde la ISO aportada. La cronología y los hablantes dinámicos requieren verificación de las rutas en PPSSPP. No se ha certificado el texto de DATA2.DAT, imágenes o vídeos. Consulta las instrucciones V2 para reproducir esta auditoría.
+
+---
+
+## V1 (referencia histórica, sustituida por V2)
+
 ## Generar GAME SCRIPT
 Requiere Python 3.10 o posterior (solo biblioteca estándar). Si la copia propia está dividida en archivos ZIP, unir las partes en orden y extraer la ISO previamente.
 
