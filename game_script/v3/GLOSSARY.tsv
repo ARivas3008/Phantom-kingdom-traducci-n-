@@ -1,0 +1,63 @@
+jp	es	estado	criterio
+魔王	Rey Demonio	provisional	Diferenciar 大魔王 y 超魔王; mayúscula como título.
+大魔王	Gran Rey Demonio	provisional	Rango superior.
+超魔王	Súper Rey Demonio	provisional	Rango extraordinario.
+魔神	Dios Demonio	provisional	No confundir con 魔王.
+邪神	Dios maligno	provisional	Título de Valvoga.
+破壊神	Dios de la Destrucción	provisional	Título de Alexander.
+冥王	Rey del Más Allá	provisional	Seedle; diferencia 冥界 del 魔界.
+魔界	Inframundo	provisional	Conservar término común para mundos demoníacos.
+冥界	Más Allá	provisional	Reino de Seedle.
+魔王城	Castillo del Rey Demonio	provisional	Ciudad base.
+全知全能の書	Libro Omnisciente y Omnipotente	provisional	Traducción directa; mantener nombre completa en máster, anchura se revisará.
+予言者	vidente	provisional	Título de Pram.
+背徳者	Hereje	provisional	Título de Salomé; evitar traidora si no se refiere a un acto.
+調停者	Mediador	provisional	Rol; nombre real no establecido.
+暗黒竜	Dragón de la Oscuridad	provisional	Título de Babilón.
+憑依（コンファイン）	Confinar	provisional	Término de mecánica, conserva el equivalente de la lectura especial japonés.
+しもべ	siervo	provisional	Zetta, subordinados.
+配下	subordinado	provisional	Alternativa por contexto.
+キャラメイク	Crear personaje / creación de personajes	provisional	Distinguir acción de sustantivo.
+マナ	maná	provisional	Recurso.
+マテリアル	materiales	provisional	Recurso vehículos.
+戦車	tanque	provisional	No confundir con categoría general de vehículos.
+グッドエンド	final bueno	provisional	Etiqueta narrativa.
+ＨＰ	PV	aprobado_previo_serie	Consistencia Disgaea 2.
+ＳＰ	PE	aprobado_previo_serie	Consistencia Disgaea 2.
+ＡＴＫ	ATQ	aprobado_previo_serie	Consistencia Disgaea 2.
+ＤＥＦ	DEF	aprobado_previo_serie	Consistencia Disgaea 2.
+ＩＮＴ	INT	aprobado_previo_serie	Consistencia Disgaea 2.
+ＲＥＳ	RES	aprobado_previo_serie	Consistencia Disgaea 2.
+ＴＥＣ	TEC	provisional	Estadística exclusiva de Phantom Kingdom.
+プラム	Pram	provisional	Nombre propio.
+ゼタ	Zetta	provisional	Nombre propio.
+サロメ	Salomé	provisional	Nombre propio.
+シードル	Seedle	provisional	Nombre propio.
+アレク	Alex	provisional	Hipocorístico de Alexander.
+トレニア	Trenia	provisional	Nombre propio.
+ヴァルヴォルガ	Valvoga	provisional	Nombre propio.
+ミッキー	Mickey	provisional	Nombre propio.
+オルフェリア	Orfelia	provisional	Transliteración JP, pendiente cotejo de grafía oficial autorizada.
+ドライゼン	Dryzen	provisional	Transliteración provisional.
+バビロン	Babilón	provisional	Nombre propio, acento español provisional.
+キングダーク	King Dark	provisional	Versión directa de katakana; pendiente grafía oficial.
+ペタ	Petta	provisional	Nombre propio.
+ライデン	Raiden	provisional	Nombre propio.
+魔王（女性）	Reina Demonio	provisional	Flexión de género para personajes femeninos identificados; rango general Rey Demonio.
+インバイト	Invocar	provisional	Acción de despliegue en combate; 召喚 es invocación en ciudad, aclarar contexto.
+エクステンション	Extensión	provisional	Mapa adicional desbloqueado.
+分身	copia	provisional	Cuerpo separado de la misma persona; no significa necesariamente clon independiente.
+転生	reencarnación	provisional	Terminología de juego uniforme.
+ウエポンマスタリー	dominio de armas	provisional	Afinidad y destreza con tipo de arma.
+装備適正	afinidad de equipo	provisional	Indicador EQUIP.
+良綱	Yoshitsuna	provisional	Nombre propio de acorazado; mantener nombre, confirmar grafía.
+デール	Salidín	provisional	Juego de palabra con 出る, salir; revisar contra nombre de objeto.
+モグール	Bajadín	provisional	Juego de palabra con 潜る, internarse; revisar contra nombre de objeto.
+様	Lord/Lady	provisional	Honorífico de respeto en NPC, no título añadido a quienes no reciben 様.
+トレーニングダンジョン	mazmorra de entrenamiento	provisional	Nombre de lugar.
+ハッピーダンジョン	mazmorra de la suerte	provisional	Nombre de lugar.
+魔界厨師	Cocinero del Inframundo	provisional	Profesión.
+エスポワール	Espoir	provisional	Hechizo de recuperación de estado; cotejar con catálogo de técnicas.
+ド忘れ	Olvido	provisional	Estado alterado.
+堕落	Caída	provisional	Estado que impide obtener experiencia.
+危機一髪	Al borde de la muerte	provisional	Estado con posibilidad de recibir cero daño o caer de un golpe.
