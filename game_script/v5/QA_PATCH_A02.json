@@ -1,0 +1,139 @@
+{
+  "source_rows": {
+    "TALK.DAT": 4137,
+    "PEOPLETALK.DAT": 781,
+    "TOWNTALK.DAT": 104,
+    "SCRIPT.DAT": 59
+  },
+  "expected_rows": {
+    "TALK.DAT": 4137,
+    "PEOPLETALK.DAT": 781,
+    "TOWNTALK.DAT": 104,
+    "SCRIPT.DAT": 59
+  },
+  "output_lines": {
+    "TALK.DAT": 3967,
+    "PEOPLETALK.DAT": 1017,
+    "TOWNTALK.DAT": 108,
+    "SCRIPT.DAT": 65
+  },
+  "max_bytes_pixels": {
+    "TALK.DAT": [
+      54,
+      326
+    ],
+    "PEOPLETALK.DAT": [
+      54,
+      326
+    ],
+    "TOWNTALK.DAT": [
+      54,
+      307
+    ],
+    "SCRIPT.DAT": [
+      54,
+      314
+    ]
+  },
+  "extra_pages_talk": 15,
+  "extra_instructions_script": 6,
+  "line_limit_bytes": 54,
+  "buffer_bytes": 56,
+  "width_budget_px": 326,
+  "padding": "even bytes; 0x41 substitution avoided",
+  "pair_table": 1399,
+  "issues": [],
+  "control_integrity": {
+    "TALK.DAT": {
+      "records": 1207,
+      "added_page_controls": 15,
+      "text_commands": 4056
+    },
+    "PEOPLETALK.DAT": {
+      "records": 339,
+      "text_commands": 1025
+    },
+    "TOWNTALK.DAT": {
+      "records": 57,
+      "text_commands": 108
+    },
+    "SCRIPT.DAT": {
+      "records": 3405,
+      "text_commands": 65
+    }
+  },
+  "sha256": {
+    "Phantom_Kingdom_Portable_JPN_PSP-Caravan.iso": "c4bcdb7eb0c25a268b5cacc37e716d06d606a2db62bb00385af7d3bb01d23734",
+    "Phantom_Kingdom_A02_JP_ES_Experimental.iso": "5955eb5d38e51aa60bf3558ae1b80a249ad0b6912fe1f8468e808622daae657c",
+    "Phantom_Kingdom_A02_JP_ES_Experimental.xdelta": "10c06a906e0efd26f0c4456b3d116494e190b8a2d11cc0666067e728b94f4222",
+    "Phantom_Kingdom_A02_60FPS_JP_ES_Experimental.iso": "f40bf669e8d40a794f4b13b9113c9848d31ba013fe86e9a3351b9f26ede557c0",
+    "Phantom_Kingdom_A02_60FPS_JP_ES_Experimental.xdelta": "c01166a34519b7a518eddadd1b1ae733fb12987ee3e74c91f06ae85af1401224"
+  },
+  "font_runtime": "Generic render: optical native advances and 3px spaces. Proportional renderer 0882828c and measurement 08828d00 share Latin advance and pair table. Fullwidth Latin mapped in these 3 font paths. Fixed grid renderer/measurement kept native; no separate cursor port. Source 4bpp atlas retained.",
+  "untranslated_scope": "HUD/texture labels, item and technique catalogs, random names, stage names, events, movie subtitles; debug and candidate strings not yet integrated",
+  "progressive_writer": {
+    "lines": 4056,
+    "complete_A02_prefixes": 140185,
+    "lines_with_A01_split_risk": 1808,
+    "A01_pair_boundary_splits": 2731,
+    "scope": "Static codepoint-prefix audit of A02 bank; old fixed-pair writer exposes incomplete multibyte glyphs. Actual scene and tutorial exercised in PPSSPP."
+  },
+  "menu_integration": {
+    "executable": 564,
+    "structured": {
+      "CHAR.DAT": 897,
+      "PROTECTION.DAT": 40,
+      "WISH.DAT": 38
+    },
+    "all_fixed_slots_verified": true,
+    "untranslated_executable_candidates": 227,
+    "remaining": "HUD/texture labels, item and technique catalogs, random names, stage names, events, movie subtitles; debug and candidate strings not yet integrated"
+  },
+  "fps_experiment": {
+    "patch_words": {
+      "08985df0": [
+        3,
+        0
+      ],
+      "08985df8": [
+        1,
+        0
+      ],
+      "0881c034": [
+        "li a0,4",
+        "li a0,1"
+      ],
+      "0881c03c": [
+        "li a0,2",
+        "li a0,1"
+      ]
+    },
+    "window_seconds": "1s, 60 screenshot samples; adjacent changes are lower bound on rendered motion, not GPU telemetry",
+    "title": {
+      "30": {
+        "sample_count": 60,
+        "adjacent_image_changes": 30,
+        "unique_images": 16
+      },
+      "60": {
+        "sample_count": 60,
+        "adjacent_image_changes": 59,
+        "unique_images": 16
+      }
+    },
+    "combat": {
+      "30": {
+        "sample_count": 60,
+        "adjacent_image_changes": 28,
+        "unique_images": 29
+      },
+      "60": {
+        "sample_count": 60,
+        "adjacent_image_changes": 53,
+        "unique_images": 54
+      }
+    },
+    "warning": "Temporal speed of animations is different. 60fps experimental variant not certified at normal gameplay speed."
+  },
+  "ppsspp": "2.0.2 Linux headless; clean profile, title, first Raiden encounter, tutorial menus and movement/attack option; 60 variant booted to Raiden and tutorial. No real PSP or Android test."
+}
