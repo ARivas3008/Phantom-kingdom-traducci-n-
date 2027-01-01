@@ -1,0 +1,63 @@
+jp	es	estado	criterio	ocurrencias_en_corpus	evidencia_local
+魔王	Rey Demonio	validado_editorial_JP	Diferenciar 大魔王 y 超魔王; mayúscula como título.	263	CHAR.DAT#128:titulo
+大魔王	Gran Rey Demonio	validado_editorial_JP	Rango superior.	36	CHAR.DAT#122:titulo
+超魔王	Súper Rey Demonio	validado_editorial_JP	Rango extraordinario.	20	CHAR.DAT#138:titulo
+魔神	Dios Demonio	validado_editorial_JP	No confundir con 魔王.	10	TALK JP: 10 registros
+邪神	Dios maligno	validado_editorial_JP	Título de Valvoga.	6	CHAR.DAT#124:titulo
+破壊神	Dios de la Destrucción	validado_editorial_JP	Título de Alexander.	3	CHAR.DAT#121:titulo
+冥王	Rey del Más Allá	validado_editorial_JP	Seedle; diferencia 冥界 del 魔界.	7	CHAR.DAT#126:titulo
+魔界	Inframundo	validado_editorial_JP	Conservar término común para mundos demoníacos.	107	TALK JP: 107 registros
+冥界	Más Allá	validado_editorial_JP	Reino de Seedle.	6	TALK JP: 6 registros
+魔王城	Castillo del Rey Demonio	validado_editorial_JP	Ciudad base.	34	TALK JP: 34 registros
+全知全能の書	Libro Omnisciente y Omnipotente	validado_editorial_JP	Traducción directa; mantener nombre completa en máster, anchura se revisará.	36	CHAR.DAT#263:nombre; CHAR.DAT#263:titulo
+予言者	vidente	validado_editorial_JP	Título de Pram.	20	CHAR.DAT#120:titulo
+背徳者	Hereje	validado_editorial_JP	Título de Salomé; evitar traidora si no se refiere a un acto.	9	CHAR.DAT#118:titulo; CHAR.DAT#127:titulo
+調停者	Mediador	validado_editorial_JP	Rol; nombre real no establecido.	60	TALK JP: 60 registros
+暗黒竜	Dragón de la Oscuridad	validado_editorial_JP	Título de Babilón.	4	CHAR.DAT#123:titulo
+憑依（コンファイン）	Confinar	validado_editorial_JP	Término de mecánica, conserva el equivalente de la lectura especial japonés. Mecánica de posesión de objetos confirmada en https://nippon1.jp/consumer/phantom-kingdom/psp/system/town.html	2	TALK JP: 2 registros
+しもべ	siervo	validado_editorial_JP	Zetta, subordinados.	13	TALK JP: 13 registros
+配下	subordinado	validado_editorial_JP	Alternativa por contexto.	6	TALK JP: 6 registros
+キャラメイク	Crear personaje / creación de personajes	validado_editorial_JP	Distinguir acción de sustantivo.	33	TALK JP: 33 registros
+マナ	maná	validado_editorial_JP	Recurso.	13	PROTECTION.DAT#8:nombre
+マテリアル	materiales	validado_editorial_JP	Recurso vehículos.	9	TALK JP: 9 registros
+戦車	tanque	validado_editorial_JP	No confundir con categoría general de vehículos.	38	CHAR.DAT#264:titulo
+グッドエンド	final bueno	validado_editorial_JP	Etiqueta narrativa.	10	TALK JP: 10 registros
+ＨＰ	PV	aprobado_previo_serie	Consistencia Disgaea 2.	3	TALK JP: 3 registros
+ＳＰ	PE	aprobado_previo_serie	Consistencia Disgaea 2.	3	TALK JP: 3 registros
+ＡＴＫ	ATQ	aprobado_previo_serie	Consistencia Disgaea 2.	2	TALK JP: 2 registros
+ＤＥＦ	DEF	aprobado_previo_serie	Consistencia Disgaea 2.	6	TALK JP: 6 registros
+ＩＮＴ	INT	aprobado_previo_serie	Consistencia Disgaea 2.	3	TALK JP: 3 registros
+ＲＥＳ	RES	aprobado_previo_serie	Consistencia Disgaea 2.	4	TALK JP: 4 registros
+ＴＥＣ	TEC	validado_editorial_JP	Estadística exclusiva de Phantom Kingdom.	4	PROTECTION.DAT#5:nombre
+プラム	Pram	validado_editorial_JP	Nombre propio.	61	CHAR.DAT#120:nombre
+ゼタ	Zetta	validado_editorial_JP	Nombre propio.	277	CHAR.DAT#117:nombre; CHAR.DAT#137:nombre
+サロメ	Salomé	validado_editorial_JP	Nombre propio.	93	CHAR.DAT#118:nombre; CHAR.DAT#127:nombre
+シードル	Seedle	validado_editorial_JP	Nombre propio.	16	CHAR.DAT#126:nombre
+アレク	Alex	validado_editorial_JP	Hipocorístico de Alexander.	91	CHAR.DAT#121:nombre; CHAR.DAT#122:nombre
+トレニア	Trenia	validado_editorial_JP	Nombre propio.	19	TALK JP: 19 registros
+ヴァルヴォルガ	Valvoga	validado_editorial_JP	Nombre propio.	8	CHAR.DAT#124:nombre
+ミッキー	Mickey	validado_editorial_JP	Nombre propio.	36	TALK JP: 36 registros
+オルフェリア	Orfelia	validado_editorial_JP	Forma editorial a partir de katakana; no se afirma grafía oficial no verificada.	6	TALK JP: 6 registros
+ドライゼン	Dryzen	validado_editorial_JP	Forma editorial a partir de katakana; no se afirma grafía oficial no verificada.	5	TALK JP: 5 registros
+バビロン	Babylon	validado_editorial_JP	Romanización oficial NIS America; título JP 暗黒龍.	17	CHAR.DAT#123:nombre; NIS America: https://www.nisamerica.com/nis-classics/vol-2/makai-kingdom
+キングダーク	King Dark	validado_editorial_JP	King Dark, forma original japonesa; variante occidental King Drake III no se adopta para preservar el original. Nombre completo Royal King Dark III.	16	CHAR.DAT#125:nombre; https://nippon1.jp/consumer/phantom-kingdom/psp/character/cidre.html
+ペタ	Petta	validado_editorial_JP	Nombre propio.	42	CHAR.DAT#139:nombre; CHAR.DAT#140:nombre; CHAR.DAT#141:nombre; CHAR.DAT#142:nombre
+ライデン	Raiden	validado_editorial_JP	Nombre propio.	9	CHAR.DAT#116:nombre
+魔王（女性）	Reina Demonio	validado_editorial_JP	Flexión de género para personajes femeninos identificados; rango general Rey Demonio.	0	equivalencia de familia/forma compuesta
+インバイト	Invocar	validado_editorial_JP	Acción de despliegue en combate; 召喚 es invocación en ciudad, aclarar contexto. Confirmado como despliegue de aliados/edificios por sitio oficial JP: https://nippon1.jp/consumer/phantom-kingdom/psp/system/battle.html	18	TALK JP: 18 registros
+エクステンション	Extensión	validado_editorial_JP	Mapa adicional desbloqueado.	12	TALK JP: 12 registros
+分身	copia	validado_editorial_JP	Cuerpo separado de la misma persona; no significa necesariamente clon independiente.	12	TALK JP: 12 registros
+転生	reencarnación	validado_editorial_JP	Terminología de juego uniforme.	24	TALK JP: 24 registros
+ウエポンマスタリー	dominio de armas	validado_editorial_JP	Afinidad y destreza con tipo de arma.	5	TALK JP: 5 registros
+装備適正	afinidad de equipo	validado_editorial_JP	Indicador EQUIP.	7	TALK JP: 7 registros
+良綱	Yoshitsuna	validado_editorial_JP	Nombre propio de acorazado; mantener nombre, confirmar grafía.	2	TALK JP: 2 registros
+デール	Salidín	validado_editorial_JP	Juego de palabra con 出る, salir; revisar contra nombre de objeto. Nombre de objeto confirmado por catálogo japonés MITEM.DAT, adaptación lúdica española editorial, no nombre oficial.	1	MITEM.DAT#734:nombre
+モグール	Bajadín	validado_editorial_JP	Juego de palabra con 潜る, internarse; revisar contra nombre de objeto. Nombre de objeto confirmado por catálogo japonés MITEM.DAT, adaptación lúdica española editorial, no nombre oficial.	1	MITEM.DAT#735:nombre
+様	Señor/Señora	validado_editorial_JP	Tratamiento de respeto según género e interlocutor; en Petta padre mío/usted; no título nobiliario inglés.	341	TALK JP: 341 registros
+トレーニングダンジョン	mazmorra de entrenamiento	validado_editorial_JP	Nombre de lugar.	3	TALK JP: 3 registros
+ハッピーダンジョン	mazmorra de la suerte	validado_editorial_JP	Nombre de lugar.	1	TALK JP: 1 registros
+魔界厨師	Cocinero del Inframundo	validado_editorial_JP	Profesión.	2	CHAR.DAT#56:nombre; CHAR.DAT#57:nombre; CHAR.DAT#57:titulo; CHAR.DAT#58:nombre; CHAR.DAT#59:nombre; CHAR.DAT#60:nombre; CHAR.DAT#61:nombre
+エスポワール	Espoir	validado_editorial_JP	Nombre de técnica confirmado MAGIC.DAT #188; conservar romanización de la serie.	2	MAGIC.DAT#188:nombre
+ド忘れ	Olvido	validado_editorial_JP	Estado alterado.	6	TALK JP: 6 registros
+堕落	Caída	validado_editorial_JP	Estado que impide obtener experiencia.	4	TALK JP: 4 registros
+危機一髪	Al borde de la muerte	validado_editorial_JP	Estado con posibilidad de recibir cero daño o caer de un golpe.	5	TALK JP: 5 registros
