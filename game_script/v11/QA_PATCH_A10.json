@@ -1,0 +1,284 @@
+{
+  "version": "A10",
+  "base": "A09",
+  "assets": [
+    {
+      "name": "ANM0100.DAT",
+      "old_size": 43568,
+      "new_size": 43568,
+      "offset": 5876736
+    },
+    {
+      "name": "ANM0101.DAT",
+      "old_size": 324816,
+      "new_size": 324816,
+      "offset": 5920768
+    },
+    {
+      "name": "ANM0102.DAT",
+      "old_size": 464848,
+      "new_size": 464848,
+      "offset": 6245888
+    },
+    {
+      "name": "ANM0103.DAT",
+      "old_size": 528992,
+      "new_size": 528992,
+      "offset": 6710784
+    },
+    {
+      "name": "ANM0107.DAT",
+      "old_size": 128736,
+      "new_size": 128736,
+      "offset": 7960576
+    },
+    {
+      "name": "ANM0108.DAT",
+      "old_size": 361088,
+      "new_size": 361088,
+      "offset": 8089600
+    },
+    {
+      "name": "ANM0109.DAT",
+      "old_size": 153984,
+      "new_size": 153984,
+      "offset": 8451072
+    },
+    {
+      "name": "ANM0110.DAT",
+      "old_size": 391536,
+      "new_size": 391536,
+      "offset": 8605184
+    },
+    {
+      "name": "ANM0201.DAT",
+      "old_size": 347088,
+      "new_size": 347088,
+      "offset": 8996864
+    },
+    {
+      "name": "ANM0202.DAT",
+      "old_size": 197328,
+      "new_size": 197328,
+      "offset": 9344000
+    },
+    {
+      "name": "ANM0204.DAT",
+      "old_size": 75888,
+      "new_size": 75888,
+      "offset": 9870848
+    },
+    {
+      "name": "ANM0301.DAT",
+      "old_size": 329328,
+      "new_size": 329328,
+      "offset": 9947136
+    },
+    {
+      "name": "ANM0303.DAT",
+      "old_size": 410160,
+      "new_size": 410160,
+      "offset": 10471424
+    },
+    {
+      "name": "ANM0401.DAT",
+      "old_size": 490000,
+      "new_size": 490000,
+      "offset": 10882048
+    },
+    {
+      "name": "ANM0404.DAT",
+      "old_size": 205632,
+      "new_size": 205632,
+      "offset": 11980288
+    },
+    {
+      "name": "ANM0501.DAT",
+      "old_size": 549616,
+      "new_size": 549616,
+      "offset": 12186112
+    },
+    {
+      "name": "ANM0504.DAT",
+      "old_size": 181264,
+      "new_size": 181264,
+      "offset": 12940288
+    },
+    {
+      "name": "ANM0604.DAT",
+      "old_size": 138784,
+      "new_size": 138784,
+      "offset": 14785536
+    },
+    {
+      "name": "ANM0701.DAT",
+      "old_size": 540624,
+      "new_size": 540624,
+      "offset": 14924800
+    },
+    {
+      "name": "ANM0704.DAT",
+      "old_size": 585632,
+      "new_size": 585632,
+      "offset": 16081408
+    },
+    {
+      "name": "ANM0801.DAT",
+      "old_size": 537712,
+      "new_size": 537712,
+      "offset": 16734208
+    },
+    {
+      "name": "ANM0805.DAT",
+      "old_size": 209200,
+      "new_size": 209200,
+      "offset": 17786368
+    },
+    {
+      "name": "ANM0807.DAT",
+      "old_size": 146032,
+      "new_size": 146032,
+      "offset": 18293248
+    },
+    {
+      "name": "ANM0808.DAT",
+      "old_size": 420848,
+      "new_size": 420848,
+      "offset": 18439680
+    },
+    {
+      "name": "ANM0907.DAT",
+      "old_size": 669200,
+      "new_size": 669200,
+      "offset": 19845120
+    },
+    {
+      "name": "ANM0908.DAT",
+      "old_size": 179072,
+      "new_size": 179072,
+      "offset": 20514816
+    },
+    {
+      "name": "ANM0909.DAT",
+      "old_size": 209632,
+      "new_size": 209632,
+      "offset": 20694016
+    },
+    {
+      "name": "ANM0911.DAT",
+      "old_size": 199504,
+      "new_size": 199504,
+      "offset": 21081088
+    },
+    {
+      "name": "ANM0912.DAT",
+      "old_size": 367712,
+      "new_size": 367712,
+      "offset": 21280768
+    },
+    {
+      "name": "ANM1007.DAT",
+      "old_size": 73504,
+      "new_size": 73504,
+      "offset": 22174720
+    },
+    {
+      "name": "ANM1028.DAT",
+      "old_size": 92448,
+      "new_size": 92448,
+      "offset": 24309760
+    },
+    {
+      "name": "ANM1031.DAT",
+      "old_size": 92448,
+      "new_size": 92448,
+      "offset": 24716288
+    },
+    {
+      "name": "ANM1032.DAT",
+      "old_size": 73072,
+      "new_size": 73072,
+      "offset": 24808960
+    },
+    {
+      "name": "ANM1034.DAT",
+      "old_size": 90368,
+      "new_size": 90368,
+      "offset": 24949248
+    },
+    {
+      "name": "ANM1036.DAT",
+      "old_size": 139280,
+      "new_size": 139280,
+      "offset": 25200640
+    },
+    {
+      "name": "ANM1037.DAT",
+      "old_size": 97344,
+      "new_size": 97344,
+      "offset": 25340416
+    },
+    {
+      "name": "ANM1046.DAT",
+      "old_size": 518672,
+      "new_size": 518672,
+      "offset": 25685504
+    },
+    {
+      "name": "ANM2000.DAT",
+      "old_size": 36288,
+      "new_size": 36288,
+      "offset": 26845696
+    },
+    {
+      "name": "ANM2100.DAT",
+      "old_size": 66064,
+      "new_size": 66064,
+      "offset": 26882048
+    },
+    {
+      "name": "ANM2101.DAT",
+      "old_size": 576880,
+      "new_size": 576880,
+      "offset": 26948608
+    },
+    {
+      "name": "ANM2103.DAT",
+      "old_size": 250688,
+      "new_size": 250688,
+      "offset": 27666944
+    },
+    {
+      "name": "ANM3405.DAT",
+      "old_size": 179072,
+      "new_size": 179072,
+      "offset": 30460416
+    },
+    {
+      "name": "CGMODE1_01.IMY",
+      "old_size": 83308,
+      "new_size": 83544,
+      "offset": 101497344
+    },
+    {
+      "name": "CGMODE2_01.IMY",
+      "old_size": 11488,
+      "new_size": 11728,
+      "offset": 101581312
+    },
+    {
+      "name": "SYS.DAT2",
+      "old_size": 273408,
+      "new_size": 271360,
+      "offset": 122368
+    }
+  ],
+  "caption_slots": 77,
+  "unique_caption_images": 38,
+  "failed_caption_slots": 0,
+  "source_sha256": "c4bcdb7eb0c25a268b5cacc37e716d06d606a2db62bb00385af7d3bb01d23734",
+  "target_sha256": "20f1c97846b50ef66d33e58a0231dd4d5082807278c232d01c4c588bda2b18e2",
+  "patch_sha256": "71e5c0e29e7b31ecb4d4a9df657a220eb4643b8872b71ca7923524220a58c62a",
+  "patch_bytes": 24884420,
+  "full_delta_verified": true
+}
