@@ -2,7 +2,16 @@
 
 Máster de trabajo para la edición japonesa de PSP. La extracción se ejecuta sobre la ISO aportada por el usuario; el repositorio público contiene código y metadatos, no el texto original, ISO ni datos binarios del juego.
 
-## Versión vigente: A11 acumulativa experimental (01/01/2027)
+## Versión vigente: A12 acumulativa experimental (01/01/2027)
+
+**[QA A12](a12/QA_RUNTIME_A12.md)** · [Manifiesto](a12/QA_PATCH_A12.json) · [Generadores](a12/).
+
+- Seis rótulos de combate unificados y centrados en sus celdas; tres rutas de resultado centradas en Y. Victoria probada en PPSSPP.
+- Inspección de 96 fondos MPB, 12 localizados; aviso de Petta comprobado en arranque limpio. Teclado latino 6×15 con acentos, Ñ, Ü, signos de apertura, paso X fijo y cursor correspondiente. Prueba de escritura ÑÉ mediante diagnóstico.
+- Galería 72/72 recorrida mediante desbloqueo de diagnóstico; finales y representación general de 万 aún pendientes de certificación. Datos opcionales de instalación deben desactivarse para evitar que los fondos japoneses cacheados sustituyan las traducciones.
+- Parche acumulativo desde ISO original JP NPJH50451, entregado en privado; 30 FPS originales.
+
+## A11 acumulativa experimental (referencia histórica, 01/01/2027)
 
 **[QA A10](game_script/v11/QA_PATCH_A10.json)** · **[QA A11](game_script/v11/QA_PATCH_A11.json)** · [Pruebas en PPSSPP](game_script/v11/QA_RUNTIME_A11.md) · [Generadores](tools/a10/).
 
