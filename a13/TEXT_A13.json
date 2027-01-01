@@ -1,0 +1,83 @@
+{
+  "rows": 5081,
+  "pages": 2634,
+  "changes": [
+    {
+      "id": "TALK-1034-007",
+      "before": "¡C-Claro que sí! ¡Y-Yo...",
+      "after": "¡C-Claro que sí! Y-Yo..."
+    },
+    {
+      "id": "TALK-1040-004",
+      "before": "He de restaurar cuanto antes mi Inframundo por completo",
+      "after": "¡He de restaurar cuanto antes mi Inframundo por completo"
+    },
+    {
+      "id": "TALK-1052-039",
+      "before": "¡¡Buaaaaa! ¡¡MAMÁÁÁ!!",
+      "after": "¡Buaaaaa! ¡¡MAMÁÁÁ!!"
+    },
+    {
+      "id": "TALK-1065-028",
+      "before": "¡¡Ahora mismo lo único que quiero, con toda mi alma,",
+      "after": "¡Ahora mismo lo único que quiero, con toda mi alma,"
+    },
+    {
+      "id": "TALK-1076-008",
+      "before": "(Aquel Rey Demonio Zetta que había doblegado por la fuerza",
+      "after": "(¡Aquel Rey Demonio Zetta que había doblegado por la fuerza"
+    },
+    {
+      "id": "TALK-1076-029",
+      "before": "¡Si tú mismo podrías morir,",
+      "after": "¡¿Podrías morir tú mismo"
+    },
+    {
+      "id": "TALK-1076-030",
+      "before": "¡y estás pensando en Salomé...?!)",
+      "after": "y aun así estás pensando en Salomé...?!)"
+    },
+    {
+      "id": "TALK-1076-043",
+      "before": "(¡Soy Pram! ¡Una Rey Demonio prodigiosa!",
+      "after": "(¡Soy Pram! ¡Una Reina Demonio prodigiosa!"
+    },
+    {
+      "id": "TALK-1076-063",
+      "before": "(¡Grr...! ¿Es que no tengo poder suficiente?!",
+      "after": "(¡Grr...! ¡¿Es que no tengo poder suficiente?!"
+    },
+    {
+      "id": "TALK-1076-065",
+      "before": "(¡Yo soy Pram! ¡Una Rey Demonio prodigiosa!",
+      "after": "(¡Yo soy Pram! ¡Una Reina Demonio prodigiosa!"
+    },
+    {
+      "id": "TALK-1080-026",
+      "before": "Que nunca más recuperaré mi forma original...?",
+      "after": "¿Que nunca más recuperaré mi forma original...?"
+    },
+    {
+      "id": "TALK-1120-022",
+      "before": "¡¡M-Maldición! ¡¡SE ME HA TRABADO LA LENGUA!!",
+      "after": "¡M-Maldición! ¡¡SE ME HA TRABADO LA LENGUA!!"
+    },
+    {
+      "id": "TALK-1120-028",
+      "before": "Q-¿Salomé?! ¿Por qué estás aquí...?",
+      "after": "¡¿S-Salomé?! ¿Por qué estás aquí...?"
+    },
+    {
+      "id": "TALK-1124-035",
+      "before": "No es muy fuerte, pero es el mismo que poseo yo...!)",
+      "after": "¡¿Es débil, pero es igual al mío...?!)"
+    },
+    {
+      "id": "TALK-1102-011",
+      "before": "¡¿Esta sensación...? ¡¿No soy yo...?!",
+      "after": "Esta sensación... ¡¿No soy yo...?!"
+    }
+  ],
+  "remaining": [],
+  "placeholder": "Escribir ???"
+}
