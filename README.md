@@ -2,7 +2,11 @@
 
 Máster de trabajo para la edición japonesa de PSP. La extracción se ejecuta sobre la ISO aportada por el usuario; el repositorio público contiene código y metadatos, no el texto original, ISO ni datos binarios del juego.
 
-## Versión vigente: auditoría V2 (31/12/2026)
+## Versión vigente: GAME SCRIPT ES V3 (31/12/2026)
+
+**[V3 — Traducción contextual, voces y auditoría](game_script/v3/README.md)**: 4.991 segmentos textuales traducidos del japonés, 90 de maquetación conservados, 5.081 IDs y 582 escenas. 39 perfiles de voz, 16 invitados identificados por clase del ejecutable y 176 casos de contextualización documentados. Consulte el [informe V3](game_script/v3/AUDIT_V3.json), [perfiles de voz](game_script/v3/SPEAKER_VOICES.tsv), [glosario](game_script/v3/GLOSSARY.tsv) y [casos contextuales](game_script/v3/CONTEXT_RANGES.tsv). El máster bilingüe completo se conserva en el paquete privado V3; este repositorio contiene código y metadatos. Traducción en borrador, pendiente de QA visual y reinserción.
+
+## Auditoría V2 (31/12/2026) — referencia
 
 **[Auditoría y GAME SCRIPT V2](game_script/v2/README.md)** — 5.080 segmentos, 5.008 registros; 125.993 instrucciones SCRIPT delimitadas, incluidas 9.342 condiciones. Se conservaron todos los IDs V1 y se añadieron seis segmentos. El índice de V2 separa la historia principal, Petta, eventos opcionales, finales, NPC, ciudad y ayuda/tutoría, con variantes, retratos, flags y referencias.
 
