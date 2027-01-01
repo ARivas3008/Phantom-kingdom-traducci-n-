@@ -1,0 +1,43 @@
+{
+  "rows": 5081,
+  "translated": 4991,
+  "layout": 90,
+  "candidate_flags_reviewed": 854,
+  "previously_pending_unique": 547,
+  "remaining_candidate_flags_pending": 0,
+  "specific_changes": 161,
+  "glossary_entries": 62,
+  "scope": "static editorial review, no claim all potential cultural allusions exhaustively detectable; no runtime narrative verification",
+  "sources": [
+    "original JP corpus from supplied PSP ISO",
+    "https://nippon1.jp/consumer/phantom-kingdom/psp/system/battle.html",
+    "https://nippon1.jp/consumer/phantom-kingdom/psp/system/town.html",
+    "https://nippon1.jp/consumer/phantom-kingdom/psp/character/cidre.html",
+    "https://www.nisamerica.com/nis-classics/vol-2/makai-kingdom"
+  ],
+  "technical_contextual_condensation_rows": 15,
+  "master_sha256": "e5028210460d75a6a4b8ca7171cd5cf881aef855202b17c13482cd007f73b2b3",
+  "scenes": 582,
+  "voice_profiles_used": 39,
+  "attribution_status": {
+    "identificado_por_retrato": 3709,
+    "identificado_por_autopresentacion": 6,
+    "texto_escrito": 10,
+    "inscripcion": 10,
+    "atribucion_contextual": 19,
+    "maquetacion": 90,
+    "notificacion_del_libro": 1,
+    "rol_narrativo": 5,
+    "rol_o_voz_multiple": 5,
+    "sistema_narracion_o_efecto": 151,
+    "opcion_del_jugador": 136,
+    "narrador_tutorial_probable": 34,
+    "NPC_dinamico": 758,
+    "identificado_por_clase_y_ejecutable": 18,
+    "dummy": 5,
+    "rol_ciudad": 65,
+    "texto_motor": 5,
+    "identificado_por_etiqueta_script": 49,
+    "voz_colectiva": 5
+  }
+}
