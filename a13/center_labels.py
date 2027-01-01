@@ -56,12 +56,12 @@ for off,end in caps.items():
   bg=int(collections.Counter(r.ravel()).most_common(1)[0][0]);before=bounds(r,bg)
   if off==0x1ff60:
    # True floating action plaques: uniform 9px cap height, centered against the
-   # on-screen plaque with a +1 px optical correction from tutorial capture.
+   # on-screen plaque with the final optical correction measured from the tutorial capture.
    # Preserve background index and all cell boundaries.
    assert bg in (0,2,15)
    fg=1 if bg==15 else 15
    h,w=r.shape;ink=9 if h>=12 else max(4,h-3)
-   high=textmask(e['es'],w,h,ink,1 if h>=12 else .5,True)
+   high=textmask(e['es'],w,h,ink,0 if h>=12 else .5,True)
    high.save(B/'hq'/f'float_{i:02}.png')
    lo=np.asarray(high.resize((w,h),Image.Resampling.LANCZOS),np.float32)/255
    ids=np.array(sorted(set([bg,fg]+[round(bg+(fg-bg)*k) for k in (.25,.5,.75)])),np.uint8)
