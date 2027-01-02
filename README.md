@@ -2,7 +2,16 @@
 
 Máster de trabajo para la edición japonesa de PSP. La extracción se ejecuta sobre la ISO aportada por el usuario; el repositorio público contiene código y metadatos, no el texto original, ISO ni datos binarios del juego.
 
-## Versión vigente: A13 acumulativa experimental (01/01/2027)
+## Versión vigente: A14 acumulativa experimental (01/01/2027)
+
+**[QA A14](a14/QA_RUNTIME_A14.md)** · [Manifiesto](a14/QA_PATCH_A14.json) · [Auditoría terminológica](a14/TERMINOLOGY_STATS_A14.json) · [Auditoría gráfica](a14/GRAPHICS_A14.json) · [Generadores](a14/).
+
+- 173 cambios efectivos de nomenclatura y redacción; 25 títulos unificados entre catálogo y menú, 6 variantes compactas documentadas. Reconstrucción de las cuatro tablas de diálogo: 5081 entradas, 2634 grupos, 593 menciones contrastadas de nombres principales; signos emparejados por página, `???` conservado.
+- 197 ranuras gráficas medidas directamente en los recursos finales, 15 cambiadas; diferencia entre márgenes Y de tinta <=1 píxel dentro de las ranuras auditadas. CHECK/REVISAR, LIFT/LEVANTAR y TEC, entre otros. No se alteran las paletas nativas.
+- Arranque limpio A14, MOVER, ATACAR, ¡REVISAR!, técnicas, ENTRADA y resultado de victoria: «Bono 11782». Daño total 33229 en decimal sin 万, en ataque normal de tutorial. Prueba de victoria acelerada mediante diagnóstico; no se afirma partida completa.
+- Pendientes: finales con condiciones originales, guardado y recarga normal de nombre acentuado, daños individuales superiores a 9999, créditos y todas las apariciones de rótulos. Parche privado acumulativo sobre ISO JP NPJH50451, velocidad original.
+
+## A13 acumulativa experimental (referencia histórica, 01/01/2027)
 
 **[QA A13](a13/QA_RUNTIME_A13.md)** · [Manifiesto](a13/QA_PATCH_A13.json) · [Generadores y auditoría](a13/).
 
