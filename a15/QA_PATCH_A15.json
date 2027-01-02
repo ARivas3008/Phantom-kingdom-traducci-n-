@@ -1,0 +1,37 @@
+{
+  "version": "A15",
+  "base": "A14",
+  "assets": [
+    {
+      "name": "TALK.DAT",
+      "before": 225457,
+      "after": 225409,
+      "changed_records": 24,
+      "records": 1207
+    },
+    {
+      "name": "PEOPLETALK.DAT",
+      "before": 37350,
+      "after": 37577,
+      "changed_records": 178,
+      "records": 339
+    },
+    {
+      "name": "TOWNTALK.DAT",
+      "before": 3532,
+      "after": 3517,
+      "changed_records": 16,
+      "records": 57
+    }
+  ],
+  "script_binary_unchanged": true,
+  "archive_placement": "relocated",
+  "archive_capacity": 6474752,
+  "archive_size": 6475184,
+  "append_bytes": 9015296,
+  "full_delta_verified": true,
+  "source_sha256": "c4bcdb7eb0c25a268b5cacc37e716d06d606a2db62bb00385af7d3bb01d23734",
+  "target_sha256": "64a5b0eafea49cfc235c5407cb28790cacb819d217ba391ac9452f191ff746de",
+  "patch_sha256": "1a05aaa5645dc4163086fa64c994406335b4c4224306164d435315a4b0beae18",
+  "patch_bytes": 35591679
+}
