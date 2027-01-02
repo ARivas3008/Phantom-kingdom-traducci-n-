@@ -1,0 +1,816 @@
+{
+  "titles_common": 25,
+  "all_dialogue_records_reconstructed": true,
+  "dialogue_rows": 5081,
+  "pages": 2634,
+  "name_mentions": 593,
+  "line_maxima": {
+    "TALK.DAT": [
+      54,
+      326
+    ],
+    "PEOPLETALK.DAT": [
+      54,
+      326
+    ],
+    "TOWNTALK.DAT": [
+      54,
+      307
+    ],
+    "SCRIPT.DAT": [
+      54,
+      314
+    ]
+  },
+  "table_rows": 3651,
+  "placeholder": "???",
+  "edited_fields": [
+    {
+      "resource": "EBOOT.BIN",
+      "identity": "0x186cd0",
+      "capacity": 16,
+      "bytes": 16
+    },
+    {
+      "resource": "EVENT.DAT",
+      "identity": 0,
+      "capacity": 64,
+      "bytes": 16
+    },
+    {
+      "resource": "EVENT.DAT",
+      "identity": 2,
+      "capacity": 64,
+      "bytes": 18
+    },
+    {
+      "resource": "EVENT.DAT",
+      "identity": 3,
+      "capacity": 64,
+      "bytes": 15
+    },
+    {
+      "resource": "EBOOT.BIN",
+      "identity": "0x186d14",
+      "capacity": 16,
+      "bytes": 16
+    },
+    {
+      "resource": "EVENT.DAT",
+      "identity": 4,
+      "capacity": 64,
+      "bytes": 16
+    },
+    {
+      "resource": "EVENT.DAT",
+      "identity": 5,
+      "capacity": 64,
+      "bytes": 15
+    },
+    {
+      "resource": "EVENT.DAT",
+      "identity": 8,
+      "capacity": 64,
+      "bytes": 22
+    },
+    {
+      "resource": "EBOOT.BIN",
+      "identity": "0x186d6c",
+      "capacity": 20,
+      "bytes": 17
+    },
+    {
+      "resource": "EVENT.DAT",
+      "identity": 10,
+      "capacity": 64,
+      "bytes": 16
+    },
+    {
+      "resource": "EVENT.DAT",
+      "identity": 11,
+      "capacity": 64,
+      "bytes": 8
+    },
+    {
+      "resource": "EVENT.DAT",
+      "identity": 12,
+      "capacity": 64,
+      "bytes": 14
+    },
+    {
+      "resource": "EVENT.DAT",
+      "identity": 14,
+      "capacity": 64,
+      "bytes": 15
+    },
+    {
+      "resource": "EBOOT.BIN",
+      "identity": "0x186dc8",
+      "capacity": 20,
+      "bytes": 18
+    },
+    {
+      "resource": "EVENT.DAT",
+      "identity": 15,
+      "capacity": 64,
+      "bytes": 18
+    },
+    {
+      "resource": "EBOOT.BIN",
+      "identity": "0x186ddc",
+      "capacity": 16,
+      "bytes": 12
+    },
+    {
+      "resource": "EVENT.DAT",
+      "identity": 17,
+      "capacity": 64,
+      "bytes": 11
+    },
+    {
+      "resource": "EVENT.DAT",
+      "identity": 21,
+      "capacity": 64,
+      "bytes": 14
+    },
+    {
+      "resource": "EBOOT.BIN",
+      "identity": "0x186e7c",
+      "capacity": 28,
+      "bytes": 23
+    },
+    {
+      "resource": "EVENT.DAT",
+      "identity": 23,
+      "capacity": 64,
+      "bytes": 23
+    },
+    {
+      "resource": "EVENT.DAT",
+      "identity": 25,
+      "capacity": 64,
+      "bytes": 16
+    },
+    {
+      "resource": "EVENT.DAT",
+      "identity": 26,
+      "capacity": 64,
+      "bytes": 12
+    },
+    {
+      "resource": "EBOOT.BIN",
+      "identity": "0x186f04",
+      "capacity": 16,
+      "bytes": 15
+    },
+    {
+      "resource": "EVENT.DAT",
+      "identity": 28,
+      "capacity": 64,
+      "bytes": 15
+    },
+    {
+      "resource": "EVENT.DAT",
+      "identity": 29,
+      "capacity": 64,
+      "bytes": 19
+    },
+    {
+      "resource": "EVENT.DAT",
+      "identity": 30,
+      "capacity": 64,
+      "bytes": 12
+    },
+    {
+      "resource": "EVENT.DAT",
+      "identity": 31,
+      "capacity": 64,
+      "bytes": 7
+    },
+    {
+      "resource": "EVENT.DAT",
+      "identity": 32,
+      "capacity": 64,
+      "bytes": 23
+    },
+    {
+      "resource": "EVENT.DAT",
+      "identity": 34,
+      "capacity": 64,
+      "bytes": 16
+    },
+    {
+      "resource": "EBOOT.BIN",
+      "identity": "0x186ec8",
+      "capacity": 20,
+      "bytes": 17
+    },
+    {
+      "resource": "EVENT.DAT",
+      "identity": 37,
+      "capacity": 64,
+      "bytes": 17
+    },
+    {
+      "resource": "EVENT.DAT",
+      "identity": 38,
+      "capacity": 64,
+      "bytes": 19
+    },
+    {
+      "resource": "EBOOT.BIN",
+      "identity": "0x186e28",
+      "capacity": 16,
+      "bytes": 15
+    },
+    {
+      "resource": "EVENT.DAT",
+      "identity": 42,
+      "capacity": 64,
+      "bytes": 33
+    },
+    {
+      "resource": "EVENT.DAT",
+      "identity": 44,
+      "capacity": 64,
+      "bytes": 19
+    },
+    {
+      "resource": "EBOOT.BIN",
+      "identity": "0x1830fc",
+      "capacity": 20,
+      "bytes": 9
+    },
+    {
+      "resource": "EBOOT.BIN",
+      "identity": "0x1830d8",
+      "capacity": 31,
+      "bytes": 30
+    },
+    {
+      "resource": "MAGIC.DAT",
+      "identity": 202,
+      "capacity": 22,
+      "bytes": 9
+    },
+    {
+      "resource": "MITEM.DAT",
+      "identity": 208,
+      "capacity": 57,
+      "bytes": 55
+    },
+    {
+      "resource": "NAME.DAT",
+      "identity": 663,
+      "bytes": 7,
+      "capacity": 21
+    },
+    {
+      "resource": "TALK.DAT",
+      "identity": "TALK-1109-004"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0036-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0045-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0081-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0081-002"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0126-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0144-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0153-002"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0001-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0001-002"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0010-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0028-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0055-002"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0064-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0100-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0100-002"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0118-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0154-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0002-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0002-002"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0011-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0020-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0047-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0119-002"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0183-002"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0183-003"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0003-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0021-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0075-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0084-003"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0093-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0102-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0111-002"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0120-003"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0147-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0189-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0004-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0022-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0040-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0049-002"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0058-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0121-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0166-002"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0175-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0196-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0198-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0202-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0005-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0023-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0077-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0140-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0176-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0204-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0204-002"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0205-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0205-002"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0206-002"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0209-002"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0210-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0015-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0024-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0033-002"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0042-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0051-002"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0105-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0132-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0211-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0212-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0212-002"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0213-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0217-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0007-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0016-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0025-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0034-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0052-002"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0079-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0088-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0097-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0124-002"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0160-002"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0008-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0026-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0035-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0062-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0071-002"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0089-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0116-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0152-002"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0179-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0228-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0230-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0232-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0232-002"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0235-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0235-002"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0259-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0261-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0268-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0271-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0278-002"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0281-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0281-002"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0282-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0283-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0285-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0290-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0297-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0299-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0300-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0301-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0306-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0307-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0312-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0314-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0314-002"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0316-002"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0317-002"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0318-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0318-002"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0319-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0321-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0326-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0327-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0327-002"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0329-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0331-002"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0332-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0333-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0333-003"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0335-001"
+    },
+    {
+      "resource": "PEOPLETALK.DAT",
+      "identity": "PEOPLETALK-0337-001"
+    },
+    {
+      "resource": "TOWNTALK.DAT",
+      "identity": "TOWNTALK-0000-007"
+    }
+  ],
+  "compact_event_ids": [
+    6,
+    9,
+    13,
+    16,
+    41,
+    42
+  ],
+  "context_equivalence_exceptions": [
+    {
+      "id": "TALK-1094-005",
+      "name": "Zetta",
+      "reason": "interlocutor directo, segunda persona conserva la referencia"
+    }
+  ]
+}
