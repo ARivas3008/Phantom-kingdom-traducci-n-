@@ -1,0 +1,84 @@
+{
+  "version": "A14",
+  "base": "A13",
+  "assets": [
+    {
+      "name": "START.KS4/ANM0000.DAT",
+      "before": 4493760,
+      "after": 4493760
+    },
+    {
+      "name": "START.KS4/EVENT.DAT",
+      "before": 5476,
+      "after": 5476
+    },
+    {
+      "name": "START.KS4/MAGIC.DAT",
+      "before": 48280,
+      "after": 48280
+    },
+    {
+      "name": "START.KS4/MITEM.DAT",
+      "before": 155592,
+      "after": 155592
+    },
+    {
+      "name": "START.KS4/NAME.DAT",
+      "before": 9417,
+      "after": 9416
+    },
+    {
+      "name": "START.KS4/PEOPLETALK.DAT",
+      "before": 37032,
+      "after": 37350
+    },
+    {
+      "name": "START.KS4/TALK.DAT",
+      "before": 225455,
+      "after": 225457
+    },
+    {
+      "name": "START.KS4/TOWNTALK.DAT",
+      "before": 3538,
+      "after": 3532
+    },
+    {
+      "name": "START2/ICON.IMY",
+      "before": 13828,
+      "after": 13828
+    },
+    {
+      "name": "START2/NUMBER_2.IMY",
+      "before": 5616,
+      "after": 5604
+    },
+    {
+      "name": "START2/SYS_ICON.IMY",
+      "before": 7200,
+      "after": 7208
+    },
+    {
+      "name": "START2/SYS1.IMY",
+      "before": 9928,
+      "after": 9928
+    },
+    {
+      "name": "EBOOT.BIN",
+      "before": 2539328,
+      "after": 2539328
+    }
+  ],
+  "center_audited": 197,
+  "graphic_slots_changed": 15,
+  "y_margin_imbalance": 0,
+  "text_rows": 5081,
+  "text_pages": 2634,
+  "terminology_changes": 173,
+  "unmatched_punctuation": 0,
+  "literal_unknown_placeholder": "???",
+  "source_sha256": "c4bcdb7eb0c25a268b5cacc37e716d06d606a2db62bb00385af7d3bb01d23734",
+  "target_sha256": "3621afaf7e3383eb87318a866e5db8595aa2349b93e5f8c37da2e2d35aabd6e3",
+  "patch_sha256": "2145356f0c1a1726a3670e95a88856aa5853be419c63a102b60a3ba91d8bd162",
+  "patch_bytes": 26576345,
+  "full_delta_verified": true
+}
