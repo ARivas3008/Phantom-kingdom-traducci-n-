@@ -1,0 +1,259 @@
+[
+  {
+    "asset": "CGMODE1_01",
+    "text": "Elegir",
+    "slot": [
+      424,
+      255,
+      484,
+      277
+    ],
+    "before": [
+      0,
+      2,
+      39,
+      20
+    ],
+    "after": [
+      0,
+      2,
+      39,
+      20
+    ],
+    "margins": [
+      2,
+      2
+    ],
+    "changed": false
+  },
+  {
+    "asset": "CGMODE1_01",
+    "text": "Aceptar",
+    "slot": [
+      424,
+      279,
+      484,
+      300
+    ],
+    "before": [
+      0,
+      2,
+      51,
+      20
+    ],
+    "after": [
+      0,
+      2,
+      51,
+      20
+    ],
+    "margins": [
+      2,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "CGMODE1_01",
+    "text": "Página",
+    "slot": [
+      424,
+      302,
+      484,
+      324
+    ],
+    "before": [
+      0,
+      1,
+      45,
+      20
+    ],
+    "after": [
+      0,
+      1,
+      45,
+      20
+    ],
+    "margins": [
+      1,
+      2
+    ],
+    "changed": false
+  },
+  {
+    "asset": "CGMODE1_01",
+    "text": "Volver",
+    "slot": [
+      424,
+      326,
+      484,
+      349
+    ],
+    "before": [
+      0,
+      2,
+      42,
+      17
+    ],
+    "after": [
+      0,
+      4,
+      42,
+      19
+    ],
+    "margins": [
+      4,
+      4
+    ],
+    "changed": true
+  },
+  {
+    "asset": "CGMODE1_01",
+    "text": "Avance",
+    "slot": [
+      371,
+      64,
+      415,
+      87
+    ],
+    "before": [
+      1,
+      4,
+      43,
+      15
+    ],
+    "after": [
+      1,
+      6,
+      43,
+      17
+    ],
+    "margins": [
+      6,
+      6
+    ],
+    "changed": true,
+    "reason": "ink-only reconstruction of original parchment using A10 mask; no cloned rectangle"
+  },
+  {
+    "asset": "CGMODE1_01",
+    "text": "Ilustrador:",
+    "slot": [
+      84,
+      243,
+      163,
+      260
+    ],
+    "before": [
+      2,
+      2,
+      64,
+      12
+    ],
+    "after": [
+      2,
+      4,
+      64,
+      14
+    ],
+    "margins": [
+      4,
+      3
+    ],
+    "changed": true,
+    "reason": "ink-only reconstruction of original parchment using A10 mask; no cloned rectangle"
+  },
+  {
+    "asset": "CGMODE2_01",
+    "text": "Volver",
+    "slot": [
+      3,
+      85,
+      47,
+      108
+    ],
+    "before": [
+      0,
+      2,
+      43,
+      19
+    ],
+    "after": [
+      0,
+      3,
+      43,
+      20
+    ],
+    "margins": [
+      3,
+      3
+    ],
+    "changed": true
+  },
+  {
+    "asset": "CGMODE2_01",
+    "text": "Sig.",
+    "slot": [
+      49,
+      85,
+      95,
+      108
+    ],
+    "before": [
+      9,
+      2,
+      37,
+      21
+    ],
+    "after": [
+      9,
+      2,
+      37,
+      21
+    ],
+    "margins": [
+      2,
+      2
+    ],
+    "changed": false
+  },
+  {
+    "asset": "EBOOT_LOADING",
+    "text": "Cargando...",
+    "slot": [
+      35,
+      0,
+      215,
+      32
+    ],
+    "before": [
+      24,
+      1,
+      156,
+      30
+    ],
+    "after": [
+      24,
+      1,
+      156,
+      30
+    ],
+    "margins": [
+      1,
+      2
+    ],
+    "changed": false
+  },
+  {
+    "asset": "NODATA.PNG",
+    "text": "DATOS NUEVOS",
+    "changed": false,
+    "reason": "A10 shared cap, font and baseline retained; original card background preserved"
+  },
+  {
+    "asset": "SAVE.PNG",
+    "text": "DATOS GUARDADOS",
+    "changed": false,
+    "reason": "A10 shared cap, font and baseline retained; original card background preserved"
+  }
+]
