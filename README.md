@@ -2,7 +2,16 @@
 
 Máster de trabajo para la edición japonesa de PSP. La extracción se ejecuta sobre la ISO aportada por el usuario; el repositorio público contiene código y metadatos, no el texto original, ISO ni datos binarios del juego.
 
-## Versión vigente: A15 acumulativa experimental (01/01/2027)
+## Versión vigente: A16 acumulativa experimental (01/01/2027)
+
+**[QA A16](a16/QA_RUNTIME_A16.md)** · [Manifiesto](a16/QA_PATCH_A16.json) · [Auditoría gráfica](a16/GRAPHICS_A16.json) · [Secundarios](a16/SECONDARY_A16.json) · [Galería 72/72](a16/GALLERY_A16.json) · [Generadores](a16/).
+
+- 215 rótulos revisados, 208 editados; 213 con márgenes de tinta medidos y diferencia máxima de 1 px. Seis carteles grandes con altura de relleno de 30 px y línea base idéntica; tipografía, tracking y proporción uniforme por familia. Rótulos pequeños con variante estrecha sólo donde la UV la necesita.
+- 204 ranuras de atlas rehechas a 10× y reducidas a la paleta nativa; cuatro rótulos adicionales de galería corregidos, incluidos Ilustrador y Avance sin clonar fondos. Partes ajenas a las ranuras preservadas.
+- Arranque limpio en PPSSPP, tutorial y victoria de diagnóstico, 72/72 ilustraciones recorridas mediante desbloqueo de diagnóstico, idénticas en área central a A11. Sin modificación del ejecutable ni de los diálogos A15, velocidad original.
+- Se mantiene la condición experimental: pendientes las apariciones de rótulos en todos los finales y animaciones, guardado/recarga normal de nombres acentuados, otros usos numéricos y créditos. Xdelta privado acumulativo, verificado byte por byte sobre ISO japonesa NPJH50451.
+
+## A15 acumulativa experimental (referencia histórica, 01/01/2027)
 
 **[QA A15](a15/QA_RUNTIME_A15.md)** · [Manifiesto](a15/QA_PATCH_A15.json) · [Distribución](a15/DISTRIBUTION_STATS_A15.json) · [Generadores](a15/).
 
