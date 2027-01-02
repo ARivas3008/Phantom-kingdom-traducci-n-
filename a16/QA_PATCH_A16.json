@@ -1,0 +1,114 @@
+{
+  "version": "A16",
+  "base": "A15",
+  "assets": [
+    {
+      "name": "START.KS4",
+      "before": 6475184,
+      "after": 6475184,
+      "capacity": 6475776
+    },
+    {
+      "name": "START2/ICON.IMY",
+      "before": 13828,
+      "after": 13804
+    },
+    {
+      "name": "START2/MES_MJ.IMY",
+      "before": 19560,
+      "after": 19024
+    },
+    {
+      "name": "START2/NUMBER_2.IMY",
+      "before": 5604,
+      "after": 4936
+    },
+    {
+      "name": "START2/SYS1.IMY",
+      "before": 9928,
+      "after": 8476
+    },
+    {
+      "name": "START2/SYS3.IMY",
+      "before": 4472,
+      "after": 4228
+    },
+    {
+      "name": "START2/SYS4.IMY",
+      "before": 5700,
+      "after": 5412
+    },
+    {
+      "name": "START2/SYS5.IMY",
+      "before": 6208,
+      "after": 5548
+    },
+    {
+      "name": "START2/SYS_ICON.IMY",
+      "before": 7208,
+      "after": 6084
+    },
+    {
+      "name": "CGMODE1_01.IMY",
+      "before": 83544,
+      "after": 83516,
+      "capacity": 83968
+    },
+    {
+      "name": "CGMODE2_01.IMY",
+      "before": 11728,
+      "after": 11732,
+      "capacity": 12288
+    }
+  ],
+  "atlas_slots": 204,
+  "secondary_slots": 11,
+  "changed_atlas": 204,
+  "changed_secondary": 4,
+  "native_y_failures": 0,
+  "banner_fill": [
+    [
+      22,
+      6,
+      234,
+      36
+    ],
+    [
+      17,
+      6,
+      239,
+      36
+    ],
+    [
+      4,
+      6,
+      224,
+      36
+    ],
+    [
+      20,
+      6,
+      236,
+      36
+    ],
+    [
+      8,
+      6,
+      248,
+      36
+    ],
+    [
+      9,
+      6,
+      121,
+      36
+    ]
+  ],
+  "full_delta_verified": true,
+  "script_and_dialogue_unchanged": true,
+  "eboot_unchanged": true,
+  "source_sha256": "c4bcdb7eb0c25a268b5cacc37e716d06d606a2db62bb00385af7d3bb01d23734",
+  "target_sha256": "b9ebee45ae6c03a6f41f7443eae775ec778f43d6b20d45eef77c596c6a7f14db",
+  "patch_sha256": "e797d97fcb78b6dd989bc90d3b27a6f0e8785d8d452e1c715561bf5aee09da42",
+  "patch_bytes": 35591691
+}
