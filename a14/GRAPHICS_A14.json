@@ -1,0 +1,5715 @@
+[
+  {
+    "asset": "ANM0000@13750",
+    "source": "賛成!",
+    "text": "¡SÍ!",
+    "formerly": "¡SÍ!",
+    "slot": [
+      210,
+      0,
+      245,
+      16
+    ],
+    "before": [
+      7,
+      0,
+      27,
+      16
+    ],
+    "after": [
+      7,
+      0,
+      27,
+      16
+    ],
+    "margins": [
+      0,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@13750",
+    "source": "反対!",
+    "text": "¡NO!",
+    "formerly": "¡NO!",
+    "slot": [
+      210,
+      16,
+      245,
+      32
+    ],
+    "before": [
+      1,
+      0,
+      34,
+      16
+    ],
+    "after": [
+      1,
+      0,
+      34,
+      16
+    ],
+    "margins": [
+      0,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@13750",
+    "source": "MANA UP",
+    "text": "MANÁ +",
+    "formerly": "MANÁ +",
+    "slot": [
+      194,
+      33,
+      249,
+      47
+    ],
+    "before": [
+      9,
+      2,
+      46,
+      13
+    ],
+    "after": [
+      9,
+      2,
+      46,
+      13
+    ],
+    "margins": [
+      2,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@13750",
+    "source": "STEAL MISS!",
+    "text": "FALLO AL ROBAR",
+    "formerly": "FALLO AL ROBAR",
+    "slot": [
+      121,
+      48,
+      226,
+      57
+    ],
+    "before": [
+      18,
+      2,
+      86,
+      8
+    ],
+    "after": [
+      18,
+      2,
+      86,
+      8
+    ],
+    "margins": [
+      2,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@13750",
+    "source": "GET IN!",
+    "text": "¡DENTRO!",
+    "formerly": "¡DENTRO!",
+    "slot": [
+      185,
+      59,
+      231,
+      69
+    ],
+    "before": [
+      7,
+      2,
+      38,
+      8
+    ],
+    "after": [
+      7,
+      2,
+      38,
+      8
+    ],
+    "margins": [
+      2,
+      2
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@13750",
+    "source": "CHECK!",
+    "text": "¡REVISAR!",
+    "formerly": "¡REVISAR!",
+    "slot": [
+      65,
+      72,
+      104,
+      81
+    ],
+    "before": [
+      0,
+      0,
+      39,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      39,
+      9
+    ],
+    "margins": [
+      0,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@13750",
+    "source": "Level Up",
+    "text": "Nivel +",
+    "formerly": "Nivel +",
+    "slot": [
+      0,
+      96,
+      109,
+      127
+    ],
+    "before": [
+      15,
+      5,
+      93,
+      27
+    ],
+    "after": [
+      15,
+      5,
+      93,
+      27
+    ],
+    "margins": [
+      5,
+      4
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@13750",
+    "source": "場外!",
+    "text": "¡FUERA!",
+    "formerly": "¡FUERA!",
+    "slot": [
+      15,
+      132,
+      100,
+      168
+    ],
+    "before": [
+      0,
+      3,
+      85,
+      34
+    ],
+    "after": [
+      0,
+      3,
+      85,
+      34
+    ],
+    "margins": [
+      3,
+      2
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@13750",
+    "source": "NO",
+    "text": "SIN",
+    "formerly": "SIN",
+    "slot": [
+      49,
+      4,
+      76,
+      13
+    ],
+    "before": [
+      7,
+      2,
+      19,
+      8
+    ],
+    "after": [
+      7,
+      2,
+      19,
+      8
+    ],
+    "margins": [
+      2,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@13750",
+    "source": "DATA",
+    "text": "DATOS",
+    "formerly": "DATOS",
+    "slot": [
+      49,
+      13,
+      76,
+      22
+    ],
+    "before": [
+      1,
+      2,
+      26,
+      8
+    ],
+    "after": [
+      1,
+      2,
+      26,
+      8
+    ],
+    "margins": [
+      2,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@13750",
+    "source": "IN",
+    "text": "ENTRA",
+    "formerly": "ENTRA",
+    "slot": [
+      174,
+      161,
+      192,
+      170
+    ],
+    "before": [
+      0,
+      1,
+      18,
+      9
+    ],
+    "after": [
+      0,
+      1,
+      18,
+      9
+    ],
+    "margins": [
+      1,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@13750",
+    "source": "CONFINE",
+    "text": "CONFINAR",
+    "formerly": "CONFINAR",
+    "slot": [
+      194,
+      194,
+      241,
+      202
+    ],
+    "before": [
+      1,
+      1,
+      46,
+      8
+    ],
+    "after": [
+      1,
+      1,
+      46,
+      8
+    ],
+    "margins": [
+      1,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@13750",
+    "source": "ATTACK",
+    "text": "ATACAR",
+    "formerly": "ATACAR",
+    "slot": [
+      194,
+      210,
+      241,
+      218
+    ],
+    "before": [
+      1,
+      1,
+      46,
+      8
+    ],
+    "after": [
+      1,
+      1,
+      46,
+      8
+    ],
+    "margins": [
+      1,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@13750",
+    "source": "MOVE",
+    "text": "MOVER",
+    "formerly": "MOVER",
+    "slot": [
+      146,
+      210,
+      177,
+      218
+    ],
+    "before": [
+      0,
+      1,
+      30,
+      8
+    ],
+    "after": [
+      0,
+      1,
+      30,
+      8
+    ],
+    "margins": [
+      1,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@13750",
+    "source": "MAGIC",
+    "text": "MAGIA",
+    "formerly": "MAGIA",
+    "slot": [
+      146,
+      226,
+      181,
+      234
+    ],
+    "before": [
+      0,
+      1,
+      34,
+      8
+    ],
+    "after": [
+      0,
+      1,
+      34,
+      8
+    ],
+    "margins": [
+      1,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@13750",
+    "source": "THROW",
+    "text": "LANZAR",
+    "formerly": "LANZAR",
+    "slot": [
+      194,
+      226,
+      233,
+      234
+    ],
+    "before": [
+      0,
+      1,
+      38,
+      8
+    ],
+    "after": [
+      0,
+      1,
+      38,
+      8
+    ],
+    "margins": [
+      1,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@13750",
+    "source": "INVITE",
+    "text": "INVOCAR",
+    "formerly": "INVOCAR",
+    "slot": [
+      61,
+      243,
+      101,
+      250
+    ],
+    "before": [
+      0,
+      0,
+      39,
+      7
+    ],
+    "after": [
+      0,
+      0,
+      39,
+      7
+    ],
+    "margins": [
+      0,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@13750",
+    "source": "POST",
+    "text": "PONER",
+    "formerly": "PONER",
+    "slot": [
+      112,
+      243,
+      145,
+      250
+    ],
+    "before": [
+      0,
+      0,
+      32,
+      7
+    ],
+    "after": [
+      0,
+      0,
+      32,
+      7
+    ],
+    "margins": [
+      0,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@13750",
+    "source": "LIFT",
+    "text": "ALZAR",
+    "formerly": "ALZAR",
+    "slot": [
+      146,
+      243,
+      175,
+      250
+    ],
+    "before": [
+      1,
+      0,
+      28,
+      7
+    ],
+    "after": [
+      1,
+      0,
+      28,
+      7
+    ],
+    "margins": [
+      0,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@13750",
+    "source": "UP",
+    "text": "SUBE",
+    "formerly": "SUBE",
+    "slot": [
+      179,
+      243,
+      198,
+      250
+    ],
+    "before": [
+      1,
+      0,
+      19,
+      7
+    ],
+    "after": [
+      1,
+      0,
+      19,
+      7
+    ],
+    "margins": [
+      0,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@13750",
+    "source": "DOWN",
+    "text": "BAJA",
+    "formerly": "BAJA",
+    "slot": [
+      209,
+      243,
+      249,
+      250
+    ],
+    "before": [
+      0,
+      0,
+      39,
+      7
+    ],
+    "after": [
+      0,
+      0,
+      39,
+      7
+    ],
+    "margins": [
+      0,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@16a50",
+    "source": "Presents",
+    "text": "Presenta",
+    "formerly": "Presenta",
+    "slot": [
+      52,
+      19,
+      157,
+      39
+    ],
+    "before": [
+      19,
+      3,
+      85,
+      17
+    ],
+    "after": [
+      19,
+      3,
+      85,
+      17
+    ],
+    "margins": [
+      3,
+      3
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@16a50",
+    "source": "Level",
+    "text": "Nivel",
+    "formerly": "Nivel",
+    "slot": [
+      199,
+      0,
+      256,
+      30
+    ],
+    "before": [
+      2,
+      6,
+      55,
+      25
+    ],
+    "after": [
+      2,
+      6,
+      55,
+      25
+    ],
+    "margins": [
+      6,
+      5
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@16a50",
+    "source": "Down",
+    "text": "Baja",
+    "formerly": "Baja",
+    "slot": [
+      199,
+      32,
+      256,
+      64
+    ],
+    "before": [
+      8,
+      6,
+      49,
+      26
+    ],
+    "after": [
+      8,
+      6,
+      49,
+      26
+    ],
+    "margins": [
+      6,
+      6
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@19f00",
+    "source": "CHECK",
+    "text": "REVISAR",
+    "formerly": "VER",
+    "slot": [
+      1,
+      0,
+      36,
+      6
+    ],
+    "before": [
+      12,
+      0,
+      23,
+      6
+    ],
+    "after": [
+      6,
+      1,
+      29,
+      5
+    ],
+    "margins": [
+      1,
+      1
+    ],
+    "changed": true
+  },
+  {
+    "asset": "ANM0000@19f00",
+    "source": "KEY",
+    "text": "LLAVE",
+    "formerly": "LLAVE",
+    "slot": [
+      3,
+      7,
+      35,
+      16
+    ],
+    "before": [
+      3,
+      2,
+      28,
+      8
+    ],
+    "after": [
+      3,
+      2,
+      28,
+      8
+    ],
+    "margins": [
+      2,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@19f00",
+    "source": "CHECK",
+    "text": "REVISAR",
+    "formerly": "VER",
+    "slot": [
+      41,
+      0,
+      76,
+      6
+    ],
+    "before": [
+      12,
+      0,
+      23,
+      6
+    ],
+    "after": [
+      6,
+      1,
+      29,
+      5
+    ],
+    "margins": [
+      1,
+      1
+    ],
+    "changed": true
+  },
+  {
+    "asset": "ANM0000@19f00",
+    "source": "BOSS",
+    "text": "JEFE",
+    "formerly": "JEFE",
+    "slot": [
+      43,
+      7,
+      75,
+      16
+    ],
+    "before": [
+      6,
+      2,
+      25,
+      8
+    ],
+    "after": [
+      6,
+      2,
+      25,
+      8
+    ],
+    "margins": [
+      2,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@19f00",
+    "source": "CHECK",
+    "text": "REVISAR",
+    "formerly": "VER",
+    "slot": [
+      81,
+      0,
+      116,
+      6
+    ],
+    "before": [
+      12,
+      0,
+      23,
+      6
+    ],
+    "after": [
+      6,
+      1,
+      29,
+      5
+    ],
+    "margins": [
+      1,
+      1
+    ],
+    "changed": true
+  },
+  {
+    "asset": "ANM0000@19f00",
+    "source": "1TURN",
+    "text": "1 TURNO",
+    "formerly": "1 TURNO",
+    "slot": [
+      121,
+      1,
+      157,
+      9
+    ],
+    "before": [
+      4,
+      1,
+      33,
+      8
+    ],
+    "after": [
+      4,
+      1,
+      33,
+      8
+    ],
+    "margins": [
+      1,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@19f00",
+    "source": "INVITE",
+    "text": "INVOCAR",
+    "formerly": "INVOCAR",
+    "slot": [
+      122,
+      10,
+      156,
+      17
+    ],
+    "before": [
+      1,
+      0,
+      33,
+      7
+    ],
+    "after": [
+      1,
+      0,
+      33,
+      7
+    ],
+    "margins": [
+      0,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@19f00",
+    "source": "2TURN",
+    "text": "2 TURNO",
+    "formerly": "2 TURNO",
+    "slot": [
+      161,
+      1,
+      197,
+      9
+    ],
+    "before": [
+      4,
+      1,
+      33,
+      8
+    ],
+    "after": [
+      4,
+      1,
+      33,
+      8
+    ],
+    "margins": [
+      1,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@19f00",
+    "source": "INVITE",
+    "text": "INVOCAR",
+    "formerly": "INVOCAR",
+    "slot": [
+      162,
+      10,
+      196,
+      17
+    ],
+    "before": [
+      1,
+      0,
+      33,
+      7
+    ],
+    "after": [
+      1,
+      0,
+      33,
+      7
+    ],
+    "margins": [
+      0,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@19f00",
+    "source": "3TURN",
+    "text": "3 TURNO",
+    "formerly": "3 TURNO",
+    "slot": [
+      201,
+      1,
+      237,
+      9
+    ],
+    "before": [
+      4,
+      1,
+      32,
+      8
+    ],
+    "after": [
+      4,
+      1,
+      32,
+      8
+    ],
+    "margins": [
+      1,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@19f00",
+    "source": "INVITE",
+    "text": "INVOCAR",
+    "formerly": "INVOCAR",
+    "slot": [
+      202,
+      10,
+      236,
+      17
+    ],
+    "before": [
+      1,
+      1,
+      33,
+      6
+    ],
+    "after": [
+      1,
+      1,
+      33,
+      6
+    ],
+    "margins": [
+      1,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@19f00",
+    "source": "4TURN",
+    "text": "4 TURNO",
+    "formerly": "4 TURNO",
+    "slot": [
+      121,
+      105,
+      157,
+      113
+    ],
+    "before": [
+      4,
+      1,
+      32,
+      8
+    ],
+    "after": [
+      4,
+      1,
+      32,
+      8
+    ],
+    "margins": [
+      1,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@19f00",
+    "source": "INVITE",
+    "text": "INVOCAR",
+    "formerly": "INVOCAR",
+    "slot": [
+      122,
+      114,
+      156,
+      121
+    ],
+    "before": [
+      1,
+      1,
+      33,
+      6
+    ],
+    "after": [
+      1,
+      1,
+      33,
+      6
+    ],
+    "margins": [
+      1,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@19f00",
+    "source": "5TURN",
+    "text": "5 TURNO",
+    "formerly": "5 TURNO",
+    "slot": [
+      161,
+      105,
+      197,
+      113
+    ],
+    "before": [
+      4,
+      1,
+      32,
+      8
+    ],
+    "after": [
+      4,
+      1,
+      32,
+      8
+    ],
+    "margins": [
+      1,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@19f00",
+    "source": "INVITE",
+    "text": "INVOCAR",
+    "formerly": "INVOCAR",
+    "slot": [
+      162,
+      114,
+      196,
+      121
+    ],
+    "before": [
+      1,
+      1,
+      33,
+      6
+    ],
+    "after": [
+      1,
+      1,
+      33,
+      6
+    ],
+    "margins": [
+      1,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@19f00",
+    "source": "ATTACK",
+    "text": "ATACAR",
+    "formerly": "ATACAR",
+    "slot": [
+      131,
+      74,
+      177,
+      81
+    ],
+    "before": [
+      1,
+      0,
+      45,
+      7
+    ],
+    "after": [
+      1,
+      0,
+      45,
+      7
+    ],
+    "margins": [
+      0,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@19f00",
+    "source": "DEFENSE",
+    "text": "DEFENSA",
+    "formerly": "DEFENSA",
+    "slot": [
+      131,
+      86,
+      185,
+      93
+    ],
+    "before": [
+      0,
+      0,
+      53,
+      7
+    ],
+    "after": [
+      0,
+      0,
+      53,
+      7
+    ],
+    "margins": [
+      0,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@19f00",
+    "source": "うわぁ～",
+    "text": "¡Uaaa!",
+    "formerly": "¡Uaaa!",
+    "slot": [
+      0,
+      98,
+      48,
+      118
+    ],
+    "before": [
+      2,
+      3,
+      45,
+      18
+    ],
+    "after": [
+      2,
+      3,
+      45,
+      18
+    ],
+    "margins": [
+      3,
+      2
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@19f00",
+    "source": "キャッ",
+    "text": "¡Ay!",
+    "formerly": "¡Ay!",
+    "slot": [
+      49,
+      98,
+      94,
+      118
+    ],
+    "before": [
+      9,
+      3,
+      35,
+      18
+    ],
+    "after": [
+      9,
+      3,
+      35,
+      18
+    ],
+    "margins": [
+      3,
+      2
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@19f00",
+    "source": "ばかな",
+    "text": "¡Imposible!",
+    "formerly": "¡Imposible!",
+    "slot": [
+      0,
+      122,
+      48,
+      142
+    ],
+    "before": [
+      0,
+      3,
+      48,
+      18
+    ],
+    "after": [
+      0,
+      3,
+      48,
+      18
+    ],
+    "margins": [
+      3,
+      2
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@19f00",
+    "source": "え～ん",
+    "text": "¡Buaaa!",
+    "formerly": "¡Buaaa!",
+    "slot": [
+      49,
+      122,
+      94,
+      142
+    ],
+    "before": [
+      0,
+      3,
+      45,
+      18
+    ],
+    "after": [
+      0,
+      3,
+      45,
+      18
+    ],
+    "margins": [
+      3,
+      2
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@19f00",
+    "source": "無念･･･",
+    "text": "¡Qué rabia!",
+    "formerly": "¡Qué rabia!",
+    "slot": [
+      0,
+      145,
+      48,
+      167
+    ],
+    "before": [
+      0,
+      4,
+      48,
+      19
+    ],
+    "after": [
+      0,
+      4,
+      48,
+      19
+    ],
+    "margins": [
+      4,
+      3
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@19f00",
+    "source": "キャー！",
+    "text": "¡Aaaah!",
+    "formerly": "¡Aaaah!",
+    "slot": [
+      49,
+      145,
+      96,
+      167
+    ],
+    "before": [
+      0,
+      4,
+      47,
+      19
+    ],
+    "after": [
+      0,
+      4,
+      47,
+      19
+    ],
+    "margins": [
+      4,
+      3
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@19f00",
+    "source": "ぎゃああ",
+    "text": "¡Aaah!",
+    "formerly": "¡Aaah!",
+    "slot": [
+      0,
+      170,
+      48,
+      190
+    ],
+    "before": [
+      2,
+      3,
+      46,
+      18
+    ],
+    "after": [
+      2,
+      3,
+      46,
+      18
+    ],
+    "margins": [
+      3,
+      2
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@19f00",
+    "source": "きゃああ",
+    "text": "¡Aaaah!",
+    "formerly": "¡Aaaah!",
+    "slot": [
+      49,
+      170,
+      96,
+      190
+    ],
+    "before": [
+      0,
+      3,
+      47,
+      18
+    ],
+    "after": [
+      0,
+      3,
+      47,
+      18
+    ],
+    "margins": [
+      3,
+      2
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@19f00",
+    "source": "ぐふっ",
+    "text": "¡Uf!",
+    "formerly": "¡Uf!",
+    "slot": [
+      0,
+      194,
+      48,
+      214
+    ],
+    "before": [
+      12,
+      3,
+      36,
+      18
+    ],
+    "after": [
+      12,
+      3,
+      36,
+      18
+    ],
+    "margins": [
+      3,
+      2
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@19f00",
+    "source": "うそっ",
+    "text": "¡Mentira!",
+    "formerly": "¡No puede!",
+    "slot": [
+      49,
+      194,
+      96,
+      214
+    ],
+    "before": [
+      0,
+      3,
+      47,
+      18
+    ],
+    "after": [
+      0,
+      3,
+      47,
+      18
+    ],
+    "margins": [
+      3,
+      2
+    ],
+    "changed": true
+  },
+  {
+    "asset": "ANM0000@19f00",
+    "source": "つよい",
+    "text": "Fuerte",
+    "formerly": "Fuerte",
+    "slot": [
+      0,
+      218,
+      46,
+      239
+    ],
+    "before": [
+      0,
+      3,
+      46,
+      18
+    ],
+    "after": [
+      0,
+      3,
+      46,
+      18
+    ],
+    "margins": [
+      3,
+      3
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@19f00",
+    "source": "ふつう",
+    "text": "Normal",
+    "formerly": "Normal",
+    "slot": [
+      49,
+      218,
+      94,
+      239
+    ],
+    "before": [
+      0,
+      3,
+      45,
+      18
+    ],
+    "after": [
+      0,
+      3,
+      45,
+      18
+    ],
+    "margins": [
+      3,
+      3
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@19f00",
+    "source": "ザコ",
+    "text": "Débil",
+    "formerly": "Débil",
+    "slot": [
+      96,
+      218,
+      126,
+      239
+    ],
+    "before": [
+      0,
+      3,
+      30,
+      18
+    ],
+    "after": [
+      0,
+      3,
+      30,
+      18
+    ],
+    "margins": [
+      3,
+      3
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@19f00",
+    "source": "お宝",
+    "text": "Tesoro",
+    "formerly": "Tesoro",
+    "slot": [
+      128,
+      218,
+      159,
+      239
+    ],
+    "before": [
+      0,
+      3,
+      31,
+      18
+    ],
+    "after": [
+      0,
+      3,
+      31,
+      18
+    ],
+    "margins": [
+      3,
+      3
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@1ff60",
+    "source": "MOVE",
+    "text": "MOVER",
+    "formerly": "MOVER",
+    "slot": [
+      8,
+      2,
+      58,
+      14
+    ],
+    "before": [
+      1,
+      1,
+      49,
+      11
+    ],
+    "after": [
+      1,
+      1,
+      49,
+      11
+    ],
+    "margins": [
+      1,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@1ff60",
+    "source": "ATTACK",
+    "text": "ATACAR",
+    "formerly": "ATACAR",
+    "slot": [
+      70,
+      2,
+      139,
+      14
+    ],
+    "before": [
+      7,
+      1,
+      62,
+      11
+    ],
+    "after": [
+      7,
+      1,
+      62,
+      11
+    ],
+    "margins": [
+      1,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@1ff60",
+    "source": "CONFINE",
+    "text": "CONFINAR",
+    "formerly": "CONFINAR",
+    "slot": [
+      151,
+      2,
+      225,
+      14
+    ],
+    "before": [
+      1,
+      1,
+      73,
+      11
+    ],
+    "after": [
+      1,
+      1,
+      73,
+      11
+    ],
+    "margins": [
+      1,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@1ff60",
+    "source": "THROW",
+    "text": "LANZAR",
+    "formerly": "LANZAR",
+    "slot": [
+      7,
+      18,
+      68,
+      30
+    ],
+    "before": [
+      1,
+      1,
+      60,
+      11
+    ],
+    "after": [
+      1,
+      1,
+      60,
+      11
+    ],
+    "margins": [
+      1,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@1ff60",
+    "source": "LIFT",
+    "text": "LEVANTAR",
+    "formerly": "ALZAR",
+    "slot": [
+      78,
+      18,
+      122,
+      30
+    ],
+    "before": [
+      1,
+      1,
+      43,
+      11
+    ],
+    "after": [
+      1,
+      1,
+      43,
+      11
+    ],
+    "margins": [
+      1,
+      1
+    ],
+    "changed": true
+  },
+  {
+    "asset": "ANM0000@1ff60",
+    "source": "MAGIC",
+    "text": "MAGIA",
+    "formerly": "MAGIA",
+    "slot": [
+      136,
+      18,
+      195,
+      30
+    ],
+    "before": [
+      7,
+      1,
+      52,
+      11
+    ],
+    "after": [
+      7,
+      1,
+      52,
+      11
+    ],
+    "margins": [
+      1,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@1ff60",
+    "source": "IN",
+    "text": "ENTRAR",
+    "formerly": "ENTRA",
+    "slot": [
+      207,
+      18,
+      241,
+      30
+    ],
+    "before": [
+      1,
+      1,
+      33,
+      11
+    ],
+    "after": [
+      1,
+      1,
+      33,
+      11
+    ],
+    "margins": [
+      1,
+      1
+    ],
+    "changed": true
+  },
+  {
+    "asset": "ANM0000@1ff60",
+    "source": "STEAL",
+    "text": "ROBAR",
+    "formerly": "ROBAR",
+    "slot": [
+      0,
+      33,
+      55,
+      47
+    ],
+    "before": [
+      3,
+      2,
+      52,
+      12
+    ],
+    "after": [
+      3,
+      2,
+      52,
+      12
+    ],
+    "margins": [
+      2,
+      2
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@1ff60",
+    "source": "GET IN!",
+    "text": "¡DENTRO!",
+    "formerly": "¡DENTRO!",
+    "slot": [
+      59,
+      33,
+      125,
+      47
+    ],
+    "before": [
+      6,
+      2,
+      60,
+      12
+    ],
+    "after": [
+      6,
+      2,
+      60,
+      12
+    ],
+    "margins": [
+      2,
+      2
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@1ff60",
+    "source": "CHECK",
+    "text": "REVISAR",
+    "formerly": "VER",
+    "slot": [
+      130,
+      33,
+      164,
+      42
+    ],
+    "before": [
+      7,
+      2,
+      27,
+      8
+    ],
+    "after": [
+      1,
+      1,
+      33,
+      8
+    ],
+    "margins": [
+      1,
+      1
+    ],
+    "changed": true
+  },
+  {
+    "asset": "ANM0000@1ff60",
+    "source": "TURN",
+    "text": "TURNO",
+    "formerly": "TURNO",
+    "slot": [
+      171,
+      34,
+      207,
+      45
+    ],
+    "before": [
+      1,
+      2,
+      35,
+      10
+    ],
+    "after": [
+      1,
+      2,
+      35,
+      10
+    ],
+    "margins": [
+      2,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@1ff60",
+    "source": "MISS!",
+    "text": "¡FALLO!",
+    "formerly": "¡FALLO!",
+    "slot": [
+      0,
+      49,
+      57,
+      62
+    ],
+    "before": [
+      6,
+      2,
+      51,
+      11
+    ],
+    "after": [
+      6,
+      2,
+      51,
+      11
+    ],
+    "margins": [
+      2,
+      2
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@1ff60",
+    "source": "KEY",
+    "text": "LLAVE",
+    "formerly": "LLAVE",
+    "slot": [
+      3,
+      73,
+      45,
+      85
+    ],
+    "before": [
+      1,
+      1,
+      41,
+      11
+    ],
+    "after": [
+      1,
+      1,
+      41,
+      11
+    ],
+    "margins": [
+      1,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@1ff60",
+    "source": "BOSS",
+    "text": "JEFE",
+    "formerly": "JEFE",
+    "slot": [
+      51,
+      73,
+      93,
+      85
+    ],
+    "before": [
+      4,
+      1,
+      38,
+      11
+    ],
+    "after": [
+      4,
+      1,
+      38,
+      11
+    ],
+    "margins": [
+      1,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@1ff60",
+    "source": "INVITE",
+    "text": "INVOCAR",
+    "formerly": "INVOCAR",
+    "slot": [
+      147,
+      77,
+      189,
+      85
+    ],
+    "before": [
+      4,
+      2,
+      38,
+      7
+    ],
+    "after": [
+      4,
+      2,
+      38,
+      7
+    ],
+    "margins": [
+      2,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@1ff60",
+    "source": "CHECK!",
+    "text": "¡REVISAR!",
+    "formerly": "¡REVISAR!",
+    "slot": [
+      0,
+      89,
+      70,
+      103
+    ],
+    "before": [
+      6,
+      2,
+      64,
+      12
+    ],
+    "after": [
+      6,
+      2,
+      64,
+      12
+    ],
+    "margins": [
+      2,
+      2
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@1ff60",
+    "source": "INVITE",
+    "text": "INVOCAR",
+    "formerly": "INVOCAR",
+    "slot": [
+      7,
+      114,
+      65,
+      126
+    ],
+    "before": [
+      1,
+      1,
+      57,
+      11
+    ],
+    "after": [
+      1,
+      1,
+      57,
+      11
+    ],
+    "margins": [
+      1,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "ANM0000@2e800",
+    "source": "INVITE",
+    "text": "INVOCAR",
+    "formerly": "INVOCAR",
+    "slot": [
+      8,
+      10,
+      248,
+      110
+    ],
+    "before": [
+      0,
+      19,
+      240,
+      82
+    ],
+    "after": [
+      0,
+      19,
+      240,
+      82
+    ],
+    "margins": [
+      19,
+      18
+    ],
+    "changed": false
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "TEC",
+    "text": "TEC",
+    "formerly": "TÉC",
+    "slot": [
+      112,
+      70,
+      140,
+      79
+    ],
+    "before": [
+      2,
+      1,
+      27,
+      8
+    ],
+    "after": [
+      3,
+      2,
+      26,
+      7
+    ],
+    "margins": [
+      2,
+      2
+    ],
+    "changed": true
+  },
+  {
+    "asset": "SYS1",
+    "source": "Tec",
+    "text": "Tec",
+    "formerly": "Téc",
+    "slot": [
+      48,
+      170,
+      88,
+      179
+    ],
+    "before": [
+      0,
+      0,
+      29,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      29,
+      9
+    ],
+    "margins": [
+      0,
+      0
+    ],
+    "changed": true
+  },
+  {
+    "asset": "SYS1",
+    "source": "TEC up!",
+    "text": "TEC +",
+    "formerly": "TÉC +",
+    "slot": [
+      140,
+      190,
+      224,
+      199
+    ],
+    "before": [
+      0,
+      0,
+      56,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      46,
+      9
+    ],
+    "margins": [
+      0,
+      0
+    ],
+    "changed": true
+  },
+  {
+    "asset": "SYS1",
+    "source": "TEC up!",
+    "text": "TEC +",
+    "formerly": "TÉC +",
+    "slot": [
+      140,
+      220,
+      224,
+      229
+    ],
+    "before": [
+      0,
+      0,
+      54,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      44,
+      9
+    ],
+    "margins": [
+      0,
+      0
+    ],
+    "changed": true
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "Tec",
+    "text": "Tec",
+    "formerly": "Téc",
+    "slot": [
+      48,
+      170,
+      88,
+      179
+    ],
+    "before": [
+      0,
+      0,
+      29,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      29,
+      9
+    ],
+    "margins": [
+      0,
+      0
+    ],
+    "changed": true
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "TEC up!",
+    "text": "TEC +",
+    "formerly": "TÉC +",
+    "slot": [
+      140,
+      190,
+      224,
+      199
+    ],
+    "before": [
+      0,
+      0,
+      56,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      46,
+      9
+    ],
+    "margins": [
+      0,
+      0
+    ],
+    "changed": true
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "TEC up!",
+    "text": "TEC +",
+    "formerly": "TÉC +",
+    "slot": [
+      140,
+      220,
+      224,
+      229
+    ],
+    "before": [
+      0,
+      0,
+      54,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      44,
+      9
+    ],
+    "margins": [
+      0,
+      0
+    ],
+    "changed": true
+  },
+  {
+    "asset": "ICON",
+    "source": "TEC",
+    "text": "TEC",
+    "formerly": "TÉC",
+    "slot": [
+      241,
+      196,
+      255,
+      204
+    ],
+    "before": [
+      0,
+      0,
+      14,
+      8
+    ],
+    "after": [
+      0,
+      0,
+      14,
+      8
+    ],
+    "margins": [
+      0,
+      0
+    ],
+    "changed": true
+  },
+  {
+    "asset": "MES_MJ",
+    "source": "INICIO DE FASE",
+    "text": "INICIO DE FASE",
+    "formerly": "INICIO DE FASE",
+    "slot": [
+      0,
+      0,
+      256,
+      42
+    ],
+    "before": [
+      20,
+      3,
+      236,
+      39
+    ],
+    "after": [
+      20,
+      3,
+      236,
+      39
+    ],
+    "margins": [
+      3,
+      3
+    ],
+    "changed": false
+  },
+  {
+    "asset": "MES_MJ",
+    "source": "FASE SUPERADA",
+    "text": "FASE SUPERADA",
+    "formerly": "FASE SUPERADA",
+    "slot": [
+      0,
+      42,
+      256,
+      84
+    ],
+    "before": [
+      14,
+      3,
+      241,
+      39
+    ],
+    "after": [
+      14,
+      3,
+      241,
+      39
+    ],
+    "margins": [
+      3,
+      3
+    ],
+    "changed": false
+  },
+  {
+    "asset": "MES_MJ",
+    "source": "FIN DE PARTIDA",
+    "text": "FIN DE PARTIDA",
+    "formerly": "FIN DE PARTIDA",
+    "slot": [
+      0,
+      84,
+      228,
+      126
+    ],
+    "before": [
+      2,
+      3,
+      226,
+      39
+    ],
+    "after": [
+      2,
+      3,
+      226,
+      39
+    ],
+    "margins": [
+      3,
+      3
+    ],
+    "changed": false
+  },
+  {
+    "asset": "MES_MJ",
+    "source": "TURNO ALIADO",
+    "text": "TURNO ALIADO",
+    "formerly": "TURNO ALIADO",
+    "slot": [
+      0,
+      126,
+      256,
+      168
+    ],
+    "before": [
+      18,
+      3,
+      238,
+      39
+    ],
+    "after": [
+      18,
+      3,
+      238,
+      39
+    ],
+    "margins": [
+      3,
+      3
+    ],
+    "changed": false
+  },
+  {
+    "asset": "MES_MJ",
+    "source": "TURNO ENEMIGO",
+    "text": "TURNO ENEMIGO",
+    "formerly": "TURNO ENEMIGO",
+    "slot": [
+      0,
+      168,
+      256,
+      210
+    ],
+    "before": [
+      5,
+      3,
+      251,
+      39
+    ],
+    "after": [
+      5,
+      3,
+      251,
+      39
+    ],
+    "margins": [
+      3,
+      3
+    ],
+    "changed": false
+  },
+  {
+    "asset": "MES_MJ",
+    "source": "¡LUCHA!",
+    "text": "¡LUCHA!",
+    "formerly": "¡LUCHA!",
+    "slot": [
+      0,
+      210,
+      130,
+      252
+    ],
+    "before": [
+      6,
+      0,
+      124,
+      42
+    ],
+    "after": [
+      6,
+      0,
+      124,
+      42
+    ],
+    "margins": [
+      0,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "LV",
+    "text": "NV",
+    "formerly": "NV",
+    "slot": [
+      0,
+      10,
+      34,
+      19
+    ],
+    "before": [
+      1,
+      1,
+      15,
+      8
+    ],
+    "after": [
+      1,
+      1,
+      15,
+      8
+    ],
+    "margins": [
+      1,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "HP",
+    "text": "PV",
+    "formerly": "PV",
+    "slot": [
+      0,
+      20,
+      34,
+      29
+    ],
+    "before": [
+      1,
+      1,
+      14,
+      8
+    ],
+    "after": [
+      1,
+      1,
+      14,
+      8
+    ],
+    "margins": [
+      1,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "SP",
+    "text": "PE",
+    "formerly": "PE",
+    "slot": [
+      0,
+      30,
+      34,
+      39
+    ],
+    "before": [
+      1,
+      1,
+      14,
+      8
+    ],
+    "after": [
+      1,
+      1,
+      14,
+      8
+    ],
+    "margins": [
+      1,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "ATK",
+    "text": "ATQ",
+    "formerly": "ATQ",
+    "slot": [
+      0,
+      40,
+      34,
+      49
+    ],
+    "before": [
+      1,
+      1,
+      24,
+      8
+    ],
+    "after": [
+      1,
+      1,
+      24,
+      8
+    ],
+    "margins": [
+      1,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "HIT",
+    "text": "PRE",
+    "formerly": "PRE",
+    "slot": [
+      0,
+      60,
+      34,
+      69
+    ],
+    "before": [
+      1,
+      1,
+      20,
+      8
+    ],
+    "after": [
+      1,
+      1,
+      20,
+      8
+    ],
+    "margins": [
+      1,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "NEXT",
+    "text": "SIG.",
+    "formerly": "SIG.",
+    "slot": [
+      0,
+      80,
+      34,
+      89
+    ],
+    "before": [
+      1,
+      1,
+      32,
+      8
+    ],
+    "after": [
+      1,
+      1,
+      32,
+      8
+    ],
+    "margins": [
+      1,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "Mv",
+    "text": "Mov",
+    "formerly": "Mov",
+    "slot": [
+      34,
+      10,
+      88,
+      19
+    ],
+    "before": [
+      2,
+      1,
+      17,
+      8
+    ],
+    "after": [
+      2,
+      1,
+      17,
+      8
+    ],
+    "margins": [
+      1,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "Jm",
+    "text": "Sal",
+    "formerly": "Sal",
+    "slot": [
+      34,
+      20,
+      88,
+      29
+    ],
+    "before": [
+      2,
+      1,
+      17,
+      8
+    ],
+    "after": [
+      2,
+      1,
+      17,
+      8
+    ],
+    "margins": [
+      1,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "SPD",
+    "text": "VEL",
+    "formerly": "VEL",
+    "slot": [
+      34,
+      50,
+      88,
+      59
+    ],
+    "before": [
+      2,
+      1,
+      23,
+      8
+    ],
+    "after": [
+      2,
+      1,
+      23,
+      8
+    ],
+    "margins": [
+      1,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "TURN ORDER",
+    "text": "ORDEN TURNO",
+    "formerly": "ORDEN TURNO",
+    "slot": [
+      34,
+      70,
+      112,
+      79
+    ],
+    "before": [
+      2,
+      1,
+      73,
+      8
+    ],
+    "after": [
+      2,
+      1,
+      73,
+      8
+    ],
+    "margins": [
+      1,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "SPEED LIST",
+    "text": "ORDEN VEL.",
+    "formerly": "ORDEN VEL.",
+    "slot": [
+      34,
+      80,
+      112,
+      89
+    ],
+    "before": [
+      2,
+      1,
+      66,
+      8
+    ],
+    "after": [
+      2,
+      1,
+      66,
+      8
+    ],
+    "margins": [
+      1,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "Pow",
+    "text": "Pot",
+    "formerly": "Pot",
+    "slot": [
+      88,
+      10,
+      124,
+      19
+    ],
+    "before": [
+      1,
+      1,
+      23,
+      8
+    ],
+    "after": [
+      1,
+      1,
+      23,
+      8
+    ],
+    "margins": [
+      1,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "Len",
+    "text": "Alc",
+    "formerly": "Alc",
+    "slot": [
+      88,
+      20,
+      124,
+      29
+    ],
+    "before": [
+      1,
+      1,
+      23,
+      8
+    ],
+    "after": [
+      1,
+      1,
+      23,
+      8
+    ],
+    "margins": [
+      1,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "Siz",
+    "text": "Tam",
+    "formerly": "Tam",
+    "slot": [
+      88,
+      30,
+      124,
+      39
+    ],
+    "before": [
+      1,
+      1,
+      18,
+      8
+    ],
+    "after": [
+      1,
+      1,
+      18,
+      8
+    ],
+    "margins": [
+      1,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "Point",
+    "text": "Ptos.",
+    "formerly": "Ptos.",
+    "slot": [
+      88,
+      40,
+      124,
+      49
+    ],
+    "before": [
+      1,
+      1,
+      33,
+      8
+    ],
+    "after": [
+      1,
+      1,
+      33,
+      8
+    ],
+    "margins": [
+      1,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "turn",
+    "text": "turno",
+    "formerly": "turno",
+    "slot": [
+      88,
+      60,
+      124,
+      69
+    ],
+    "before": [
+      1,
+      2,
+      30,
+      8
+    ],
+    "after": [
+      1,
+      2,
+      30,
+      8
+    ],
+    "margins": [
+      2,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "STEAL",
+    "text": "ROBAR",
+    "formerly": "ROBAR",
+    "slot": [
+      158,
+      10,
+      220,
+      19
+    ],
+    "before": [
+      2,
+      1,
+      41,
+      8
+    ],
+    "after": [
+      2,
+      1,
+      41,
+      8
+    ],
+    "margins": [
+      1,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "REMOVE",
+    "text": "QUITAR",
+    "formerly": "QUITAR",
+    "slot": [
+      124,
+      30,
+      178,
+      39
+    ],
+    "before": [
+      1,
+      1,
+      49,
+      8
+    ],
+    "after": [
+      1,
+      1,
+      49,
+      8
+    ],
+    "margins": [
+      1,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "MOVE",
+    "text": "MOVER",
+    "formerly": "MOVER",
+    "slot": [
+      178,
+      30,
+      214,
+      39
+    ],
+    "before": [
+      3,
+      1,
+      32,
+      8
+    ],
+    "after": [
+      3,
+      1,
+      32,
+      8
+    ],
+    "margins": [
+      1,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "STEAL",
+    "text": "ROBAR",
+    "formerly": "ROBAR",
+    "slot": [
+      214,
+      30,
+      256,
+      39
+    ],
+    "before": [
+      3,
+      1,
+      38,
+      8
+    ],
+    "after": [
+      3,
+      1,
+      38,
+      8
+    ],
+    "margins": [
+      1,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "MANA",
+    "text": "MANÁ",
+    "formerly": "MANÁ",
+    "slot": [
+      124,
+      40,
+      176,
+      49
+    ],
+    "before": [
+      1,
+      1,
+      32,
+      8
+    ],
+    "after": [
+      1,
+      1,
+      32,
+      8
+    ],
+    "margins": [
+      1,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "JUMP",
+    "text": "SALTAR",
+    "formerly": "SALTAR",
+    "slot": [
+      178,
+      40,
+      214,
+      49
+    ],
+    "before": [
+      3,
+      1,
+      32,
+      8
+    ],
+    "after": [
+      3,
+      1,
+      32,
+      8
+    ],
+    "margins": [
+      1,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "GUARD",
+    "text": "DEF.",
+    "formerly": "DEF.",
+    "slot": [
+      214,
+      40,
+      256,
+      49
+    ],
+    "before": [
+      3,
+      1,
+      38,
+      8
+    ],
+    "after": [
+      3,
+      1,
+      38,
+      8
+    ],
+    "margins": [
+      1,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "OVER",
+    "text": "EXCESO",
+    "formerly": "EXCESO",
+    "slot": [
+      124,
+      50,
+      166,
+      59
+    ],
+    "before": [
+      1,
+      1,
+      41,
+      8
+    ],
+    "after": [
+      1,
+      1,
+      41,
+      8
+    ],
+    "margins": [
+      1,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "DAMAGE",
+    "text": "DAÑO",
+    "formerly": "DAÑO",
+    "slot": [
+      166,
+      50,
+      256,
+      59
+    ],
+    "before": [
+      1,
+      1,
+      30,
+      8
+    ],
+    "after": [
+      1,
+      1,
+      30,
+      8
+    ],
+    "margins": [
+      1,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "THROW",
+    "text": "LANZAR",
+    "formerly": "LANZAR",
+    "slot": [
+      140,
+      70,
+      178,
+      79
+    ],
+    "before": [
+      1,
+      1,
+      36,
+      8
+    ],
+    "after": [
+      1,
+      1,
+      36,
+      8
+    ],
+    "margins": [
+      1,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "EQUIP",
+    "text": "EQUIPO",
+    "formerly": "EQUIPO",
+    "slot": [
+      178,
+      70,
+      216,
+      79
+    ],
+    "before": [
+      3,
+      1,
+      36,
+      8
+    ],
+    "after": [
+      3,
+      1,
+      36,
+      8
+    ],
+    "margins": [
+      1,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "BONUS",
+    "text": "BONO",
+    "formerly": "BONO",
+    "slot": [
+      216,
+      70,
+      256,
+      79
+    ],
+    "before": [
+      3,
+      1,
+      35,
+      8
+    ],
+    "after": [
+      3,
+      1,
+      35,
+      8
+    ],
+    "margins": [
+      1,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "CONFINE",
+    "text": "CONFINAR",
+    "formerly": "INVOCAR",
+    "slot": [
+      112,
+      80,
+      164,
+      89
+    ],
+    "before": [
+      2,
+      1,
+      49,
+      8
+    ],
+    "after": [
+      2,
+      1,
+      49,
+      8
+    ],
+    "margins": [
+      1,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "ENTRY",
+    "text": "ENTRADA",
+    "formerly": "ENTRADA",
+    "slot": [
+      164,
+      80,
+      216,
+      89
+    ],
+    "before": [
+      2,
+      1,
+      37,
+      8
+    ],
+    "after": [
+      2,
+      1,
+      37,
+      8
+    ],
+    "margins": [
+      1,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "PROTECTION",
+    "text": "PROTECC.",
+    "formerly": "PROTECC.",
+    "slot": [
+      112,
+      90,
+      186,
+      99
+    ],
+    "before": [
+      2,
+      1,
+      66,
+      8
+    ],
+    "after": [
+      2,
+      1,
+      66,
+      8
+    ],
+    "margins": [
+      1,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "SKILL",
+    "text": "TÉCN.",
+    "formerly": "TÉCN.",
+    "slot": [
+      186,
+      90,
+      224,
+      99
+    ],
+    "before": [
+      3,
+      1,
+      34,
+      8
+    ],
+    "after": [
+      3,
+      1,
+      34,
+      8
+    ],
+    "margins": [
+      1,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "FIRE",
+    "text": "FUEGO",
+    "formerly": "FUEGO",
+    "slot": [
+      112,
+      100,
+      143,
+      109
+    ],
+    "before": [
+      2,
+      1,
+      27,
+      8
+    ],
+    "after": [
+      2,
+      1,
+      27,
+      8
+    ],
+    "margins": [
+      1,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "WIND",
+    "text": "VIENTO",
+    "formerly": "VIENTO",
+    "slot": [
+      143,
+      100,
+      174,
+      109
+    ],
+    "before": [
+      1,
+      1,
+      28,
+      8
+    ],
+    "after": [
+      1,
+      1,
+      28,
+      8
+    ],
+    "margins": [
+      1,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "ICE",
+    "text": "HIELO",
+    "formerly": "HIELO",
+    "slot": [
+      174,
+      100,
+      209,
+      109
+    ],
+    "before": [
+      1,
+      1,
+      19,
+      8
+    ],
+    "after": [
+      1,
+      1,
+      19,
+      8
+    ],
+    "margins": [
+      1,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "BEFORE",
+    "text": "ANTES",
+    "formerly": "ANTES",
+    "slot": [
+      112,
+      110,
+      160,
+      119
+    ],
+    "before": [
+      2,
+      1,
+      42,
+      8
+    ],
+    "after": [
+      2,
+      1,
+      42,
+      8
+    ],
+    "margins": [
+      1,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "NUMBER_2",
+    "source": "AFTER",
+    "text": "DESPUÉS",
+    "formerly": "DESPUÉS",
+    "slot": [
+      160,
+      110,
+      210,
+      119
+    ],
+    "before": [
+      1,
+      1,
+      37,
+      8
+    ],
+    "after": [
+      1,
+      1,
+      37,
+      8
+    ],
+    "margins": [
+      1,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS1",
+    "source": "Lv",
+    "text": "Nv",
+    "formerly": "Nv",
+    "slot": [
+      0,
+      130,
+      48,
+      139
+    ],
+    "before": [
+      0,
+      0,
+      22,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      22,
+      9
+    ],
+    "margins": [
+      0,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS1",
+    "source": "HP",
+    "text": "PV",
+    "formerly": "PV",
+    "slot": [
+      0,
+      140,
+      48,
+      149
+    ],
+    "before": [
+      0,
+      0,
+      24,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      24,
+      9
+    ],
+    "margins": [
+      0,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS1",
+    "source": "SP",
+    "text": "PE",
+    "formerly": "PE",
+    "slot": [
+      0,
+      150,
+      48,
+      159
+    ],
+    "before": [
+      0,
+      0,
+      24,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      24,
+      9
+    ],
+    "margins": [
+      0,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS1",
+    "source": "ATK",
+    "text": "ATQ",
+    "formerly": "ATQ",
+    "slot": [
+      0,
+      160,
+      48,
+      169
+    ],
+    "before": [
+      0,
+      0,
+      30,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      30,
+      9
+    ],
+    "margins": [
+      0,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS1",
+    "source": "HIT",
+    "text": "PRE",
+    "formerly": "PRE",
+    "slot": [
+      0,
+      180,
+      48,
+      189
+    ],
+    "before": [
+      0,
+      1,
+      27,
+      9
+    ],
+    "after": [
+      0,
+      1,
+      27,
+      9
+    ],
+    "margins": [
+      1,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS1",
+    "source": "NEXT",
+    "text": "SIG.",
+    "formerly": "SIG.",
+    "slot": [
+      0,
+      200,
+      48,
+      209
+    ],
+    "before": [
+      0,
+      0,
+      41,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      41,
+      9
+    ],
+    "margins": [
+      0,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS1",
+    "source": "Mv",
+    "text": "Mov",
+    "formerly": "Mov",
+    "slot": [
+      48,
+      130,
+      88,
+      139
+    ],
+    "before": [
+      0,
+      0,
+      26,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      26,
+      9
+    ],
+    "margins": [
+      0,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS1",
+    "source": "Jm",
+    "text": "Sal",
+    "formerly": "Sal",
+    "slot": [
+      48,
+      140,
+      88,
+      149
+    ],
+    "before": [
+      0,
+      0,
+      21,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      21,
+      9
+    ],
+    "margins": [
+      0,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS1",
+    "source": "ENTRY",
+    "text": "ENTRADA",
+    "formerly": "ENTRADA",
+    "slot": [
+      48,
+      190,
+      140,
+      199
+    ],
+    "before": [
+      0,
+      1,
+      54,
+      9
+    ],
+    "after": [
+      0,
+      1,
+      54,
+      9
+    ],
+    "margins": [
+      1,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS1",
+    "source": "SPEED LIST",
+    "text": "ORDEN VEL.",
+    "formerly": "ORDEN VEL.",
+    "slot": [
+      48,
+      200,
+      140,
+      209
+    ],
+    "before": [
+      0,
+      0,
+      88,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      88,
+      9
+    ],
+    "margins": [
+      0,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS1",
+    "source": "STEAL",
+    "text": "ROBAR",
+    "formerly": "ROBAR",
+    "slot": [
+      48,
+      214,
+      140,
+      227
+    ],
+    "before": [
+      0,
+      2,
+      51,
+      11
+    ],
+    "after": [
+      0,
+      2,
+      51,
+      11
+    ],
+    "margins": [
+      2,
+      2
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS1",
+    "source": "Pow",
+    "text": "Pot",
+    "formerly": "Pot",
+    "slot": [
+      88,
+      130,
+      140,
+      139
+    ],
+    "before": [
+      0,
+      0,
+      37,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      37,
+      9
+    ],
+    "margins": [
+      0,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS1",
+    "source": "Len",
+    "text": "Alc",
+    "formerly": "Alc",
+    "slot": [
+      88,
+      140,
+      140,
+      149
+    ],
+    "before": [
+      0,
+      0,
+      35,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      35,
+      9
+    ],
+    "margins": [
+      0,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS1",
+    "source": "Siz",
+    "text": "Tam",
+    "formerly": "Tam",
+    "slot": [
+      88,
+      150,
+      140,
+      159
+    ],
+    "before": [
+      0,
+      0,
+      25,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      25,
+      9
+    ],
+    "margins": [
+      0,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS1",
+    "source": "Point",
+    "text": "Ptos.",
+    "formerly": "Ptos.",
+    "slot": [
+      88,
+      160,
+      140,
+      169
+    ],
+    "before": [
+      0,
+      0,
+      43,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      43,
+      9
+    ],
+    "margins": [
+      0,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS1",
+    "source": "turn",
+    "text": "turno",
+    "formerly": "turno",
+    "slot": [
+      88,
+      180,
+      140,
+      189
+    ],
+    "before": [
+      0,
+      1,
+      37,
+      9
+    ],
+    "after": [
+      0,
+      1,
+      37,
+      9
+    ],
+    "margins": [
+      1,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS1",
+    "source": "Lv up!",
+    "text": "Nv +",
+    "formerly": "Nv +",
+    "slot": [
+      140,
+      130,
+      224,
+      139
+    ],
+    "before": [
+      0,
+      0,
+      47,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      47,
+      9
+    ],
+    "margins": [
+      0,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS1",
+    "source": "HP up!",
+    "text": "PV +",
+    "formerly": "PV +",
+    "slot": [
+      140,
+      140,
+      224,
+      149
+    ],
+    "before": [
+      0,
+      0,
+      47,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      47,
+      9
+    ],
+    "margins": [
+      0,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS1",
+    "source": "SP up!",
+    "text": "PE +",
+    "formerly": "PE +",
+    "slot": [
+      140,
+      150,
+      224,
+      159
+    ],
+    "before": [
+      0,
+      0,
+      47,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      47,
+      9
+    ],
+    "margins": [
+      0,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS1",
+    "source": "ATK up!",
+    "text": "ATQ +",
+    "formerly": "ATQ +",
+    "slot": [
+      140,
+      160,
+      224,
+      169
+    ],
+    "before": [
+      0,
+      0,
+      55,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      55,
+      9
+    ],
+    "margins": [
+      0,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS1",
+    "source": "DEF up!",
+    "text": "DEF +",
+    "formerly": "DEF +",
+    "slot": [
+      140,
+      170,
+      224,
+      179
+    ],
+    "before": [
+      0,
+      0,
+      55,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      55,
+      9
+    ],
+    "margins": [
+      0,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS1",
+    "source": "INT up!",
+    "text": "INT +",
+    "formerly": "INT +",
+    "slot": [
+      140,
+      180,
+      224,
+      189
+    ],
+    "before": [
+      0,
+      0,
+      55,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      55,
+      9
+    ],
+    "margins": [
+      0,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS1",
+    "source": "HIT up!",
+    "text": "PRE +",
+    "formerly": "PRE +",
+    "slot": [
+      140,
+      200,
+      224,
+      209
+    ],
+    "before": [
+      0,
+      1,
+      52,
+      9
+    ],
+    "after": [
+      0,
+      1,
+      52,
+      9
+    ],
+    "margins": [
+      1,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS1",
+    "source": "RES up!",
+    "text": "RES +",
+    "formerly": "RES +",
+    "slot": [
+      140,
+      210,
+      224,
+      219
+    ],
+    "before": [
+      0,
+      0,
+      54,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      54,
+      9
+    ],
+    "margins": [
+      0,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS1",
+    "source": "Now Loading",
+    "text": "Cargando...",
+    "formerly": "Cargando...",
+    "slot": [
+      0,
+      238,
+      148,
+      256
+    ],
+    "before": [
+      0,
+      1,
+      138,
+      17
+    ],
+    "after": [
+      0,
+      1,
+      138,
+      17
+    ],
+    "margins": [
+      1,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS1",
+    "source": "Level",
+    "text": "Nivel",
+    "formerly": "Nivel",
+    "slot": [
+      0,
+      43,
+      62,
+      52
+    ],
+    "before": [
+      0,
+      1,
+      56,
+      9
+    ],
+    "after": [
+      0,
+      1,
+      56,
+      9
+    ],
+    "margins": [
+      1,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS1",
+    "source": "ATK",
+    "text": "ATQ",
+    "formerly": "ATQ",
+    "slot": [
+      63,
+      43,
+      111,
+      52
+    ],
+    "before": [
+      0,
+      1,
+      43,
+      8
+    ],
+    "after": [
+      0,
+      1,
+      43,
+      8
+    ],
+    "margins": [
+      1,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS1",
+    "source": "UP!",
+    "text": "¡SUBE!",
+    "formerly": "¡SUBE!",
+    "slot": [
+      0,
+      53,
+      48,
+      63
+    ],
+    "before": [
+      11,
+      2,
+      37,
+      9
+    ],
+    "after": [
+      11,
+      2,
+      37,
+      9
+    ],
+    "margins": [
+      2,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS1",
+    "source": "DOWN!",
+    "text": "¡BAJA!",
+    "formerly": "¡BAJA!",
+    "slot": [
+      48,
+      53,
+      124,
+      63
+    ],
+    "before": [
+      26,
+      1,
+      50,
+      9
+    ],
+    "after": [
+      26,
+      1,
+      50,
+      9
+    ],
+    "margins": [
+      1,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS1",
+    "source": "Level UP",
+    "text": "Nivel +",
+    "formerly": "Nivel +",
+    "slot": [
+      80,
+      66,
+      238,
+      94
+    ],
+    "before": [
+      2,
+      0,
+      157,
+      28
+    ],
+    "after": [
+      2,
+      0,
+      157,
+      28
+    ],
+    "margins": [
+      0,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS1",
+    "source": "Guard Skill",
+    "text": "Téc. defensa",
+    "formerly": "Téc. defensa",
+    "slot": [
+      128,
+      96,
+      210,
+      112
+    ],
+    "before": [
+      1,
+      4,
+      78,
+      13
+    ],
+    "after": [
+      1,
+      4,
+      78,
+      13
+    ],
+    "margins": [
+      4,
+      3
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS1",
+    "source": "Turn Order",
+    "text": "Orden turnos",
+    "formerly": "Orden turnos",
+    "slot": [
+      128,
+      112,
+      242,
+      127
+    ],
+    "before": [
+      1,
+      3,
+      109,
+      13
+    ],
+    "after": [
+      1,
+      3,
+      109,
+      13
+    ],
+    "margins": [
+      3,
+      2
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS1",
+    "source": "Miss",
+    "text": "Fallo",
+    "formerly": "Fallo",
+    "slot": [
+      134,
+      16,
+      208,
+      30
+    ],
+    "before": [
+      1,
+      1,
+      52,
+      13
+    ],
+    "after": [
+      1,
+      1,
+      52,
+      13
+    ],
+    "margins": [
+      1,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS3",
+    "source": "TOTAL DAMAGE",
+    "text": "DAÑO TOTAL",
+    "formerly": "DAÑO TOTAL",
+    "slot": [
+      0,
+      18,
+      102,
+      30
+    ],
+    "before": [
+      2,
+      1,
+      100,
+      12
+    ],
+    "after": [
+      2,
+      1,
+      100,
+      12
+    ],
+    "margins": [
+      1,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS3",
+    "source": "MOVE",
+    "text": "MOVER",
+    "formerly": "MOVER",
+    "slot": [
+      104,
+      18,
+      146,
+      30
+    ],
+    "before": [
+      1,
+      1,
+      41,
+      12
+    ],
+    "after": [
+      1,
+      1,
+      41,
+      12
+    ],
+    "margins": [
+      1,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS3",
+    "source": "SPECIAL HIT!",
+    "text": "¡GOLPE ESP.!",
+    "formerly": "¡GOLPE ESP.!",
+    "slot": [
+      0,
+      33,
+      86,
+      46
+    ],
+    "before": [
+      2,
+      1,
+      83,
+      13
+    ],
+    "after": [
+      2,
+      1,
+      83,
+      13
+    ],
+    "margins": [
+      1,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS4",
+    "source": "SCORE",
+    "text": "PUNTOS",
+    "formerly": "PUNTOS",
+    "slot": [
+      136,
+      48,
+      200,
+      80
+    ],
+    "before": [
+      1,
+      2,
+      63,
+      30
+    ],
+    "after": [
+      1,
+      2,
+      63,
+      30
+    ],
+    "margins": [
+      2,
+      2
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS4",
+    "source": "POP.",
+    "text": "POB.",
+    "formerly": "POB.",
+    "slot": [
+      0,
+      82,
+      46,
+      112
+    ],
+    "before": [
+      2,
+      1,
+      46,
+      29
+    ],
+    "after": [
+      2,
+      1,
+      46,
+      29
+    ],
+    "margins": [
+      1,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS5",
+    "source": "ゼタ",
+    "text": "Zetta",
+    "formerly": "Zetta",
+    "slot": [
+      0,
+      0,
+      256,
+      24
+    ],
+    "before": [
+      17,
+      5,
+      69,
+      19
+    ],
+    "after": [
+      17,
+      5,
+      69,
+      19
+    ],
+    "margins": [
+      5,
+      5
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS5",
+    "source": "ロザリンド",
+    "text": "Rozalin",
+    "formerly": "Rozalin",
+    "slot": [
+      0,
+      24,
+      256,
+      48
+    ],
+    "before": [
+      17,
+      5,
+      115,
+      20
+    ],
+    "after": [
+      17,
+      5,
+      115,
+      20
+    ],
+    "margins": [
+      5,
+      4
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS5",
+    "source": "エリス",
+    "text": "Eris",
+    "formerly": "Eris",
+    "slot": [
+      0,
+      48,
+      256,
+      72
+    ],
+    "before": [
+      17,
+      5,
+      70,
+      20
+    ],
+    "after": [
+      17,
+      5,
+      70,
+      20
+    ],
+    "margins": [
+      5,
+      4
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS5",
+    "source": "アレクサンダー",
+    "text": "Alexander",
+    "formerly": "Alexander",
+    "slot": [
+      0,
+      72,
+      256,
+      96
+    ],
+    "before": [
+      17,
+      4,
+      158,
+      20
+    ],
+    "after": [
+      17,
+      4,
+      158,
+      20
+    ],
+    "margins": [
+      4,
+      4
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS5",
+    "source": "ミハエル",
+    "text": "Michael",
+    "formerly": "Michael",
+    "slot": [
+      0,
+      96,
+      256,
+      120
+    ],
+    "before": [
+      17,
+      5,
+      116,
+      20
+    ],
+    "after": [
+      17,
+      5,
+      116,
+      20
+    ],
+    "margins": [
+      5,
+      4
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS5",
+    "source": "バビロン",
+    "text": "Babylon",
+    "formerly": "Babylon",
+    "slot": [
+      0,
+      120,
+      256,
+      144
+    ],
+    "before": [
+      17,
+      5,
+      103,
+      20
+    ],
+    "after": [
+      17,
+      5,
+      103,
+      20
+    ],
+    "margins": [
+      5,
+      4
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "Lv",
+    "text": "Nv",
+    "formerly": "Nv",
+    "slot": [
+      0,
+      130,
+      48,
+      139
+    ],
+    "before": [
+      0,
+      0,
+      22,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      22,
+      9
+    ],
+    "margins": [
+      0,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "HP",
+    "text": "PV",
+    "formerly": "PV",
+    "slot": [
+      0,
+      140,
+      48,
+      149
+    ],
+    "before": [
+      0,
+      0,
+      24,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      24,
+      9
+    ],
+    "margins": [
+      0,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "SP",
+    "text": "PE",
+    "formerly": "PE",
+    "slot": [
+      0,
+      150,
+      48,
+      159
+    ],
+    "before": [
+      0,
+      0,
+      24,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      24,
+      9
+    ],
+    "margins": [
+      0,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "ATK",
+    "text": "ATQ",
+    "formerly": "ATQ",
+    "slot": [
+      0,
+      160,
+      48,
+      169
+    ],
+    "before": [
+      0,
+      0,
+      30,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      30,
+      9
+    ],
+    "margins": [
+      0,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "HIT",
+    "text": "PRE",
+    "formerly": "PRE",
+    "slot": [
+      0,
+      180,
+      48,
+      189
+    ],
+    "before": [
+      0,
+      1,
+      27,
+      9
+    ],
+    "after": [
+      0,
+      1,
+      27,
+      9
+    ],
+    "margins": [
+      1,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "NEXT",
+    "text": "SIG.",
+    "formerly": "SIG.",
+    "slot": [
+      0,
+      200,
+      48,
+      209
+    ],
+    "before": [
+      0,
+      0,
+      41,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      41,
+      9
+    ],
+    "margins": [
+      0,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "Mv",
+    "text": "Mov",
+    "formerly": "Mov",
+    "slot": [
+      48,
+      130,
+      88,
+      139
+    ],
+    "before": [
+      0,
+      0,
+      26,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      26,
+      9
+    ],
+    "margins": [
+      0,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "Jm",
+    "text": "Sal",
+    "formerly": "Sal",
+    "slot": [
+      48,
+      140,
+      88,
+      149
+    ],
+    "before": [
+      0,
+      0,
+      21,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      21,
+      9
+    ],
+    "margins": [
+      0,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "ENTRY",
+    "text": "ENTRADA",
+    "formerly": "ENTRADA",
+    "slot": [
+      48,
+      190,
+      140,
+      199
+    ],
+    "before": [
+      0,
+      1,
+      54,
+      9
+    ],
+    "after": [
+      0,
+      1,
+      54,
+      9
+    ],
+    "margins": [
+      1,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "SPEED LIST",
+    "text": "ORDEN VEL.",
+    "formerly": "ORDEN VEL.",
+    "slot": [
+      48,
+      200,
+      140,
+      209
+    ],
+    "before": [
+      0,
+      0,
+      88,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      88,
+      9
+    ],
+    "margins": [
+      0,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "STEAL",
+    "text": "ROBAR",
+    "formerly": "ROBAR",
+    "slot": [
+      48,
+      214,
+      140,
+      227
+    ],
+    "before": [
+      0,
+      2,
+      51,
+      11
+    ],
+    "after": [
+      0,
+      2,
+      51,
+      11
+    ],
+    "margins": [
+      2,
+      2
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "Pow",
+    "text": "Pot",
+    "formerly": "Pot",
+    "slot": [
+      88,
+      130,
+      140,
+      139
+    ],
+    "before": [
+      0,
+      0,
+      37,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      37,
+      9
+    ],
+    "margins": [
+      0,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "Len",
+    "text": "Alc",
+    "formerly": "Alc",
+    "slot": [
+      88,
+      140,
+      140,
+      149
+    ],
+    "before": [
+      0,
+      0,
+      35,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      35,
+      9
+    ],
+    "margins": [
+      0,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "Siz",
+    "text": "Tam",
+    "formerly": "Tam",
+    "slot": [
+      88,
+      150,
+      140,
+      159
+    ],
+    "before": [
+      0,
+      0,
+      25,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      25,
+      9
+    ],
+    "margins": [
+      0,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "Point",
+    "text": "Ptos.",
+    "formerly": "Ptos.",
+    "slot": [
+      88,
+      160,
+      140,
+      169
+    ],
+    "before": [
+      0,
+      0,
+      43,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      43,
+      9
+    ],
+    "margins": [
+      0,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "turn",
+    "text": "turno",
+    "formerly": "turno",
+    "slot": [
+      88,
+      180,
+      140,
+      189
+    ],
+    "before": [
+      0,
+      1,
+      37,
+      9
+    ],
+    "after": [
+      0,
+      1,
+      37,
+      9
+    ],
+    "margins": [
+      1,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "Lv up!",
+    "text": "Nv +",
+    "formerly": "Nv +",
+    "slot": [
+      140,
+      130,
+      224,
+      139
+    ],
+    "before": [
+      0,
+      0,
+      47,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      47,
+      9
+    ],
+    "margins": [
+      0,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "HP up!",
+    "text": "PV +",
+    "formerly": "PV +",
+    "slot": [
+      140,
+      140,
+      224,
+      149
+    ],
+    "before": [
+      0,
+      0,
+      47,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      47,
+      9
+    ],
+    "margins": [
+      0,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "SP up!",
+    "text": "PE +",
+    "formerly": "PE +",
+    "slot": [
+      140,
+      150,
+      224,
+      159
+    ],
+    "before": [
+      0,
+      0,
+      47,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      47,
+      9
+    ],
+    "margins": [
+      0,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "ATK up!",
+    "text": "ATQ +",
+    "formerly": "ATQ +",
+    "slot": [
+      140,
+      160,
+      224,
+      169
+    ],
+    "before": [
+      0,
+      0,
+      55,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      55,
+      9
+    ],
+    "margins": [
+      0,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "DEF up!",
+    "text": "DEF +",
+    "formerly": "DEF +",
+    "slot": [
+      140,
+      170,
+      224,
+      179
+    ],
+    "before": [
+      0,
+      0,
+      55,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      55,
+      9
+    ],
+    "margins": [
+      0,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "INT up!",
+    "text": "INT +",
+    "formerly": "INT +",
+    "slot": [
+      140,
+      180,
+      224,
+      189
+    ],
+    "before": [
+      0,
+      0,
+      55,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      55,
+      9
+    ],
+    "margins": [
+      0,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "HIT up!",
+    "text": "PRE +",
+    "formerly": "PRE +",
+    "slot": [
+      140,
+      200,
+      224,
+      209
+    ],
+    "before": [
+      0,
+      1,
+      52,
+      9
+    ],
+    "after": [
+      0,
+      1,
+      52,
+      9
+    ],
+    "margins": [
+      1,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "RES up!",
+    "text": "RES +",
+    "formerly": "RES +",
+    "slot": [
+      140,
+      210,
+      224,
+      219
+    ],
+    "before": [
+      0,
+      0,
+      54,
+      9
+    ],
+    "after": [
+      0,
+      0,
+      54,
+      9
+    ],
+    "margins": [
+      0,
+      0
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "Now Loading",
+    "text": "Cargando...",
+    "formerly": "Cargando...",
+    "slot": [
+      0,
+      238,
+      148,
+      256
+    ],
+    "before": [
+      0,
+      1,
+      138,
+      17
+    ],
+    "after": [
+      0,
+      1,
+      138,
+      17
+    ],
+    "margins": [
+      1,
+      1
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "Skill",
+    "text": "Técn.",
+    "formerly": "Técn.",
+    "slot": [
+      0,
+      40,
+      66,
+      56
+    ],
+    "before": [
+      4,
+      3,
+      44,
+      14
+    ],
+    "after": [
+      4,
+      3,
+      44,
+      14
+    ],
+    "margins": [
+      3,
+      2
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "Status",
+    "text": "Estado",
+    "formerly": "Estado",
+    "slot": [
+      0,
+      56,
+      84,
+      72
+    ],
+    "before": [
+      4,
+      3,
+      64,
+      14
+    ],
+    "after": [
+      4,
+      3,
+      64,
+      14
+    ],
+    "margins": [
+      3,
+      2
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "Get",
+    "text": "Tomar",
+    "formerly": "Tomar",
+    "slot": [
+      88,
+      24,
+      140,
+      40
+    ],
+    "before": [
+      1,
+      3,
+      34,
+      14
+    ],
+    "after": [
+      1,
+      3,
+      34,
+      14
+    ],
+    "margins": [
+      3,
+      2
+    ],
+    "changed": false
+  },
+  {
+    "asset": "SYS_ICON",
+    "source": "Item",
+    "text": "Objeto",
+    "formerly": "Objeto",
+    "slot": [
+      88,
+      40,
+      148,
+      56
+    ],
+    "before": [
+      1,
+      3,
+      42,
+      14
+    ],
+    "after": [
+      1,
+      3,
+      42,
+      14
+    ],
+    "margins": [
+      3,
+      2
+    ],
+    "changed": false
+  }
+]
