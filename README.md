@@ -2,7 +2,15 @@
 
 Máster de trabajo para la edición japonesa de PSP. La extracción se ejecuta sobre la ISO aportada por el usuario; el repositorio público contiene código y metadatos, no el texto original, ISO ni datos binarios del juego.
 
-## Versión vigente: A14 acumulativa experimental (01/01/2027)
+## Versión vigente: A15 acumulativa experimental (01/01/2027)
+
+**[QA A15](a15/QA_RUNTIME_A15.md)** · [Manifiesto](a15/QA_PATCH_A15.json) · [Distribución](a15/DISTRIBUTION_STATS_A15.json) · [Generadores](a15/).
+
+- Distribución íntegra de 5.081 filas y recuperación de 19 condensaciones técnicas; 54 bytes seguros para historia, 62 para NPC y 31 para opciones de ciudad, con límites de tres líneas y 326 px. 17 nuevas continuaciones de historia generadas/controladas y 3 de NPC; 16 filas exclusivamente en blanco eliminadas por exceder el cuadro. `???` intacto.
+- START.KS4 reubicado para no limitar la traducción por el tamaño del contenedor. Xdelta acumulativo, reconstrucción íntegra sobre ISO JP. SCRIPT.DAT y EBOOT conservados byte a byte.
+- Arranque limpio de 265 segundos y 18 capturas equivalentes a A14. Los tres diálogos NPC de dos páginas aún requieren comprobación visual en la ruta real. El resto de pendientes de A14 se conserva.
+
+## A14 acumulativa experimental (referencia histórica, 01/01/2027)
 
 **[QA A14](a14/QA_RUNTIME_A14.md)** · [Manifiesto](a14/QA_PATCH_A14.json) · [Auditoría terminológica](a14/TERMINOLOGY_STATS_A14.json) · [Auditoría gráfica](a14/GRAPHICS_A14.json) · [Generadores](a14/).
 
@@ -98,7 +106,7 @@ Máster de trabajo para la edición japonesa de PSP. La extracción se ejecuta s
 - Variante de prueba 60 FPS **retirada**: el número de fotogramas aumentó, pero se aceleró la ejecución completa del juego. A02 normal conserva la cadencia original.
 - Pruebas reales en PPSSPP 2.0.2 Linux: título, encuentro de Raiden y tutorial de combate. No representa QA de todas las rutas.
 
-Los archivos históricos están archivados; utilizar A11 para la prueba actual.
+Los archivos históricos están archivados; utilizar A15 para la prueba actual.
 
 ## GAME SCRIPT ES V4 / A01 (referencia histórica, 31/12/2026)
 
