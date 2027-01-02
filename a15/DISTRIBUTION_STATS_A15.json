@@ -1,0 +1,185 @@
+{
+  "version": "A15",
+  "rows": 5081,
+  "limits": {
+    "TALK.DAT": 54,
+    "PEOPLETALK.DAT": 62,
+    "TOWNTALK.DAT": 62,
+    "SCRIPT.DAT": 54,
+    "choice": 31,
+    "story_choice": 54
+  },
+  "width_budget_px": 326,
+  "stats": {
+    "TALK.DAT": {
+      "groups": 2361,
+      "rows": 4040,
+      "lines": 3959,
+      "max_bytes": 54,
+      "max_pixels": 326,
+      "continuations": 15,
+      "multi_page_groups": 15
+    },
+    "PEOPLETALK.DAT": {
+      "groups": 339,
+      "rows": 781,
+      "lines": 1020,
+      "max_bytes": 62,
+      "max_pixels": 326,
+      "continuations": 3,
+      "multi_page_groups": 3
+    },
+    "TOWNTALK.DAT": {
+      "groups": 57,
+      "rows": 65,
+      "lines": 67,
+      "max_bytes": 56,
+      "max_pixels": 324,
+      "continuations": 0,
+      "multi_page_groups": 0
+    },
+    "SCRIPT.DAT": {
+      "groups": 59,
+      "rows": 59,
+      "lines": 65,
+      "max_bytes": 54,
+      "max_pixels": 314,
+      "continuations": 0,
+      "multi_page_groups": 0
+    },
+    "choice": {
+      "groups": 39,
+      "rows": 39,
+      "lines": 39,
+      "max_bytes": 31,
+      "max_pixels": 185,
+      "continuations": 0,
+      "multi_page_groups": 0
+    },
+    "story_choice": {
+      "groups": 97,
+      "rows": 97,
+      "lines": 97,
+      "max_bytes": 40,
+      "max_pixels": 236,
+      "continuations": 0,
+      "multi_page_groups": 0
+    }
+  },
+  "all_row_ids_covered_once": true,
+  "unmapped_or_overflow": 0,
+  "physical_page_repairs": [
+    {
+      "record": 933,
+      "offset": 345,
+      "action": "remove_excess_blank"
+    },
+    {
+      "record": 938,
+      "offset": 922,
+      "action": "remove_excess_blank"
+    },
+    {
+      "record": 954,
+      "offset": 520,
+      "action": "remove_excess_blank"
+    },
+    {
+      "record": 962,
+      "offset": 922,
+      "action": "remove_excess_blank"
+    },
+    {
+      "record": 970,
+      "offset": 609,
+      "action": "remove_excess_blank"
+    },
+    {
+      "record": 971,
+      "offset": 874,
+      "action": "remove_excess_blank"
+    },
+    {
+      "record": 977,
+      "offset": 125,
+      "action": "remove_excess_blank"
+    },
+    {
+      "record": 978,
+      "offset": 250,
+      "action": "remove_excess_blank"
+    },
+    {
+      "record": 979,
+      "offset": 129,
+      "action": "remove_excess_blank"
+    },
+    {
+      "record": 983,
+      "offset": 129,
+      "action": "remove_excess_blank"
+    },
+    {
+      "record": 985,
+      "offset": 117,
+      "action": "remove_excess_blank"
+    },
+    {
+      "record": 993,
+      "offset": 123,
+      "action": "remove_excess_blank"
+    },
+    {
+      "record": 994,
+      "offset": 254,
+      "action": "remove_excess_blank"
+    },
+    {
+      "record": 997,
+      "offset": 137,
+      "action": "remove_excess_blank"
+    },
+    {
+      "record": 997,
+      "offset": 361,
+      "action": "remove_excess_blank"
+    },
+    {
+      "record": 1011,
+      "offset": 1559,
+      "action": "native_continuation"
+    },
+    {
+      "record": 1026,
+      "offset": 943,
+      "action": "remove_excess_blank"
+    },
+    {
+      "record": 1026,
+      "offset": 1448,
+      "action": "native_continuation"
+    }
+  ],
+  "restored_ids": [
+    "PEOPLETALK-0009-001",
+    "PEOPLETALK-0009-002",
+    "PEOPLETALK-0090-001",
+    "PEOPLETALK-0090-002",
+    "PEOPLETALK-0001-002",
+    "PEOPLETALK-0002-001",
+    "PEOPLETALK-0002-002",
+    "PEOPLETALK-0002-003",
+    "PEOPLETALK-0184-001",
+    "PEOPLETALK-0184-002",
+    "PEOPLETALK-0184-003",
+    "PEOPLETALK-0102-001",
+    "PEOPLETALK-0102-002",
+    "PEOPLETALK-0013-001",
+    "PEOPLETALK-0013-002",
+    "PEOPLETALK-0013-003",
+    "PEOPLETALK-0205-001",
+    "PEOPLETALK-0205-002",
+    "TOWNTALK-0000-007"
+  ],
+  "physical_page_repairs_count": 18
+}
